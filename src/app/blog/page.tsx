@@ -6,14 +6,14 @@ import { blogPosts } from "@/lib/blog-posts";
 
 export const metadata: Metadata = {
   title: "Property Investment Blog | PropertyVault UK",
-  description: "Expert property investment articles. BRRR strategy, guaranteed rent, Section 24, HMO investing, stamp duty, leasehold, rent-to-rent, deal sourcing, and more.",
+  description: "Plain-English property investment articles. BRRR strategy, guaranteed rent, Section 24, HMO investing, stamp duty, leasehold, rent-to-rent, deal sourcing, and more.",
   alternates: {
     canonical: "https://www.propertyvaultuk.co.uk/blog/",
     types: { "application/rss+xml": "https://www.propertyvaultuk.co.uk/feed.xml" },
   },
   openGraph: {
     title: "Property Investment Blog | PropertyVault UK",
-    description: "Expert property investment articles. BRRR strategy, guaranteed rent, Section 24, HMO investing, stamp duty, leasehold, rent-to-rent, deal sourcing, and more.",
+    description: "Plain-English property investment articles. BRRR strategy, guaranteed rent, Section 24, HMO investing, stamp duty, leasehold, rent-to-rent, deal sourcing, and more.",
     type: "website",
     url: "https://www.propertyvaultuk.co.uk/blog/",
     siteName: "PropertyVault UK",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Property Investment Blog | PropertyVault UK",
-    description: "Expert property investment articles. BRRR strategy, guaranteed rent, Section 24, HMO investing, stamp duty, leasehold, rent-to-rent, deal sourcing, and more.",
+    description: "Plain-English property investment articles. BRRR strategy, guaranteed rent, Section 24, HMO investing, stamp duty, leasehold, rent-to-rent, deal sourcing, and more.",
   },
 };
 
@@ -53,7 +53,7 @@ export default function BlogPage() {
                 <span style={{ color: "var(--gold-ink)" }}>guides that pay off.</span>
               </h1>
               <p style={{ fontSize: 15, color: "rgba(255,255,255,0.62)", maxWidth: 440, lineHeight: 1.7 }}>
-                Expert guides on UK property investing, tax, landlord law, and deal sourcing. Every article links to our free tools and calculators.
+                Plain-English guides on UK property investing, tax, landlord law, and deal sourcing. Every article links to our free tools and calculators.
               </p>
               <div style={{ marginTop: 20 }}>
                 <PreferredSourceBadge />

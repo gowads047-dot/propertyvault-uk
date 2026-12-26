@@ -1,4 +1,10 @@
 import type { NextConfig } from "next";
+import { missingBusinessDetails } from "./src/lib/business";
+
+// The live site must name who runs it. Previews still build.
+if (process.env.VERCEL_ENV === "production" && missingBusinessDetails().length) {
+  throw new Error(`Fill in src/lib/business.ts before going live: ${missingBusinessDetails().join(", ")}`);
+}
 
 const nextConfig: NextConfig = {
   trailingSlash: true,
@@ -103,6 +109,12 @@ const nextConfig: NextConfig = {
       // Coming-soon lockdown — Academy only. Makan sub-routes stay reachable.
       { source: "/academy/:path+", destination: "/academy/", permanent: false },
       // Wrong calculator slug used in older content
+      // Old printable documents that no longer match the law since 1 May 2026.
+      { source: "/downloads/notices/:doc(section-21-form-6a|section-8-notice|notice-to-quit|deposit-prescribed-info).html", destination: "/templates/section-8-notice/", permanent: false },
+      { source: "/downloads/tenancy-agreements/:doc(ast-standard|ast-break-clause|joint-tenancy|hmo-room-agreement|guarantor-agreement).html", destination: "/templates/ast/", permanent: false },
+      { source: "/downloads/communication/rent-increase-letter.html", destination: "/templates/section-13-notice/", permanent: false },
+      { source: "/downloads/communication/rent-arrears-letter-3.html", destination: "/templates/section-8-notice/", permanent: false },
+      { source: "/downloads/compliance/landlord-compliance-checklist.html", destination: "/templates/landlord-compliance/", permanent: false },
       { source: "/calculators/cashflow", destination: "/calculators/monthly-cashflow/", permanent: true },
       // Old glossary URL
       { source: "/property-glossary", destination: "/glossary/", permanent: true },

@@ -5,8 +5,7 @@ import { SiteHeader, SiteFooter } from "@/components/layout/SiteChrome";
 import { CookieConsent } from "@/components/legal/CookieConsent";
 import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { NewsletterPopup } from "@/components/layout/NewsletterPopup";
-import { Analytics } from "@vercel/analytics/next";
-import { SpeedInsights } from "@vercel/speed-insights/next";
+import { VisitCounts } from "@/components/layout/VisitCounts";
 import { AnalyticsLoader } from "@/components/layout/AnalyticsLoader";
 import { AttributionCapture } from "@/components/layout/AttributionCapture";
 import { ErrorBeacon } from "@/components/layout/ErrorBeacon";
@@ -70,7 +69,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "PropertyVault UK — Free Property Calculators, Templates & Guides",
   description:
-    `${siteMetrics.calculators} free property calculators, ${siteMetrics.templates} landlord templates and plain-English guides, plus guaranteed rent for landlords in the Midlands. No sign-up for any of it.`,
+    `${siteMetrics.calculators} free property calculators, ${siteMetrics.templates} landlord templates and plain-English guides. No sign-up for any of it.`,
   keywords:
     "property investing UK, buy to let, BRRR calculator, stamp duty calculator, rental yield calculator, property templates, HMO yield, Section 24 calculator, UK mortgages, property law, guaranteed rent Birmingham, Renters Rights Act 2025",
   openGraph: {
@@ -79,7 +78,7 @@ export const metadata: Metadata = {
       default: "PropertyVault UK — Free Property Calculators, Templates & Guides",
     },
     description:
-      `${siteMetrics.calculators} free calculators, ${siteMetrics.templates} free templates, and expert guides for UK property investors, landlords, and buyers. Completely free, no sign-up required.`,
+      `${siteMetrics.calculators} free calculators, ${siteMetrics.templates} free templates, and plain-English guides for UK property investors, landlords, and buyers. Completely free, no sign-up required.`,
     type: "website",
     locale: "en_GB",
     siteName: "PropertyVault UK",
@@ -124,7 +123,7 @@ const jsonLd = {
   "@type": "WebSite",
   name: "PropertyVault UK",
   url: "https://www.propertyvaultuk.co.uk",
-  description: "Free property calculators, templates, guides and tools for UK investors, landlords and buyers, and guaranteed rent for landlords in the Midlands.",
+  description: "Free property calculators, templates, guides and tools for UK investors, landlords and buyers.",
   potentialAction: {
     "@type": "SearchAction",
     target: "https://www.propertyvaultuk.co.uk/search/?q={search_term_string}",
@@ -152,7 +151,7 @@ const localBusinessJsonLd = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   name: "PropertyVault UK",
-  description: "Guaranteed rent for landlords in the Midlands: a fixed monthly rent for 3–5 years, paid whether or not the property is occupied, with the letting and day-to-day management handled. Birmingham, Nottingham, Derby, Leicester, Coventry and Sheffield.",
+  description: "Free property calculators, templates and guides for landlords, investors and buyers, and Rentura, a dashboard for landlords.",
   url: "https://www.propertyvaultuk.co.uk",
   logo: "https://www.propertyvaultuk.co.uk/opengraph-image/",
   image: "https://www.propertyvaultuk.co.uk/opengraph-image/",
@@ -174,7 +173,6 @@ const localBusinessJsonLd = {
     { "@type": "City", "name": "Sheffield", "sameAs": "https://www.wikidata.org/wiki/Q42448" },
   ],
   knowsAbout: [
-    "Guaranteed Rent",
     "Buy to Let",
     "Property Investment",
     "Landlord Management",
@@ -187,16 +185,6 @@ const localBusinessJsonLd = {
     "@type": "OfferCatalog",
     name: "PropertyVault Services",
     itemListElement: [
-      {
-        "@type": "Offer",
-        itemOffered: {
-          "@type": "Service",
-          name: "Guaranteed Rent Scheme",
-          description: "Fixed monthly rental income for landlords for 3–5 years. Paid whether or not the property is occupied, with day-to-day management, tenants and routine repairs handled for you.",
-          url: "https://www.propertyvaultuk.co.uk/guaranteed-rent",
-          areaServed: ["Birmingham", "Nottingham", "Derby", "Leicester", "Coventry", "Sheffield"],
-        },
-      },
       {
         "@type": "Offer",
         itemOffered: {
@@ -280,7 +268,7 @@ export default function RootLayout({
             __html:
               "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}" +
               "gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});" +
-              "try{if(localStorage.getItem('cookie_consent')==='all'){gtag('consent','update',{analytics_storage:'granted',ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted'});}}catch(e){}",
+              "try{if(localStorage.getItem('cookie_consent')==='all'){gtag('consent','update',{analytics_storage:'granted'});}}catch(e){}",
           }}
         />
       </head>
@@ -297,7 +285,7 @@ export default function RootLayout({
 
         So everything starts denied. A returning visitor who accepted is
         re-granted here from their stored choice; a new one is granted only
-        when they press Accept All, via CookieConsent. wait_for_update gives
+        when they press Allow analytics, via CookieConsent. wait_for_update gives
         that click a moment to land before gtag gives up on it.
 
         A plain inline <script> in <head>, not next/script with
@@ -321,11 +309,7 @@ export default function RootLayout({
         <CookieConsent />
         <WhatsAppButton />
         <NewsletterPopup />
-        <Analytics />
-        {/* Field Core Web Vitals — INP above all, which no lab run can give.
-            Same-origin script, reports to vitals.vercel-insights.com (in the
-            CSP), no cookies, no identifiers. */}
-        <SpeedInsights />
+        <VisitCounts />
         <AnalyticsLoader />
         <AttributionCapture />
         <ErrorBeacon />

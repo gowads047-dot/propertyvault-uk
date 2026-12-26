@@ -72,7 +72,7 @@ const ASK = [
   {
     q: "Does my policy cover the property when it is let to a company that places the occupiers?",
     why:
-      "This is the arrangement, in the words an underwriter uses. We take a lease of the property " +
+      "This is the arrangement, in the words an underwriter uses. We would take a lease of the property " +
       "and place the occupier ourselves. To an insurer that is a company let with sub-letting, and " +
       "whether the policy covers it is a question about the policy, not about us.",
   },
@@ -221,7 +221,7 @@ export default function InsurancePage() {
             cover&rdquo;.
           </p>
           <p className="text-sm text-navy-600 leading-relaxed mb-4">
-            A guaranteed rent lease is exactly that arrangement. We take a lease of your property
+            A guaranteed rent lease is exactly that arrangement. We would take a lease of your property
             and place the occupier ourselves, so the people living there have their agreement with
             us, not with you. To an insurer that is a company let with sub-letting, whatever it is
             called on the front of the contract.

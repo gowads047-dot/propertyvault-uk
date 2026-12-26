@@ -22,74 +22,75 @@ export default function CookiesPage() {
       <section className="gradient-navy py-12 md:py-16">
         <div className="container-max px-4">
           <h1 className="text-3xl md:text-4xl font-bold text-white mb-2">Cookie Policy</h1>
-          <p className="text-navy-200 text-sm">Last updated: June 2026</p>
+          <p className="text-navy-200 text-sm">Last updated: 26 December 2026</p>
         </div>
       </section>
 
       <section className="section-padding bg-white">
         <div className="container-max max-w-4xl prose-sm text-navy-600 leading-relaxed space-y-8">
           <div>
-            <h2 className="text-xl font-bold text-navy-800 mb-3">What Are Cookies?</h2>
-            <p>Cookies are small text files placed on your device when you visit a website. They are widely used to make websites work efficiently, provide analytics information, and remember your preferences. Under UK law (the Privacy and Electronic Communications Regulations 2003, as amended), we must tell you about the cookies we use and obtain your consent for non-essential cookies.</p>
+            <h2 className="text-xl font-bold text-navy-800 mb-3">Your choice</h2>
+            <p>You can change this at any time. Rejecting also deletes the analytics cookies and link details already on this device.</p>
+            <div className="mt-4"><CookiePreferences /></div>
           </div>
 
           <div>
-            <h2 className="text-xl font-bold text-navy-800 mb-3">Cookies We Use</h2>
+            <h2 className="text-xl font-bold text-navy-800 mb-3">What this page covers</h2>
+            <p>Cookies are small files a website keeps on your device. Websites can also use your browser&apos;s own storage. The law (the Privacy and Electronic Communications Regulations 2003) treats both the same, so both are listed here. We ask before using anything that is not needed for something you asked for, apart from the simple visit counts explained below.</p>
+          </div>
 
-            <h3 className="text-lg font-bold text-navy-800 mt-4 mb-2">Strictly Necessary Cookies</h3>
-            <p>
-              None. The Site sets no cookie of its own that is required to make it work. Two things
-              people look for here are not cookies at all: your cookie choice is kept in your
-              browser&rsquo;s local storage under <code>cookie_consent</code>, and your Rentura or
-              Makan sign-in is held there too. If you arrived from a link that carried campaign
-              tags (<code>utm_</code> parameters or an ad click id), those tags and the page you
-              landed on are kept under <code>pv_attribution</code> for 90 days, and sent to us only
-              if you then submit a form — so we know which link brought you. None of it identifies
-              you. Clearing site data resets all of these.
-            </p>
-
-            <h3 className="text-lg font-bold text-navy-800 mt-6 mb-2">Analytics Cookies</h3>
-            <p>These cookies help us understand how visitors interact with the Site. All data is aggregated and anonymised. We use these cookies only with your consent.</p>
+          <div>
+            <h2 className="text-xl font-bold text-navy-800 mb-3">Only if you allow analytics</h2>
             <div className="overflow-x-auto mt-3">
               <table className="w-full text-sm border-collapse">
-                <thead><tr className="bg-navy-50"><th className="text-left p-3 font-semibold">Cookie</th><th className="text-left p-3 font-semibold">Purpose</th><th className="text-left p-3 font-semibold">Duration</th></tr></thead>
+                <thead><tr className="bg-navy-50"><th scope="col" className="text-left p-3 font-semibold">Name</th><th scope="col" className="text-left p-3 font-semibold">What it does</th><th scope="col" className="text-left p-3 font-semibold">How long</th></tr></thead>
                 <tbody>
-                  <tr className="border-b border-navy-100"><td className="p-3">_ga</td><td className="p-3">Google Analytics — distinguishes users</td><td className="p-3">2 years</td></tr>
-                  <tr className="border-b border-navy-100"><td className="p-3">_ga_*</td><td className="p-3">Google Analytics — maintains session state</td><td className="p-3">2 years</td></tr>
+                  <tr className="border-b border-navy-100"><td className="p-3"><code>_ga</code></td><td className="p-3">Google Analytics cookie. Gives your browser a random number so that repeat visits can be counted</td><td className="p-3">Up to 2 years</td></tr>
+                  <tr className="border-b border-navy-100"><td className="p-3"><code>_ga_*</code></td><td className="p-3">Google Analytics cookie. Keeps track of a visit</td><td className="p-3">Up to 2 years</td></tr>
+                  <tr className="border-b border-navy-100"><td className="p-3"><code>pv_attribution</code></td><td className="p-3">Browser storage. Remembers the campaign link or website that brought you here and the first page you saw. Sent to us only if you send a form</td><td className="p-3">90 days</td></tr>
                 </tbody>
               </table>
             </div>
-
-            <h3 className="text-lg font-bold text-navy-800 mt-6 mb-2">Advertising Cookies</h3>
-            <p>
-              We do not use any. There is no advertising pixel, no remarketing tag and no ad
-              network on this site, and we do not share your browsing with advertisers. This
-              section previously listed a Facebook pixel and a Google Ads tag that were never
-              installed.
-            </p>
+            <p className="mt-2">Google receives the pages you view, your approximate location and your device type. This is not anonymous, because the random number is the same on each visit. We have switched off Google&apos;s advertising features.</p>
           </div>
 
           <div>
-            <h2 className="text-xl font-bold text-navy-800 mb-3">Managing Your Cookie Preferences</h2>
-            <p>When you first visit our Site, you will see a cookie consent banner allowing you to accept or reject non-essential cookies. You can change your choice at any time using the controls below.</p>
-            <div className="mt-4"><CookiePreferences /></div>
-            <p className="mt-2">You can also control cookies through your browser settings. Most browsers allow you to block or delete cookies. However, blocking essential cookies may affect the functionality of the Site.</p>
-            <ul className="list-disc pl-6 space-y-1 mt-2">
-              <li><strong>Chrome:</strong> Settings → Privacy and Security → Cookies</li>
-              <li><strong>Firefox:</strong> Settings → Privacy &amp; Security → Cookies</li>
-              <li><strong>Safari:</strong> Preferences → Privacy → Cookies</li>
-              <li><strong>Edge:</strong> Settings → Cookies and Site Permissions</li>
-            </ul>
+            <h2 className="text-xl font-bold text-navy-800 mb-3">Needed for something you asked for</h2>
+            <p>These are kept in your browser&apos;s storage, not in cookies. They stay until you clear them.</p>
+            <div className="overflow-x-auto mt-3">
+              <table className="w-full text-sm border-collapse">
+                <thead><tr className="bg-navy-50"><th scope="col" className="text-left p-3 font-semibold">Name</th><th scope="col" className="text-left p-3 font-semibold">What it does</th></tr></thead>
+                <tbody>
+                  <tr className="border-b border-navy-100"><td className="p-3"><code>cookie_consent</code></td><td className="p-3">Remembers the choice you made on this page</td></tr>
+                  <tr className="border-b border-navy-100"><td className="p-3"><code>sb-…-auth-token</code></td><td className="p-3">Keeps you signed in to Rentura, Makan, the Academy or the tenant portal</td></tr>
+                  <tr className="border-b border-navy-100"><td className="p-3"><code>pv_vault_token</code></td><td className="p-3">Lets you return to a property you saved without an account</td></tr>
+                  <tr className="border-b border-navy-100"><td className="p-3"><code>theme</code></td><td className="p-3">Remembers light or dark mode</td></tr>
+                  <tr className="border-b border-navy-100"><td className="p-3"><code>makan-lang</code></td><td className="p-3">Remembers English or Arabic on Makan</td></tr>
+                  <tr className="border-b border-navy-100"><td className="p-3"><code>newsletter_dismissed</code></td><td className="p-3">Remembers that you closed the sign-up box</td></tr>
+                  <tr className="border-b border-navy-100"><td className="p-3">Rentura checklist progress</td><td className="p-3">Remembers your progress on the Renters&apos; Rights checklist</td></tr>
+                </tbody>
+              </table>
+            </div>
           </div>
 
           <div>
-            <h2 className="text-xl font-bold text-navy-800 mb-3">Changes to This Policy</h2>
-            <p>We may update this Cookie Policy to reflect changes in the cookies we use or for legal reasons. Check this page periodically for updates.</p>
+            <h2 className="text-xl font-bold text-navy-800 mb-3">Visit counts without cookies</h2>
+            <p>Our host, Vercel, counts page views and measures page speed so that we can improve the Site. It stores nothing on your device and does not follow you to other websites. The law lets us do this without asking first, as long as you can object. <strong>To object, press &ldquo;Reject analytics&rdquo; above</strong> and we stop counting your visits from this browser.</p>
+          </div>
+
+          <div>
+            <h2 className="text-xl font-bold text-navy-800 mb-3">Advertising</h2>
+            <p>We do not use advertising cookies, and we do not share your browsing with advertisers.</p>
+          </div>
+
+          <div>
+            <h2 className="text-xl font-bold text-navy-800 mb-3">Other websites</h2>
+            <p>Stripe&apos;s checkout, Calendly and WhatsApp open on their own websites and have their own cookie policies. If Cloudflare&apos;s &ldquo;are you human&rdquo; check appears on a form, it may store what it needs to do that check.</p>
           </div>
 
           <div>
             <h2 className="text-xl font-bold text-navy-800 mb-3">Contact</h2>
-            <p>For questions about our cookie usage, contact info@propertyvaultuk.co.uk.</p>
+            <p>Questions? Email info@propertyvaultuk.co.uk. If we start using something new, we will list it here and ask you again where the law requires it.</p>
           </div>
         </div>
       </section>

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect, useRef } from "react";
+import Link from "@/components/ui/Link";
 import { track, events } from "@/lib/analytics";
 import { attributionFields } from "@/lib/attribution";
 import { Turnstile, turnstileToken } from "@/components/forms/Turnstile";
@@ -42,7 +43,7 @@ export function NewsletterPopup() {
       const res = await fetch("/api/subscribe/", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...attributionFields(), name, email, user_type: userType || null, "cf-turnstile-response": humanToken }),
+        body: JSON.stringify({ ...attributionFields(), name: name.trim() || "there", email, user_type: userType || null, "cf-turnstile-response": humanToken }),
       });
       const data = await res.json();
 
@@ -132,7 +133,7 @@ export function NewsletterPopup() {
         {status !== "success" && (
           <button
             onClick={dismiss}
-            className="absolute top-4 right-4 text-navy-400 hover:text-white transition-colors"
+            className="absolute top-4 right-4 text-navy-300 hover:text-white transition-colors"
             aria-label="Close"
           >
             <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -144,9 +145,9 @@ export function NewsletterPopup() {
         {status === "success" ? (
           <div role="status" className="text-center py-4">
             <span className="text-4xl block mb-4">🎉</span>
-            <h3 id="newsletter-popup-title" className="text-xl font-extrabold text-white mb-2" style={{ fontFamily: "var(--font-family-heading)" }}>
+            <h2 id="newsletter-popup-title" className="text-xl font-extrabold text-white mb-2" style={{ fontFamily: "var(--font-family-heading)" }}>
               You&apos;re in!
-            </h3>
+            </h2>
             {/* Only promise an inbox delivery when one actually happened. The
                 subscriber is saved either way, but "check your inbox" when
                 nothing was sent is a promise we would not keep. */}
@@ -166,19 +167,18 @@ export function NewsletterPopup() {
           <>
             <div className="text-center mb-5">
               <span className="text-3xl block mb-3">📬</span>
-              <h3 id="newsletter-popup-title" className="text-xl font-extrabold text-white" style={{ fontFamily: "var(--font-family-heading)" }}>
+              <h2 id="newsletter-popup-title" className="text-xl font-extrabold text-white" style={{ fontFamily: "var(--font-family-heading)" }}>
                 Free Property Starter Pack
-              </h3>
+              </h2>
               <p className="text-sm text-navy-300 mt-2">
-                Get our best calculator links, top guides, and a landlord compliance checklist — delivered straight to your inbox. Free, no spam.
+                Get our best calculator links, top guides, and a landlord compliance checklist — in one free email.
               </p>
             </div>
 
             <form onSubmit={handleSubmit} className="space-y-3">
-              <input aria-label="Your first name"
+              <input aria-label="Your first name (optional)"
                 type="text"
-                placeholder="Your first name"
-                required
+                placeholder="Your first name (optional)"
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 className="w-full px-4 py-3 bg-navy-800 border border-navy-600 rounded-xl text-white placeholder-navy-400 focus:outline-none focus:ring-2 focus:ring-gold-400 text-sm"
@@ -193,8 +193,8 @@ export function NewsletterPopup() {
               />
 
               <div>
-                <p className="text-xs text-navy-400 mb-2 font-medium">I am a...</p>
-                <div className="flex flex-wrap gap-x-4 gap-y-2">
+                <p className="text-xs text-navy-300 mb-2 font-medium" id="newsletter-user-type">I am a... (optional)</p>
+                <div role="radiogroup" aria-labelledby="newsletter-user-type" className="flex flex-wrap gap-x-4 gap-y-2">
                   {["Landlord", "Investor", "First-Time Buyer", "Agent", "Other"].map((type) => (
                     <label key={type} className="flex items-center gap-1.5 text-xs text-navy-300 cursor-pointer">
                       <input
@@ -224,12 +224,13 @@ export function NewsletterPopup() {
                 {status === "loading" ? "Sending…" : "Send Me the Free Pack →"}
               </button>
 
-              <p className="text-[10px] text-navy-500 text-center">
-                No spam. Unsubscribe anytime. We respect your privacy.
+              <p className="text-xs text-navy-300 text-center">
+                We only use your details to send this one email. See our{" "}
+                <Link href="/privacy" className="underline">privacy policy</Link>.
               </p>
             </form>
 
-            <button onClick={dismiss} className="block text-xs text-navy-500 hover:text-navy-300 mx-auto mt-3 transition-colors">
+            <button onClick={dismiss} className="block text-xs text-navy-300 hover:text-white mx-auto mt-3 transition-colors">
               No thanks, I&apos;ll skip this
             </button>
           </>

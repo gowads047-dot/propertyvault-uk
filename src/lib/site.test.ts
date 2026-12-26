@@ -1,7 +1,7 @@
 import { describe, it, expect } from "vitest";
 import { readdirSync } from "node:fs";
 import { join } from "node:path";
-import { SITE_URL, SITE_HOST, PREFERRED_SOURCE_URL, canonical, siteMetrics, guaranteedRentCities } from "./site";
+import { WITHDRAWN_TEMPLATES, SITE_URL, SITE_HOST, PREFERRED_SOURCE_URL, canonical, siteMetrics, guaranteedRentCities } from "./site";
 
 const appDir = join(process.cwd(), "src", "app");
 
@@ -51,7 +51,7 @@ describe("siteMetrics matches what is actually in the repo", () => {
   });
 
   it("templates", () => {
-    expect(siteMetrics.templates).toBe(countRoutes("templates"));
+    expect(siteMetrics.templates).toBe(countRoutes("templates", WITHDRAWN_TEMPLATES));
   });
 
   // "postcodes" is a hub for the 40 district pages, not a city guide. Counting

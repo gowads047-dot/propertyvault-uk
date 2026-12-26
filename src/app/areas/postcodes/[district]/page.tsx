@@ -219,14 +219,14 @@ export default async function PostcodePage({ params }: Props) {
                 className="text-2xl font-extrabold text-white mb-3"
                 style={{ fontFamily: "var(--font-family-heading)" }}
               >
-                Guaranteed rent for {d.code} landlords
+                Guaranteed rent: coming soon
               </h2>
               <p className="text-white/60 text-sm mb-6">
-                We lease your {d.code} property and pay you every month for 3–5 years. No voids, no management, no arrears.
+                We are setting up a service that leases homes for 3–5 years at a fixed rent. It has not started yet.
               </p>
               <div className="flex flex-wrap gap-3 justify-center">
                 <Link href="/guaranteed-rent" className="btn-gold">
-                  Book free valuation
+                  How it will work
                 </Link>
                 <a
                   href={`https://wa.me/447415721628?text=Hi%2C%20I%20have%20a%20property%20in%20${encodeURIComponent(d.code)}%20${encodeURIComponent(d.city)}%20and%20I%27m%20interested%20in%20guaranteed%20rent.`}

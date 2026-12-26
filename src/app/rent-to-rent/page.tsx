@@ -268,7 +268,7 @@ export default function RentToRentPage() {
           <div className="grid md:grid-cols-2 gap-8 items-start">
             <div className="space-y-4 text-white/75 leading-relaxed">
               <p>Rent-to-Rent (R2R) is a property strategy where you <strong className="text-white">lease a property from a landlord</strong> and then <strong className="text-white">sublet it to tenants at a higher rent</strong>. You never buy the property. The landlord gets a guaranteed income with zero management headaches. You keep the difference.</p>
-              <p>Done legally, R2R is a fully legitimate strategy used by thousands of operators across the UK. It requires the landlord&apos;s full knowledge and consent, their mortgage lender&apos;s written approval, and a proper Head Lease Agreement — not a standard tenancy.</p>
+              <p>Done legally, R2R is a legitimate strategy. It requires the landlord&apos;s full knowledge and consent, their mortgage lender&apos;s written approval, and a proper Head Lease Agreement — not a standard tenancy.</p>
               <div className="bg-[#c9a84c]/10 border border-[#c9a84c]/20 rounded-xl p-4 mt-2">
                 <p className="text-[#c9a84c] font-semibold mb-1">The R2R proposition to a landlord:</p>
                 <p className="text-white/70 text-sm">&ldquo;I&apos;ll pay you a guaranteed rent every month — whether your property is occupied or not. You never deal with a tenant, a maintenance call, or a void again. I take on the management risk; you take the certainty.&rdquo;</p>
@@ -467,7 +467,7 @@ export default function RentToRentPage() {
               { doc: "Gas Safety Certificate (CP12)", who: "You arrange — annual", critical: false },
               { doc: "Electrical Installation Condition Report (EICR)", who: "You arrange — every 5 years", critical: false },
               { doc: "EPC (minimum E — EPC C required by 2030)", who: "Existing or you arrange", critical: false },
-              { doc: "PRS Database registration (opens 15 December 2026)", who: "You register — the Ombudsman is not open yet", critical: true },
+              { doc: "PRS Database registration (opened 15 December 2026)", who: "You register — the Ombudsman is not open yet", critical: true },
               { doc: "Periodic tenancy agreement for each subtenant", who: "You issue as landlord (no fixed terms)", critical: false },
               { doc: "Deposit protection for each subtenant", who: "You register within 30 days", critical: false },
               { doc: "Right to Rent checks for each subtenant", who: "You carry out before move-in", critical: false },

@@ -60,7 +60,7 @@ function TenantAuthInner() {
     router.push(token ? `/tenant/dashboard?token=${token}` : "/tenant/dashboard");
   }
 
-  const S = { bg: "#f8f7f5", card: "white", ink: "#1a2942", ink2: "rgba(26,41,66,0.55)", border: "rgba(26,41,66,0.1)", accent: "#1a2942" };
+  const S = { bg: "#f8f7f5", card: "white", ink: "#1a2942", ink2: "rgba(26,41,66,0.72)", border: "rgba(26,41,66,0.1)", accent: "#1a2942" };
   const input = { width: "100%", background: "rgba(26,41,66,0.03)", border: `1px solid ${S.border}`, borderRadius: 10, padding: "11px 14px", color: S.ink, fontSize: 14, outline: "none", boxSizing: "border-box" as const, fontFamily: "inherit" };
   const btn = (disabled: boolean) => ({ background: disabled ? "rgba(26,41,66,0.3)" : S.accent, color: "white", fontWeight: 800, fontSize: 15, padding: "13px", borderRadius: 11, border: "none", cursor: disabled ? "not-allowed" : "pointer", fontFamily: "inherit", width: "100%" as const });
 
@@ -105,7 +105,7 @@ function TenantAuthInner() {
                   <label htmlFor="tenant-create-a-password" style={{ display: "block", fontSize: 11, fontWeight: 700, color: S.ink2, marginBottom: 5, textTransform: "uppercase", letterSpacing: "0.06em" }}>Create a password</label>
                   <input id="tenant-create-a-password" type="password" value={password} onChange={e => setPassword(e.target.value)} required placeholder="At least 6 characters" style={input} />
                 </div>
-                {error && <p style={{ fontSize: 13, color: "#b91c1c", background: "rgba(220,38,38,0.06)", padding: "9px 12px", borderRadius: 8 }}>{error}</p>}
+                {error && <p role="alert" style={{ fontSize: 13, color: "#b91c1c", background: "rgba(220,38,38,0.06)", padding: "9px 12px", borderRadius: 8 }}>{error}</p>}
                 <button type="submit" disabled={submitting} style={btn(submitting)}>{submitting ? "Setting up…" : "Access my portal →"}</button>
               </form>
               <p style={{ fontSize: 12, color: S.ink2, textAlign: "center", marginTop: 18 }}>Already set up? <button onClick={() => setMode("login")} style={{ background: "none", border: "none", color: S.accent, fontWeight: 700, fontSize: 12, cursor: "pointer", fontFamily: "inherit" }}>Log in instead</button></p>
@@ -123,7 +123,7 @@ function TenantAuthInner() {
                   <label htmlFor="tenant-password" style={{ display: "block", fontSize: 11, fontWeight: 700, color: S.ink2, marginBottom: 5, textTransform: "uppercase", letterSpacing: "0.06em" }}>Password</label>
                   <input id="tenant-password" type="password" value={password} onChange={e => setPassword(e.target.value)} required placeholder="Your password" style={input} />
                 </div>
-                {error && <p style={{ fontSize: 13, color: "#b91c1c", background: "rgba(220,38,38,0.06)", padding: "9px 12px", borderRadius: 8 }}>{error}</p>}
+                {error && <p role="alert" style={{ fontSize: 13, color: "#b91c1c", background: "rgba(220,38,38,0.06)", padding: "9px 12px", borderRadius: 8 }}>{error}</p>}
                 <button type="submit" disabled={submitting} style={btn(submitting)}>{submitting ? "Logging in…" : "Log in →"}</button>
               </form>
             </>
@@ -132,7 +132,8 @@ function TenantAuthInner() {
 
         <p style={{ textAlign: "center", fontSize: 12, color: S.ink2, marginTop: 20 }}>
           Have an invite link? Check your email from PropertyVault UK.<br />
-          Need help? <Link href="https://wa.me/447415721628" style={{ color: S.accent, fontWeight: 600 }}>WhatsApp us</Link>
+          Need help? <Link href="https://wa.me/447415721628" style={{ color: S.accent, fontWeight: 600 }}>WhatsApp us</Link><br />
+          Your landlord sees what you send here. <Link href="/privacy" style={{ color: S.accent, fontWeight: 600 }}>Privacy policy</Link>
         </p>
       </div>
     </div>

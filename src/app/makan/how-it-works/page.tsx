@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "How Makan Works — Safe, Legal, Free Property Listings",
-  description: "How Makan connects landlords and tenants safely across 10 countries. Verified users, reviewed listings, legal compliance in every market.",
+  description: "How Makan connects landlords and tenants across 10 countries. Listings are checked before they go live, with a guide to the main rules in each country.",
   alternates: { canonical: "https://www.propertyvaultuk.co.uk/makan/how-it-works/" },
 };
 
@@ -26,12 +26,12 @@ export default function HowItWorksPage() {
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-3xl mx-auto text-center">
             {[
               { icon: "✅", label: "Listings reviewed", sub: "before going live" },
-              { icon: "🔐", label: "Verified users", sub: "phone required at signup" },
-              { icon: "⚖️", label: "Legal compliant", sub: "across all 10 countries" },
+              { icon: "🔐", label: "Accounts to message", sub: "phone number needed" },
+              { icon: "⚖️", label: "Legal guides", sub: "for 10 countries" },
               { icon: "£0", label: "Zero fees", sub: "forever, for everyone" },
             ].map(p => (
               <div key={p.label}>
-                <p className="text-2xl mb-1">{p.icon}</p>
+                <p className="text-2xl mb-1" style={{ color: "var(--h-text)" }}>{p.icon}</p>
                 <p className="text-sm font-bold" style={{ color: "var(--h-text)" }}>{p.label}</p>
                 <p className="text-xs" style={{ color: "var(--h-muted)" }}>{p.sub}</p>
               </div>
@@ -52,8 +52,8 @@ export default function HowItWorksPage() {
               },
               {
                 n: "2", title: "Create a free account to contact landlords",
-                desc: "To message a landlord or get their WhatsApp, you create a free account and provide your phone number. This protects landlords from spam and gives both parties a verified identity to communicate with.",
-                trust: "Why we require this: anonymous contact creates fraud risk. Verified users protect everyone.",
+                desc: "To message a landlord or get their WhatsApp, you create a free account and provide your phone number. This helps cut spam. We do not check anyone's identity.",
+                trust: "We do not verify users. Check who you are dealing with and view the property before you pay anything.",
               },
               {
                 n: "3", title: "Message the landlord directly",
@@ -96,7 +96,7 @@ export default function HowItWorksPage() {
           <div className="space-y-8">
             {[
               {
-                n: "1", title: "Create a verified account",
+                n: "1", title: "Create an account",
                 desc: "Sign up with your email and phone/WhatsApp. Your contact details are required — tenants need to know who they're dealing with. Profiles without a phone number cannot list properties.",
                 trust: "Your phone number is only shared with users who send you an enquiry — not displayed publicly.",
               },
@@ -115,7 +115,7 @@ export default function HowItWorksPage() {
               },
               {
                 n: "5", title: "Receive and manage enquiries",
-                desc: "Verified tenants contact you directly via WhatsApp or in-app message. You choose who to respond to, when to arrange viewings, and who to accept. No commission on any deal you make.",
+                desc: "Tenants contact you directly via WhatsApp or in-app message. You choose who to respond to, when to arrange viewings, and who to accept. No commission on any deal you make.",
               },
               {
                 n: "6", title: "Find your tenant — keep 100%",

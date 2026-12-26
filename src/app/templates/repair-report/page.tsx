@@ -43,13 +43,13 @@ export default function RepairReport() {
         <div className="container-max px-4">
           <p className="text-gold-400 font-semibold text-sm uppercase tracking-wider mb-2">Free Template · Tenant Use</p>
           <h1 className="text-3xl md:text-4xl font-bold text-white mb-3">Repair Report Letter</h1>
-          <p className="text-navy-200 max-w-2xl">Formally notify your landlord of a repair issue. Creates a written paper trail — important under Awaab's Law and for any future deposit or legal dispute.</p>
+          <p className="text-navy-200 max-w-2xl">Formally notify your landlord of a repair issue. Creates a written paper trail — useful for any future deposit or legal dispute.</p>
         </div>
       </section>
 
       <div className="bg-blue-50 border-b border-blue-200">
         <div className="container-max px-4 py-3">
-          <p className="text-xs text-blue-800 font-semibold">📋 Awaab's Law (in force 2025): Landlords must investigate hazards within 14 days and start emergency repairs within 24 hours. Always report in writing and keep a copy. If the landlord fails to act, you can contact your local council or the PRS Ombudsman.</p>
+          <p className="text-xs text-blue-800 font-semibold">📋 Landlords must keep the home in repair and free of serious hazards. Always report in writing and keep a copy. If a private landlord does not act, contact your local council. The time limits in Awaab's Law apply to social housing only for now.</p>
         </div>
       </div>
 
@@ -183,8 +183,8 @@ export default function RepairReport() {
               <div style={{ fontSize: 11.5, color: "#374151", lineHeight: 1.8 }}>
                 {previousContact && <p style={{ marginBottom: 10 }}><strong>Previous contact:</strong> {previousContact}</p>}
                 <p style={{ marginBottom: 10 }}>{requestedAction}</p>
-                {deadline && <p style={{ marginBottom: 10 }}>I request a response by <strong>{fmt(deadline)}</strong>. If I do not hear from you by this date, I may contact the local council's housing enforcement team or the Private Rented Sector Ombudsman.</p>}
-                <p style={{ marginBottom: 10 }}>As a landlord you have a legal duty to maintain the property in a good state of repair under Section 11 of the Landlord and Tenant Act 1985. Under Awaab's Law (Renters' Rights Act 2025), you are required to investigate and begin remediation of hazards within prescribed timescales.</p>
+                {deadline && <p style={{ marginBottom: 10 }}>I request a response by <strong>{fmt(deadline)}</strong>. If I do not hear from you by this date, I may contact the local council's housing enforcement team.</p>}
+                <p style={{ marginBottom: 10 }}>As a landlord you have a legal duty to maintain the property in a good state of repair under Section 11 of the Landlord and Tenant Act 1985.</p>
                 <p>I am keeping a copy of this letter for my records.</p>
               </div>
 

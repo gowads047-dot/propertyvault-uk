@@ -110,7 +110,7 @@ export default function EPCArticle() {
         <p>EPC ratings are increasingly affecting property values. Research suggests properties rated F or G may face discounts of 10–20% compared to equivalent C-rated properties as buyers price in required improvement costs. Improving EPC ratings is not just a compliance cost — it protects asset value and rental desirability as tenants become more energy-cost-aware.</p>
 
         <h2 className="text-xl font-bold text-navy-800 mt-8" style={{ fontFamily: "var(--font-family-heading)" }}>Guaranteed Rent as a Simpler Alternative</h2>
-        <p>If EPC compliance, licensing, and ongoing regulation is becoming too much to manage alongside your day job, guaranteed rent removes all the complexity. We lease your property for 3-5 years at a fixed monthly income — we take on all management, maintenance, compliance responsibility, and tenant relations. You receive your rent payment on the same date every month.</p>
+        <p>If EPC compliance, licensing, and ongoing regulation is becoming too much to manage alongside your day job, you could look at guaranteed rent, where a company leases the property at a fixed rent and manages it. You stay responsible for the EPC as the owner, and you depend on the company to pay. Our own service has not started yet.</p>
         <div className="not-prose mt-3 mb-2">
           <Link href="/guaranteed-rent" className="btn-primary text-sm !py-2.5 !px-5">Learn About Guaranteed Rent →</Link>
         </div>

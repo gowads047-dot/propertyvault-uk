@@ -135,7 +135,7 @@ export default function RentersRightsNotice() {
                     className="w-full px-4 py-3 border border-navy-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-gold-400" />
                 </div>
                 <div className="mt-4">
-                  <label htmlFor="rentersright-prs-ombudsman-reference-if" className="block text-sm font-semibold text-navy-700 mb-1">PRS Ombudsman Reference (if registered)</label>
+                  <label htmlFor="rentersright-prs-ombudsman-reference-if" className="block text-sm font-semibold text-navy-700 mb-1">PRS Ombudsman reference (leave blank: not open yet)</label>
                   <input id="rentersright-prs-ombudsman-reference-if" type="text" value={ombudsmanRef} onChange={e => setOmbudsmanRef(e.target.value)}
                     placeholder="e.g. PRO-2025-XXXXX"
                     className="w-full px-4 py-3 border border-navy-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-gold-400" />
@@ -180,7 +180,7 @@ export default function RentersRightsNotice() {
 
             <div className="mt-6 bg-blue-50 border border-blue-200 rounded-xl p-4 text-sm text-blue-800">
               <p className="font-semibold mb-1">📋 What this document covers</p>
-              <p>This notice summarises the tenant's key rights under the Renters' Rights Act 2025: security of tenure, rent increase rules, repair timescales, pet ownership, deposit protection, the PRS Ombudsman, and how to raise a complaint. It is best practice to issue this at the start of every tenancy.</p>
+              <p>This notice summarises the tenant's key rights under the Renters' Rights Act 2025: security of tenure, rent increase rules, repairs, pet ownership, deposit protection, and how to raise a complaint. It does not replace the information the government says you must give tenants: see GOV.UK. You can issue this at the start of every tenancy.</p>
             </div>
           </div>
         </section>
@@ -192,7 +192,7 @@ export default function RentersRightsNotice() {
               {/* Header */}
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 28, paddingBottom: 20, borderBottom: "2px solid #0f1b36" }}>
                 <div>
-                  <p style={{ fontSize: 11, fontWeight: 700, color: "var(--gold-ink)", textTransform: "uppercase", letterSpacing: "0.1em", marginBottom: 4 }}>Official Notice</p>
+                  <p style={{ fontSize: 11, fontWeight: 700, color: "var(--gold-ink)", textTransform: "uppercase", letterSpacing: "0.1em", marginBottom: 4 }}>Information for tenants</p>
                   <h1 style={{ fontSize: 22, fontWeight: 800, color: "#0f1b36", lineHeight: 1.1, margin: 0, fontFamily: "Georgia, serif" }}>
                     Tenant Rights Notice
                   </h1>
@@ -237,7 +237,7 @@ export default function RentersRightsNotice() {
                   body="You have the right to request permission to keep a pet at the property. Your landlord must respond to your request in writing within 28 days. They may only refuse on reasonable grounds. A blanket 'no pets' policy is no longer enforceable. If permitted, your landlord may require you to take out pet damage insurance as a condition." />
 
                 <Right n="6" title="Right to Prompt Repairs"
-                  body="Under Awaab's Law (extended to private rented properties), your landlord must investigate and begin fixing any reported hazard — including damp, mould, or heating failure — within set timescales. Emergency hazards must be addressed within 24 hours. Non-emergency hazards must be investigated within 14 days. You should always report repairs in writing and keep copies." />
+                  body="Your landlord must keep the home in repair and free of serious hazards, including damp, mould and heating failure. Report repairs in writing and keep copies. If your landlord does not act within a reasonable time, your local council can inspect the home and make them do the work." />
 
                 <Right n="7" title="Deposit Protection"
                   body={`Your deposit is protected in a government-approved scheme: ${depositScheme}${depositRef ? ` (reference: ${depositRef})` : ""}. You have the right to receive your full deposit back at the end of the tenancy, minus any deductions agreed in writing or ruled by an adjudicator. You can challenge any unfair deductions through your deposit scheme's free dispute resolution service.`} />
@@ -256,7 +256,7 @@ export default function RentersRightsNotice() {
               <DocSection title="How to Raise a Complaint or Dispute">
                 <div style={{ fontSize: 12, color: "#374151", lineHeight: 1.7 }}>
                   <p style={{ marginBottom: 8 }}><strong>Step 1 — Contact your landlord in writing:</strong> Always put complaints and repair requests in writing (email is acceptable). Keep copies of all correspondence.</p>
-                  <p style={{ marginBottom: 8 }}><strong>Step 2 — If unresolved, contact the PRS Ombudsman:</strong> If your landlord does not respond or resolve the issue within a reasonable time, you can refer your complaint to the PRS Ombudsman at <strong>www.prsombudsman.gov.uk</strong>.</p>
+                  <p style={{ marginBottom: 8 }}><strong>Step 2 — If unresolved, get free advice:</strong> Shelter and Citizens Advice can tell you what you can do next. The Private Rented Sector Ombudsman is not open yet.</p>
                   <p style={{ marginBottom: 8 }}><strong>Step 3 — Contact your local council:</strong> Your local council's housing enforcement team can inspect the property and take enforcement action against your landlord if there are serious hazards or legal breaches.</p>
                   <p><strong>Rent disputes:</strong> If you wish to challenge a rent increase, apply to the First-tier Tribunal (Property Chamber) at <strong>www.gov.uk/find-a-tribunal</strong> before the increase takes effect.</p>
                 </div>
@@ -266,7 +266,6 @@ export default function RentersRightsNotice() {
               <DocSection title="Useful Contacts">
                 <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8, fontSize: 12 }}>
                   {[
-                    ["PRS Ombudsman", "www.prsombudsman.gov.uk"],
                     ["Deposit Protection Service (DPS)", "www.depositprotection.com"],
                     ["MyDeposits", "www.mydeposits.co.uk"],
                     ["Tenancy Deposit Scheme (TDS)", "www.tenancydepositscheme.com"],
@@ -299,7 +298,7 @@ export default function RentersRightsNotice() {
 
               {/* Footer */}
               <div style={{ marginTop: 28, paddingTop: 16, borderTop: "1px solid #e5e7eb", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-                <p style={{ fontSize: 10, color: "#9ca3af" }}>Generated via PropertyVault UK · propertyplatform.vercel.app</p>
+                <p style={{ fontSize: 10, color: "#9ca3af" }}>Made with PropertyVault UK · www.propertyvaultuk.co.uk. Not an official form</p>
                 <p style={{ fontSize: 10, color: "#9ca3af" }}>Renters' Rights Act 2025 · England only · For information purposes</p>
               </div>
             </div>

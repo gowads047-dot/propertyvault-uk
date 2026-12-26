@@ -5,7 +5,7 @@ import { useSearchParams, useRouter, useParams } from "next/navigation";
 import Link from "@/components/ui/Link";
 import { uploadTenantAttachment } from "@/lib/tenant-upload";
 
-const S = { bg: "#f8f7f5", card: "white", ink: "#1a2942", ink2: "rgba(26,41,66,0.55)", border: "rgba(26,41,66,0.1)", accent: "#1a2942" };
+const S = { bg: "#f8f7f5", card: "white", ink: "#1a2942", ink2: "rgba(26,41,66,0.72)", border: "rgba(26,41,66,0.1)", accent: "#1a2942" };
 
 type Update = { id: string; author_type: string; author_name: string; message: string; status_change: string | null; attachments: { url: string; name: string; type: string }[]; created_at: string };
 type Issue = { id: string; title: string; category: string; priority: string; status: string; description: string; created_at: string; tenant_name: string };
@@ -94,7 +94,7 @@ function IssueThreadInner() {
             <span style={{ fontSize: 20 }}>✅</span>
             <div>
               <p style={{ fontWeight: 700, fontSize: 14, color: "#15803d" }}>Issue submitted successfully</p>
-              <p style={{ fontSize: 12, color: "rgba(26,41,66,0.5)" }}>Your landlord has been notified by email. You&apos;ll hear back soon.</p>
+              <p style={{ fontSize: 12, color: "rgba(26,41,66,0.72)" }}>Your landlord has been notified by email. You&apos;ll hear back soon.</p>
             </div>
           </div>
         )}

@@ -256,10 +256,10 @@ export default function Top20BTLPostcodesPage() {
             Already own a Midlands property?
           </h2>
           <p className="text-white/70 mb-6">
-            Skip the void risk. We&apos;ll lease it from you and pay a fixed monthly rent for 3–5 years — whether it&apos;s occupied or not.
+            We are planning a service that would lease homes for 3–5 years at a fixed monthly rent. It has not started yet.
           </p>
           <Link href="/guaranteed-rent" className="btn-gold">
-            Get a Free Rent Estimate →
+            How it will work →
           </Link>
         </div>
       </section>

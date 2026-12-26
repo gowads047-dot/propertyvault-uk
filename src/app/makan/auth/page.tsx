@@ -103,8 +103,8 @@ export default function AuthPage() {
             <input id="auth-password" type="password" value={password} onChange={e => setPassword(e.target.value)} required className="h-input" placeholder={mode === "signup" ? "At least 6 characters" : "Your password"} />
           </div>
 
-          {error && <div className="p-3 rounded-lg text-sm font-medium" style={{ background: "#fef2f2", color: "#dc2626" }}>{error}</div>}
-          {success && <div className="p-3 rounded-lg text-sm font-medium" style={{ background: "var(--h-green-light)", color: "var(--h-green)" }}>{success}</div>}
+          {error && <div role="alert" className="p-3 rounded-lg text-sm font-medium" style={{ background: "#fef2f2", color: "#dc2626" }}>{error}</div>}
+          {success && <div role="status" className="p-3 rounded-lg text-sm font-medium" style={{ background: "var(--h-green-light)", color: "var(--h-green)" }}>{success}</div>}
 
           <button type="submit" disabled={loading} className="h-btn h-btn-primary w-full !py-3.5">
             {loading ? "..." : mode === "login" ? "Log in" : "Create account"}

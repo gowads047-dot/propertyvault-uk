@@ -28,15 +28,15 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What is guaranteed rent and how does it work for UK landlords?",
-    a: "Guaranteed rent is an arrangement where a property management company leases your property directly from you for an agreed term — typically 3 to 5 years — and pays you a fixed monthly rent whether or not the property is occupied. The company handles all tenant management, maintenance, and compliance. You receive the same amount on the same date every month regardless of voids or tenant issues.",
+    a: "Guaranteed rent is an arrangement where a property management company leases your property directly from you for an agreed term — typically 3 to 5 years — and pays you a fixed monthly rent whether or not the property is occupied. The company handles all tenant management, maintenance, and compliance. The lease should set the amount and the payment date. The promise is only as good as the company making it.",
   },
   {
     q: "How much less will I receive under a guaranteed rent scheme?",
-    a: "Guaranteed rent providers typically offer 80–90% of the open market rent. However, when you account for the hidden costs of self-managing — letting agent fees (typically 10%), void periods, maintenance, compliance costs, and tenant-find fees — guaranteed rent often puts more money in your pocket than self-managing. On a £1,000 per month property, self-managed net income after deductions is often closer to £725–800 per month.",
+    a: "Guaranteed rent providers typically offer 80–90% of the open market rent. However, when you account for the hidden costs of self-managing — letting agent fees (typically 10%), void periods, maintenance, compliance costs, and tenant-find fees — the gap can be smaller than it looks. Work it out with your own figures.",
   },
   {
     q: "Who are the tenants in a guaranteed rent scheme?",
-    a: "Guaranteed rent providers typically work with local councils and housing associations to house tenants referred through local authority housing programmes. The provider acts as the tenant in your lease agreement — they sublet to the occupants. You have no direct tenancy relationship with the end occupants and no responsibility for managing them.",
+    a: "Guaranteed rent providers typically work with local councils and housing associations to house tenants referred through local authority housing programmes. The provider acts as the tenant in your lease agreement — they sublet to the occupants. The provider manages the occupants, but as the owner you keep some legal duties.",
   },
   {
     q: "What happens to my property at the end of a guaranteed rent lease?",
@@ -70,9 +70,9 @@ export default function GuaranteedRentArticle() {
             <li>A guaranteed rent provider assesses your property — its condition, location, and rental potential</li>
             <li>They make you a guaranteed rent offer, typically 80-90% of the open market rent</li>
             <li>If you accept, a lease agreement is signed for an agreed term (usually 3-5 years)</li>
-            <li>From day one, you receive your guaranteed rent on the same date every month</li>
-            <li>The provider handles everything — tenant sourcing, management, maintenance, and compliance</li>
-            <li>At the end of the lease, the property is returned in the condition it was at the start (fair wear and tear excepted)</li>
+            <li>The provider pays the rent on the dates in the lease</li>
+            <li>The provider finds and manages the occupants. The lease says who pays for repairs and certificates</li>
+            <li>At the end of the lease, the property should come back in the condition the lease requires</li>
           </ol>
 
           <h2 className="text-xl font-bold text-navy-800 mt-8" style={{ fontFamily: "var(--font-family-heading)" }}>Who Provides Guaranteed Rent?</h2>
@@ -80,7 +80,7 @@ export default function GuaranteedRentArticle() {
           <p>This means guaranteed rent providers are often part of the social housing ecosystem, working to address the UK&apos;s housing shortage while offering landlords a hands-off income solution.</p>
 
           <h2 className="text-xl font-bold text-navy-800 mt-8" style={{ fontFamily: "var(--font-family-heading)" }}>The Real Numbers: Is It Actually Worth It?</h2>
-          <p>The headline rent is lower — typically 80-90% of market rate. But when you factor in the hidden costs of self-managing, guaranteed rent often puts more money in your pocket:</p>
+          <p>The headline rent is lower — typically 80-90% of market rate. But when you factor in the hidden costs of self-managing, the gap can be smaller than it looks. This example uses made-up costs, so put in your own:</p>
 
           <div className="bg-navy-50 rounded-xl p-6 text-sm not-prose">
             <p className="font-bold text-navy-800 mb-3">Example: 3-bed house, market rent £1,000/month</p>
@@ -103,13 +103,13 @@ export default function GuaranteedRentArticle() {
             <div className="bg-green-50 rounded-xl p-5">
               <h3 className="font-bold text-green-800 text-sm mb-2">Advantages</h3>
               <ul className="space-y-1 text-xs text-green-700">
-                <li>✓ Guaranteed income — no void periods</li>
-                <li>✓ Zero management responsibility</li>
+                <li>✓ Fixed rent, even when empty</li>
+                <li>✓ Less day-to-day management</li>
                 <li>✓ No letting agent fees</li>
-                <li>✓ Maintenance handled by provider</li>
-                <li>✓ Compliance managed for you</li>
+                <li>✓ Some maintenance handled by provider</li>
+                <li>✓ Help with some checks</li>
                 <li>✓ Long-term lease security (3-5 years)</li>
-                <li>✓ Property returned in condition</li>
+                <li>✓ One tenant to deal with</li>
               </ul>
             </div>
             <div className="bg-red-50 rounded-xl p-5">
@@ -119,7 +119,7 @@ export default function GuaranteedRentArticle() {
                 <li>✗ Less control over tenant selection</li>
                 <li>✗ Long lease commitment</li>
                 <li>✗ Potential for higher wear and tear</li>
-                <li>✗ Quality of provider varies — research carefully</li>
+                <li>✗ If the provider fails, the rent stops</li>
                 <li>✗ Slower rent increases during lease term</li>
               </ul>
             </div>
@@ -135,7 +135,7 @@ export default function GuaranteedRentArticle() {
           </ul>
 
           <h2 className="text-xl font-bold text-navy-800 mt-8" style={{ fontFamily: "var(--font-family-heading)" }}>Guaranteed Rent in Your Area</h2>
-          <p>Guaranteed rent schemes are available across the UK, with particularly strong demand in the Midlands. The elimination of <Link href="/calculators/void-period" className="text-gold-600 font-semibold">void periods</Link> alone can make guaranteed rent the more profitable option — we cover:</p>
+          <p>Guaranteed rent schemes are available across the UK, with particularly strong demand in the Midlands. The elimination of <Link href="/calculators/void-period" className="text-gold-600 font-semibold">void periods</Link> is the main attraction. We plan to start in:</p>
           <div className="not-prose flex flex-wrap gap-3 mt-3">
             <Link href="/guaranteed-rent/birmingham" className="px-4 py-2 bg-navy-50 text-navy-700 rounded-lg text-sm font-medium hover:bg-navy-100">Birmingham →</Link>
             <Link href="/guaranteed-rent/nottingham" className="px-4 py-2 bg-navy-50 text-navy-700 rounded-lg text-sm font-medium hover:bg-navy-100">Nottingham →</Link>

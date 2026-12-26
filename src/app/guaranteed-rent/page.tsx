@@ -23,7 +23,7 @@ const serviceSchema = {
     name: "PropertyVault UK",
     url: "https://www.propertyvaultuk.co.uk",
   },
-  description: "Fixed monthly rental income for landlords for 3–5 years with no voids, no management, and no arrears. PropertyVault UK pays you whether the property is occupied or not.",
+  description: "A planned guaranteed rent service for landlords: a 3–5 year lease with a fixed monthly rent. Not taking on properties yet.",
   serviceType: "Guaranteed Rent",
   areaServed: [
     { "@type": "City", name: "Birmingham" },
@@ -33,21 +33,6 @@ const serviceSchema = {
     { "@type": "City", name: "Coventry" },
     { "@type": "City", name: "Sheffield" },
   ],
-  offers: {
-    "@type": "Offer",
-    description: "Free rent estimate — no obligation. Get a guaranteed rent figure for your property within 48 hours.",
-    price: "0",
-    priceCurrency: "GBP",
-    url: "https://www.propertyvaultuk.co.uk/guaranteed-rent",
-  },
-  hasOfferCatalog: {
-    "@type": "OfferCatalog",
-    name: "Guaranteed Rent Terms",
-    itemListElement: [
-      { "@type": "Offer", name: "3-Year Guaranteed Rent Lease" },
-      { "@type": "Offer", name: "5-Year Guaranteed Rent Lease" },
-    ],
-  },
 };
 
 const breadcrumbSchema = {
@@ -60,26 +45,26 @@ const breadcrumbSchema = {
 };
 
 const guaranteedRentFaqs = [
-  { q: "How much rent will I receive with guaranteed rent?", a: "Typically 80-90% of market rent. You pay no agent fee, carry no void risk and we cover day-to-day repairs and the compliance certificates, so the gap narrows once those are counted. Against a letting agent that usually leaves you ahead; against managing it yourself the two land close together, and what you gain is certainty rather than income. The worked example above shows both, with every assumption listed." },
-  { q: "Is this the same as rent-to-rent?", a: "Structurally, yes — and you should hear that from us rather than find it out. We take a lease on your property for three to five years, pay you a fixed rent whether it is occupied or not, and place the occupier ourselves. The Property Redress Scheme describes guaranteed rent and rent-to-rent as the same arrangement, and this site's own guide to rent-to-rent defines the model in the same terms we use here: a three-to-five-year lease at 10-20% below market rent. What differs between operators is not the structure, it is who is doing it and what the lease says. That is why our lease terms are on the table before you commit to anything, why we tell you to get your mortgage lender's answer in writing first, and why we say plainly that we are a private company rather than a council or a housing association." },
-  { q: "Do I still own my property with guaranteed rent?", a: "Yes — you retain 100% ownership. We lease the property from you under a formal agreement, similar to a commercial tenant. You can sell at any time, subject to the lease terms." },
+  { q: "How much rent would I receive with guaranteed rent?", a: "We expect 80-90% of market rent. You would pay no agent fee and carry no void risk while the lease is paid, and we would cover day-to-day repairs and the compliance certificates, so the gap narrows once those are counted. Against a letting agent that usually leaves you ahead; against managing it yourself the two land close together, and what you gain is certainty rather than income. The worked example above shows both, with every assumption listed." },
+  { q: "Is this the same as rent-to-rent?", a: "Structurally, yes — and you should hear that from us rather than find it out. We would take a lease on your property for three to five years, pay you a fixed rent whether it is occupied or not, and place the occupier ourselves. The Property Redress Scheme describes guaranteed rent and rent-to-rent as the same arrangement, and this site's own guide to rent-to-rent defines the model in the same terms we use here: a three-to-five-year lease at 10-20% below market rent. What differs between operators is not the structure, it is who is doing it and what the lease says. That is why our lease terms are on the table before you commit to anything, why we tell you to get your mortgage lender's answer in writing first, and why we say plainly that we are a private company rather than a council or a housing association." },
+  { q: "Do I still own my property with guaranteed rent?", a: "Yes — you retain 100% ownership. We would lease the property from you under a formal agreement, similar to a commercial tenant. Selling during the lease would be subject to its terms." },
   { q: "What types of property qualify for guaranteed rent?", a: "Most residential properties qualify — houses, flats, bungalows, and HMOs from 1 bedroom upwards. The property must meet basic habitability and safety standards." },
-  { q: "Who are the tenants in a guaranteed rent scheme?", a: "Tenants are sourced, referenced and managed entirely by our team. You have no direct contact with them — we handle referencing, day-to-day management, maintenance and any issues that arise for the length of the lease." },
-  { q: "What about repairs and maintenance with guaranteed rent?", a: "We handle the day-to-day at our cost for the length of the lease — tenant-reported repairs, general wear and tear and routine maintenance. As the owner you remain responsible for the building structure, buildings insurance, the boiler and any major electrical work. We arrange and coordinate that work and notify you in advance, but the cost sits with you." },
+  { q: "Who are the tenants in a guaranteed rent scheme?", a: "We would find, reference and manage the tenants. You would have no direct contact with them — we would handle referencing, day-to-day management, maintenance and any issues that arise for the length of the lease." },
+  { q: "What about repairs and maintenance with guaranteed rent?", a: "We would handle the day-to-day at our cost for the length of the lease — tenant-reported repairs, general wear and tear and routine maintenance. As the owner you would remain responsible for the building structure, buildings insurance, the boiler and any major electrical work. We would arrange that work and tell you in advance, but the cost would be yours." },
   { q: "How long is a guaranteed rent lease?", a: "Typically 3-5 years. Longer leases provide greater income security and may attract a higher guaranteed rent amount." },
-  { q: "How quickly can guaranteed rent start?", a: "Once you accept our offer, we can typically complete the lease within 7-14 days. Your first guaranteed rent payment follows shortly after." },
-  { q: "What areas do you cover for guaranteed rent?", a: "We currently operate across Birmingham, Nottingham, Derby, Leicester, Coventry, and Sheffield — and the surrounding areas within approximately 30 minutes of each city centre." },
+  { q: "How quickly can guaranteed rent start?", a: "We are not taking on properties yet, so we cannot give a date. Register your interest and we will tell you when we start." },
+  { q: "What areas will you cover for guaranteed rent?", a: "We plan to start in Birmingham, Nottingham, Derby, Leicester, Coventry, and Sheffield — and the surrounding areas within approximately 30 minutes of each city centre." },
   { q: "Is guaranteed rent better than using a letting agent?", a: "On the worked example above it is about £1,326 a year better, because you are not paying the 8-12% management fee on top of the voids, maintenance and compliance every landlord carries. Whether that holds for your property depends on your own numbers — a property that never sits empty and rarely needs work narrows the gap considerably." },
-  { q: "What happens at the end of a guaranteed rent lease?", a: "Your property is returned in the condition it was at the start of the lease (fair wear and tear excepted). You can then renew the lease with us, let privately, or sell." },
+  { q: "What happens at the end of a guaranteed rent lease?", a: "Your property would be returned in the condition it was at the start of the lease (fair wear and tear excepted). You could then renew the lease with us, let privately, or sell." },
 ];
 
 export const metadata: Metadata = {
   title: "Guaranteed Rent for Landlords | PropertyVault UK",
-  description: "Guaranteed rent for Midlands landlords: a fixed income for 3-5 years, no voids, no management. Birmingham, Nottingham, Derby, Leicester, Coventry, Sheffield.",
+  description: "Guaranteed rent for Midlands landlords: how a 3-5 year lease at a fixed rent works, and its limits. Planned for Birmingham, Nottingham, Derby, Leicester, Coventry, Sheffield.",
   alternates: { canonical: "https://www.propertyvaultuk.co.uk/guaranteed-rent/" },
   openGraph: {
     title: "Guaranteed Rent for Landlords | PropertyVault UK",
-    description: "No voids, no management, guaranteed income for 3–5 years. We pay you every month whether the property is occupied or not.",
+    description: "Coming soon: a 3–5 year lease at a fixed monthly rent. How it would work, and its limits.",
     type: "website",
     url: "https://www.propertyvaultuk.co.uk/guaranteed-rent/",
     siteName: "PropertyVault UK",
@@ -88,7 +73,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Guaranteed Rent for Landlords | PropertyVault UK",
-    description: "No voids, no management, guaranteed income for 3–5 years across Birmingham, Nottingham, Derby, Leicester, Coventry and Sheffield.",
+    description: "Coming soon: a 3–5 year lease at a fixed monthly rent in Birmingham, Nottingham, Derby, Leicester, Coventry and Sheffield.",
   },
 };
 
@@ -114,10 +99,10 @@ export default function GuaranteedRentPage() {
               <span className="block text-gradient-gold">Guaranteed.</span>
             </h1>
             <p className="text-xl text-navy-200 mb-4 max-w-2xl mx-auto">
-              We lease your property and pay you every month for 3-5 years. No voids. No tenants to manage. No fees. Just income.
+              How it will work: we would lease your property for 3-5 years, pay you a fixed rent each month and manage the tenants.
             </p>
             <p className="text-gold-400 font-bold text-lg mb-8">
-              Even if the property sits empty — you still get paid.
+              The rent is due to you even if the property is empty.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a href="https://calendly.com/gowads047/30min" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-gold-400 text-navy-900 font-bold rounded-xl hover:bg-gold-300 transition-all shadow-lg text-lg">
@@ -146,7 +131,7 @@ export default function GuaranteedRentPage() {
             <span>Paying agent fees?</span>
             <span>Compliance headaches?</span>
           </div>
-          <p className="text-center text-red-800 font-bold mt-2">All of this disappears with guaranteed rent.</p>
+          <p className="text-center text-red-800 font-bold mt-2">Guaranteed rent is one way to pass these to someone else, for a lower rent.</p>
         </div>
       </section>
 
@@ -159,12 +144,12 @@ export default function GuaranteedRentPage() {
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {[
-              { title: "Guaranteed Monthly Rent", desc: "Same amount. Same date. Every single month. Whether the property is occupied or not." },
-              { title: "No Void Periods For You", desc: "Your rent is paid on the same date each month for the length of the lease, whether or not the property is occupied." },
-              { title: "We Handle Everything", desc: "Tenant sourcing, management, maintenance, compliance, inspections — all us." },
-              { title: "No Agent Fees", desc: "No tenant-find fees. No management percentage. No renewal charges. No hidden costs." },
+              { title: "Guaranteed Monthly Rent", desc: "A fixed amount, due on the same date each month, whether the property is occupied or not." },
+              { title: "No Void Periods For You", desc: "Your rent would be due on the same date each month for the length of the lease, whether or not the property is occupied." },
+              { title: "Day-to-day Management", desc: "We would find and manage tenants, do routine repairs and arrange safety checks. Structure, boiler and major electrics stay with you." },
+              { title: "No Agent Fees", desc: "No tenant-find fees. No management percentage. No renewal charges. You keep the owner costs listed at the top of this page." },
               { title: "3-5 Year Lease", desc: "Long-term security. One agreement. Guaranteed income for years, not months." },
-              { title: "Property Protected", desc: "Regular inspections. Professional management. Returned in condition at end of lease." },
+              { title: "Regular Inspections", desc: "We inspect during the lease and return the property in the condition it started in, except for fair wear and tear." },
             ].map((b) => (
               <div key={b.title} className="bg-white rounded-2xl border border-navy-100 p-6 card-hover">
                 <h3 className="font-bold text-navy-800 mb-1">{b.title}</h3>
@@ -243,7 +228,8 @@ export default function GuaranteedRentPage() {
               it yourself it is about {money(GR.vsSelfManaging)} — close enough that the honest answer
               is &ldquo;similar money, far less work&rdquo; rather than &ldquo;you earn more&rdquo;.
               What you are really buying is certainty: the guaranteed column does not move if the
-              property sits empty for three months or the boiler needs replacing.
+              property sits empty for three months. It does not cover big owner costs such as a new boiler, which
+              stay with you in every column.
             </p>
           </div>
 
@@ -280,10 +266,10 @@ export default function GuaranteedRentPage() {
           </div>
           <div className="space-y-5">
             {[
-              { step: "1", title: "Get in touch", desc: "Fill in the form below or WhatsApp us. Tell us about your property. We respond within 24 hours." },
-              { step: "2", title: "Free property visit", desc: "We visit your property — no cost, no obligation. We assess the condition and rental potential." },
-              { step: "3", title: "Receive your offer", desc: "Within 48 hours, you get a guaranteed rent offer. Take as long as you need to decide." },
-              { step: "4", title: "Sign and start earning", desc: "Accept the offer, sign the lease, and your guaranteed rent starts immediately." },
+              { step: "1", title: "Get in touch", desc: "Fill in the form below or WhatsApp us. Tell us about your property and we will reply by email." },
+              { step: "2", title: "Free property visit", desc: "When we start, we visit your property — no cost, no obligation. We assess the condition and rental potential." },
+              { step: "3", title: "Receive your offer", desc: "You get a written offer. Take advice, check with your lender and insurer, and take as long as you need." },
+              { step: "4", title: "Sign the lease", desc: "If you accept, the lease says when rent starts and what happens if either side breaks it." },
             ].map((s) => (
               <div key={s.step} className="flex gap-5 items-start">
                 <div className="flex-shrink-0 w-12 h-12 gradient-navy rounded-2xl flex items-center justify-center shadow-md">
@@ -302,8 +288,8 @@ export default function GuaranteedRentPage() {
       {/* Areas */}
       <section className="section-padding gradient-navy">
         <div className="container-max text-center">
-          <h2 className="text-2xl md:text-3xl font-extrabold text-white mb-3" style={{ fontFamily: "var(--font-family-heading)" }}>Areas We Cover</h2>
-          <p className="text-navy-200 text-sm mb-8">We are actively looking for properties in these areas right now.</p>
+          <h2 className="text-2xl md:text-3xl font-extrabold text-white mb-3" style={{ fontFamily: "var(--font-family-heading)" }}>Areas We Plan to Cover</h2>
+          <p className="text-navy-200 text-sm mb-8">We plan to start in these areas.</p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-4xl mx-auto">
             {[
               { city: "Birmingham", areas: "Edgbaston, Erdington, Handsworth, Small Heath, Sparkhill, Aston, Kings Heath, Moseley, and all B postcodes", href: "/guaranteed-rent/birmingham" },
@@ -324,7 +310,7 @@ export default function GuaranteedRentPage() {
           <div className="mt-10 max-w-xl mx-auto glass rounded-2xl p-6 text-center">
             <p className="text-xs font-bold text-gold-400 uppercase tracking-widest mb-2">Coming Soon</p>
             <h3 className="text-lg font-extrabold text-white mb-2" style={{ fontFamily: "var(--font-family-heading)" }}>Outside the Midlands?</h3>
-            <p className="text-sm text-navy-200 mb-4">We are expanding. Get on the waitlist and be first to know when we launch in your area.</p>
+            <p className="text-sm text-navy-200 mb-4">Tell us where your property is and we will let you know if we start there.</p>
             <a href={`https://wa.me/447415721628?text=${encodeURIComponent("Hi, I'm interested in guaranteed rent for my property but I'm outside the Midlands. I'd like to be added to your expansion waitlist.")}`}
               target="_blank" rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-900 font-bold text-sm px-6 py-3 rounded-xl transition-colors">
@@ -377,7 +363,7 @@ export default function GuaranteedRentPage() {
           <div className="text-center mb-8">
             <p className="text-gold-600 font-bold text-xs uppercase tracking-widest mb-2">Try it now</p>
             <h2 className="text-2xl md:text-3xl font-extrabold text-navy-800" style={{ fontFamily: "var(--font-family-heading)" }}>
-              See What We&apos;d Pay You
+              See an Example Figure
             </h2>
             <p className="text-navy-500 text-sm mt-2">2 questions. Instant estimate. No sign-up needed.</p>
           </div>
@@ -389,8 +375,8 @@ export default function GuaranteedRentPage() {
       <section id="enquiry" className="section-padding bg-navy-50/40">
         <div className="container-max max-w-2xl">
           <div className="text-center mb-8">
-            <h2 className="text-2xl md:text-3xl font-extrabold text-navy-800" style={{ fontFamily: "var(--font-family-heading)" }}>Book Your Free Valuation</h2>
-            <p className="text-navy-500 text-sm mt-2">Choose how you&apos;d like to get started — we respond within 2 hours.</p>
+            <h2 className="text-2xl md:text-3xl font-extrabold text-navy-800" style={{ fontFamily: "var(--font-family-heading)" }}>Register Your Interest</h2>
+            <p className="text-navy-500 text-sm mt-2">Tell us about your property, or ask a question first.</p>
           </div>
 
           {/* Dual contact CTA */}
@@ -405,7 +391,7 @@ export default function GuaranteedRentPage() {
               className="flex flex-col items-center gap-2 px-6 py-5 bg-green-500 text-[#0b2e18] font-bold rounded-2xl hover:bg-green-600 transition-all shadow-xl hover:-translate-y-1 text-center">
               <svg className="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
               <span className="text-base">Message on WhatsApp</span>
-              <span className="text-xs text-[#0b2e18]/85 font-normal">Instant reply during business hours</span>
+              <span className="text-xs text-[#0b2e18]/85 font-normal">Ask us a question</span>
             </a>
           </div>
 
@@ -418,14 +404,14 @@ export default function GuaranteedRentPage() {
       {/* Final urgency CTA */}
       <section className="gradient-navy py-12">
         <div className="container-max max-w-2xl text-center px-4">
-          <p className="text-gold-400 font-bold text-sm mb-2">Don&apos;t let another month of rent slip away</p>
-          <h2 className="text-2xl md:text-3xl font-extrabold text-white mb-4" style={{ fontFamily: "var(--font-family-heading)" }}>Every month without guaranteed rent is money you&apos;re losing.</h2>
+          <p className="text-gold-400 font-bold text-sm mb-2">Interested?</p>
+          <h2 className="text-2xl md:text-3xl font-extrabold text-white mb-4" style={{ fontFamily: "var(--font-family-heading)" }}>Ask us how it would work for your property.</h2>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a href="https://calendly.com/gowads047/30min" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-gold-400 text-navy-900 font-bold rounded-xl hover:bg-gold-300 transition-all shadow-lg">
               <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" strokeWidth={2.5} stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" /></svg>
               Book a Free Call
             </a>
-            <a href="#enquiry" className="btn-primary !py-4 !px-8">Get a Free Quote →</a>
+            <a href="#enquiry" className="btn-primary !py-4 !px-8">Register interest →</a>
             <a href="https://wa.me/447415721628?text=Hi%2C%20I%27m%20interested%20in%20guaranteed%20rent%20for%20my%20property." target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 px-6 py-4 bg-green-500 text-[#0b2e18] font-bold rounded-xl hover:bg-green-600 transition-all">
               <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
               WhatsApp

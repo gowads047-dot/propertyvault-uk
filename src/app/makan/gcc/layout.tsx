@@ -3,8 +3,8 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   alternates: { canonical: "https://www.propertyvaultuk.co.uk/makan/gcc/" },
   title: "GCC Buyers — Investing in UK Property | Makan by PropertyVault",
-  description: "For GCC nationals buying UK property: non-resident SDLT calculator, the purchase step by step, halal finance, and guaranteed rent for overseas landlords.",
-  keywords: "GCC property investment UK, Saudi Arabia UK property, UAE UK property, non-resident stamp duty UK, SDLT calculator non-resident, buy UK property from Gulf, halal mortgage UK, guaranteed rent overseas landlord",
+  description: "For GCC nationals buying UK property: non-resident SDLT calculator, the purchase step by step, and halal finance.",
+  keywords: "GCC property investment UK, Saudi Arabia UK property, UAE UK property, non-resident stamp duty UK, SDLT calculator non-resident, buy UK property from Gulf, halal mortgage UK",
   openGraph: {
     title: "Buying UK Property from the Gulf — GCC Investor Guide",
     description: "Free SDLT calculator for non-UK residents. Step-by-step guide for GCC nationals buying UK property. Available in Arabic and English.",

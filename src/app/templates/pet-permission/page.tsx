@@ -200,7 +200,7 @@ export default function PetPermission() {
                   <div style={{ background: "#fafafa", border: "1px solid #e5e7eb", padding: 12, marginBottom: 16, fontSize: 11.5, color: "#374151", lineHeight: 1.7 }}>
                     {refusalReason || "_______________"}
                   </div>
-                  <p style={{ fontSize: 11.5, color: "#374151", lineHeight: 1.8 }}>If you disagree with this decision, you may refer the matter to the Private Rented Sector Ombudsman or seek independent legal advice.</p>
+                  <p style={{ fontSize: 11.5, color: "#374151", lineHeight: 1.8 }}>If you disagree with this decision, you can get free advice from Shelter or Citizens Advice, or seek legal advice about challenging it in court.</p>
                 </>
               )}
 

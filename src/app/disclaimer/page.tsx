@@ -21,7 +21,7 @@ export default function DisclaimerPage() {
       <section className="gradient-navy py-12 md:py-16">
         <div className="container-max px-4">
           <h1 className="text-3xl md:text-4xl font-bold text-white mb-2">Disclaimer</h1>
-          <p className="text-navy-200 text-sm">Last updated: June 2026</p>
+          <p className="text-navy-200 text-sm">Last updated: 26 December 2026</p>
         </div>
       </section>
 
@@ -81,18 +81,18 @@ export default function DisclaimerPage() {
           </div>
 
           <div>
-            <h2 className="text-xl font-bold text-navy-800 mb-3">Case Studies and Testimonials</h2>
-            <p>Case studies, worked examples, success stories, and testimonials featured on this website are for illustrative purposes only. They may be based on real experiences (with details changed for privacy) or may be hypothetical examples. Individual results vary significantly. The success of other investors does not guarantee that you will achieve similar results.</p>
+            <h2 className="text-xl font-bold text-navy-800 mb-3">Case Studies</h2>
+            <p>The case studies and worked examples on this website are made up to show how the sums work. They are not real people, customers or results.</p>
           </div>
 
           <div>
-            <h2 className="text-xl font-bold text-navy-800 mb-3">Affiliate and Commercial Relationships</h2>
-            <p>This website contains affiliate links and commercial partnerships. We may earn commissions from products and services recommended on this site. While we strive to recommend only products and services we believe provide genuine value, the existence of commercial relationships creates a potential conflict of interest. You should conduct your own research before purchasing any product or service.</p>
+            <h2 className="text-xl font-bold text-navy-800 mb-3">Links to Other Companies</h2>
+            <p>We do not receive a commission from the links on this website. If that changes, we will say so next to the link. Do your own research before you buy from another company.</p>
           </div>
 
           <div>
             <h2 className="text-xl font-bold text-navy-800 mb-3">Third-Party Content</h2>
-            <p>This website may include content from third-party contributors, guest authors, and community members. Views expressed by third parties are their own and do not necessarily reflect the views of PropertyVault UK. We do not verify the qualifications, accuracy, or completeness of third-party content.</p>
+            <p>Listings and messages on Makan are written by the people who post them. We do not check all of them.</p>
           </div>
 
           <div>
@@ -102,7 +102,7 @@ export default function DisclaimerPage() {
 
           <div>
             <h2 className="text-xl font-bold text-navy-800 mb-3">Seek Professional Advice</h2>
-            <p className="font-semibold text-navy-800">Before making any property investment, financial, legal, or tax decision, you should seek independent professional advice from appropriately qualified and regulated professionals. PropertyVault UK accepts no liability for any loss or damage arising from decisions made based on the content of this website.</p>
+            <p className="font-semibold text-navy-800">Before making any property investment, financial, legal, or tax decision, you should seek independent professional advice from appropriately qualified and regulated professionals. Nothing on this page limits our legal responsibility to you: see our Terms of Use.</p>
           </div>
         </div>
       </section>

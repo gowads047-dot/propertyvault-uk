@@ -3,12 +3,18 @@ import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
 const create = vi.fn();
 vi.mock("stripe", () => ({ default: class { checkout = { sessions: { create: (p: unknown) => create(p) } }; } }));
 
+const lookup = vi.fn();
+vi.mock("@supabase/supabase-js", () => ({
+  createClient: () => ({ from: () => ({ select: () => ({ eq: () => ({ maybeSingle: () => lookup() }) }) }) }),
+}));
+
 const verified = vi.fn();
 vi.mock("@/lib/server-auth", () => ({ getVerifiedUser: (req: Request) => verified(req) }));
 
 beforeEach(() => {
   vi.resetModules();
   create.mockReset().mockResolvedValue({ url: "https://checkout.stripe.com/c/pay/cs_test" });
+  lookup.mockReset().mockResolvedValue({ data: null, error: null });
   verified.mockReset().mockResolvedValue({ id: "user-1", email: "landlord@email.com" });
   process.env.NEXT_PUBLIC_SUPABASE_URL = "https://stub.supabase.co";
   process.env.SUPABASE_SERVICE_ROLE_KEY = "stub-service-key";
@@ -41,6 +47,20 @@ describe("/api/rentura/subscribe", () => {
     expect(params.customer_email).toBe("landlord@email.com");
     expect(params.metadata.userId).toBe("user-1");
     expect(params.subscription_data.metadata.userId).toBe("user-1");
+  });
+
+  it.each(["active", "trialing", "past_due"])("refuses a second subscription while one is %s", async status => {
+    lookup.mockResolvedValue({ data: { status }, error: null });
+    const { POST } = await import("./route");
+    expect((await POST(post())).status).toBe(409);
+    expect(create).not.toHaveBeenCalled();
+  });
+
+  it("does not open a checkout when the lookup fails", async () => {
+    lookup.mockResolvedValue({ data: null, error: { message: "down" } });
+    const { POST } = await import("./route");
+    expect((await POST(post())).status).toBe(500);
+    expect(create).not.toHaveBeenCalled();
   });
 
   it("refuses without a session, before touching Stripe", async () => {

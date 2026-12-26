@@ -29,7 +29,7 @@ export default function BRRRAcademyPage() {
           <div className="max-w-3xl">
             <p className="text-gold-400 font-semibold text-sm uppercase tracking-wider mb-3">BRRR Academy</p>
             <h1 className="text-3xl md:text-5xl font-bold text-white mb-4">Master the BRRR Strategy</h1>
-            <p className="text-navy-200 text-lg">Buy, Refurbish, Rent, Refinance — the proven method used by thousands of UK investors to scale property portfolios by recycling capital. Learn every step in detail.</p>
+            <p className="text-navy-200 text-lg">Buy, Refurbish, Rent, Refinance — a way some investors reuse the same capital across several properties. It can lose money. Learn every step in detail.</p>
           </div>
         </div>
       </section>

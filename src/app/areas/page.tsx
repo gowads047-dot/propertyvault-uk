@@ -365,7 +365,7 @@ export default function AreasPage() {
           <div className="mb-8 flex flex-wrap items-end gap-4">
             <div>
               <h2 className="text-2xl font-extrabold text-navy-800" style={{ fontFamily: "var(--font-family-heading)" }}>Midlands</h2>
-              <p className="text-navy-500 text-sm mt-1">Our core operating region — guaranteed rent available in Birmingham, Coventry, Leicester, Nottingham, Derby, and Sheffield.</p>
+              <p className="text-navy-500 text-sm mt-1">Our planned guaranteed rent service would start in Birmingham, Coventry, Leicester, Nottingham, Derby, and Sheffield.</p>
             </div>
             <Link href="/areas/postcodes" className="text-xs font-semibold text-gold-600 hover:text-gold-700 whitespace-nowrap">Postcode guides →</Link>
           </div>
@@ -409,10 +409,10 @@ export default function AreasPage() {
             Own a property in Birmingham, Coventry, Leicester, Nottingham, Derby, or Sheffield?
           </h2>
           <p className="text-navy-500 mb-6">
-            We&apos;ll lease it from you and pay a fixed monthly income for 3–5 years. No voids, no management, no fees.
+            We are planning a service that would lease homes for 3–5 years at a fixed monthly rent. It has not started yet.
           </p>
           <Link href="/guaranteed-rent" className="btn-gold">
-            Check your property qualifies →
+            How it will work →
           </Link>
         </div>
       </section>

@@ -442,6 +442,8 @@ html.dark .makan { background: var(--h-bg) !important; }
 html.dark .makan .bg-white { background-color: #ffffff !important; }
 html.dark .makan .bg-navy-50 { background-color: var(--h-bg) !important; }
 html.dark .makan .border-navy-100 { border-color: var(--h-border) !important; }
+/* The sticky header is bg-white/95: without this it turned navy in dark mode and the logo vanished (1.04:1). */
+html.dark .makan .bg-white\/95 { background-color: rgb(255 255 255 / 0.95); }
 html.dark .makan .text-navy-800 { color: var(--h-text) !important; }
 html.dark .makan .text-navy-700 { color: var(--h-text) !important; }
 html.dark .makan .text-navy-600 { color: var(--h-muted) !important; }

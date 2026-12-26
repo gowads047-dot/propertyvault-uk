@@ -2,29 +2,9 @@
 
 import { useState, useEffect } from "react";
 import Link from "@/components/ui/Link";
-import { consentSignals } from "@/lib/consent";
+import { applyConsent } from "@/lib/consent";
 import { loadGtag } from "@/lib/analytics";
-
-/**
- * The banner used to decide nothing.
- *
- * Google Analytics loaded from the root layout on every page for every
- * visitor, and these two buttons wrote "all" or "essential" into
- * localStorage and stopped there. Nothing read that value. "Essential Only"
- * left analytics running exactly as before, and the cookie policy's promise
- * that analytics cookies are used "only with your consent" was not true of
- * anybody.
- *
- * Consent Mode v2 fixes it at the source: layout.tsx now denies
- * analytics_storage before gtag loads, so no analytics cookie is written
- * until somebody says yes. These handlers are what says yes.
- *
- * gtag is defined by the consent-default script in the root layout, which
- * runs beforeInteractive, so it exists by the time anybody can click.
- */
-function tellGoogle(granted: boolean) {
-  window.gtag?.("consent", "update", consentSignals(granted));
-}
+import { captureAttribution } from "@/lib/attribution";
 
 /**
  * Rendered on the server, shown by default. It used to start hidden and
@@ -36,6 +16,9 @@ function tellGoogle(granted: boolean) {
  * paint and globals.css hides .cookie-banner under it, so nothing flashes;
  * the effect then takes it out of the tree as well.
  */
+// One style for both answers: refusing has to be as easy to see as accepting.
+const CHOICE = "px-5 py-2.5 text-sm font-semibold border border-white rounded-lg hover:bg-white/10 transition-colors";
+
 export function CookieConsent() {
   const [visible, setVisible] = useState(true);
 
@@ -46,15 +29,14 @@ export function CookieConsent() {
   }, []);
 
   function accept() {
-    localStorage.setItem("cookie_consent", "all");
-    tellGoogle(true);
+    applyConsent("all");
     loadGtag();
+    captureAttribution();
     setVisible(false);
   }
 
   function reject() {
-    localStorage.setItem("cookie_consent", "essential");
-    tellGoogle(false);
+    applyConsent("essential");
     setVisible(false);
   }
 
@@ -66,7 +48,7 @@ export function CookieConsent() {
         <div className="flex flex-col md:flex-row md:items-center gap-4">
           <div className="flex-1">
             <p className="text-sm leading-relaxed">
-              We use cookies to improve your experience, analyse site traffic, and support our marketing. Essential cookies are always active. You can choose to accept or reject analytics and marketing cookies.{" "}
+              We would like to use Google Analytics cookies to see how the site is used, and to remember which link brought you here. Nothing is set unless you allow it, and you can change your mind at any time.{" "}
               <Link href="/cookies" className="text-gold-400 underline hover:text-gold-300">
                 Read our Cookie Policy
               </Link>
@@ -75,15 +57,15 @@ export function CookieConsent() {
           <div className="flex gap-3 flex-shrink-0">
             <button
               onClick={reject}
-              className="px-5 py-2.5 text-sm font-semibold border border-white/30 rounded-lg hover:bg-white/10 transition-colors"
+              className={CHOICE}
             >
-              Essential Only
+              Reject analytics
             </button>
             <button
               onClick={accept}
-              className="px-5 py-2.5 text-sm font-semibold bg-gold-400 text-navy-900 rounded-lg hover:bg-gold-500 transition-colors"
+              className={CHOICE}
             >
-              Accept All
+              Allow analytics
             </button>
           </div>
         </div>

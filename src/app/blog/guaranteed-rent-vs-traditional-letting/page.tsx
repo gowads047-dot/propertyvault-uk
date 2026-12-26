@@ -128,9 +128,9 @@ export default function GuaranteedRentComparison() {
 
             <div className="not-prose bg-navy-800 rounded-2xl p-8 text-center my-8">
               <p className="text-gold-400 text-xs font-bold uppercase tracking-widest mb-2">Ready to compare?</p>
-              <h3 className="text-xl font-extrabold text-white mb-3" style={{ fontFamily: "var(--font-family-heading)" }}>Get a free guaranteed rent valuation</h3>
-              <p className="text-white/60 text-sm mb-5">We&apos;ll tell you exactly what your property would earn on a guaranteed rent contract — no obligation.</p>
-              <Link href="/guaranteed-rent" className="btn-gold">Book free valuation</Link>
+              <h3 className="text-xl font-extrabold text-white mb-3" style={{ fontFamily: "var(--font-family-heading)" }}>Our guaranteed rent service is coming soon</h3>
+              <p className="text-white/60 text-sm mb-5">Register your interest and we will tell you when we start.</p>
+              <Link href="/guaranteed-rent" className="btn-gold">How it will work</Link>
             </div>
           </div>
 

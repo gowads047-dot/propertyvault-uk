@@ -266,13 +266,12 @@ export default function NonResidentLandlordSchemePage() {
         <div className="container-max max-w-2xl text-center">
           <h2 className="text-2xl font-bold text-navy-800 mb-3">Living abroad and thinking about guaranteed rent?</h2>
           <p className="text-sm text-navy-600 leading-relaxed mb-6">
-            Apply for HMRC&rsquo;s approval first, then talk to us — with the approval reference, the
-            rent we agree is the rent you receive. Without it, HMRC&rsquo;s scheme has us deduct, and
-            we would rather tell you that now than in the first month.
+            Our service has not started yet. When it does, apply for HMRC&rsquo;s approval first: with it, the
+            agreed rent can be paid without tax taken off. Without it, a tenant or agent usually has to deduct tax.
           </p>
           <div className="flex flex-wrap gap-3 justify-center">
             <Link href="/guaranteed-rent#enquiry" className="btn-gold">
-              Get a rent estimate
+              How guaranteed rent will work
             </Link>
             <Link
               href="/guaranteed-rent/mortgage-lender"

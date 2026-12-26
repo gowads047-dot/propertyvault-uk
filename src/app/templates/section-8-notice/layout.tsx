@@ -1,21 +1,23 @@
 import type { Metadata } from "next";
+import { WithdrawnTemplate } from "@/components/templates/WithdrawnTemplate";
+import { ogImages } from "@/lib/site";
+
+const TITLE = "Section 8 Notice: Use the Official Form 3A";
+const DESC = "Our old Section 8 template has been withdrawn. Private landlords in England now use the official Form 3A from GOV.UK.";
 
 export const metadata: Metadata = {
-  title: "Free Section 8 Notice Template UK 2026 — Landlord Eviction Notice",
-  description: "Download a free Section 8 notice template for UK landlords. Covers all 17 grounds for possession. Updated for 2026. Use when tenants breach tenancy terms.",
-  keywords: "Section 8 notice template UK, free Section 8 notice, landlord eviction notice template, Section 8 grounds for possession, Section 8 notice 2026",
-  openGraph: {
-    title: "Free Section 8 Notice Template UK 2026 | PropertyVault",
-    description: "Free Section 8 notice template for UK landlords. All 17 grounds for possession covered — download instantly.",
-    type: "website",
-    url: "https://www.propertyvaultuk.co.uk/templates/section-8-notice/",
-    siteName: "PropertyVault UK",
-    images: [{ url: "https://www.propertyvaultuk.co.uk/opengraph-image/", width: 1200, height: 630, alt: "Free Section 8 Notice Template — PropertyVault UK" }],
-  },
-  twitter: { card: "summary_large_image", title: "Free Section 8 Notice Template UK 2026 | PropertyVault", description: "Free Section 8 notice — all grounds for possession, updated 2026." },
+  title: TITLE,
+  description: DESC,
   alternates: { canonical: "https://www.propertyvaultuk.co.uk/templates/section-8-notice/" },
+  openGraph: { title: TITLE, description: DESC, type: "website", url: "https://www.propertyvaultuk.co.uk/templates/section-8-notice/", siteName: "PropertyVault UK", images: ogImages(TITLE) },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESC },
 };
 
-export default function Layout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+/** The old generator in page.tsx is deliberately not rendered. */
+export default function Layout() {
+  return (
+    <WithdrawnTemplate title="Section 8 notice: use Form 3A">
+      <p>To ask a tenant to leave, a private landlord in England must use the official <strong>Form 3A</strong>. The reasons you can use and the notice periods have changed too. For example, the main rent arrears reason now needs at least 3 months of arrears and 4 weeks of notice. A notice on the wrong form may not be valid.</p>
+    </WithdrawnTemplate>
+  );
 }

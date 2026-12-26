@@ -88,7 +88,7 @@ export default function PropertyMarket2026() {
 
           <h2>The Renters' Rights Act</h2>
           <p>The long-awaited reform is now in effect, removing Section 21 no-fault evictions and introducing periodic tenancies as default. Landlords can still regain possession — but only through specific grounds (such as selling the property, moving in, or persistent rent arrears).</p>
-          <p>The practical impact for professional landlords is manageable. Good tenant selection, proper referencing, and well-maintained properties remain the best protection. For guaranteed rent landlords, nothing changes — we handle all tenancy management.</p>
+          <p>The practical impact for professional landlords is manageable. Good tenant selection, proper referencing, and well-maintained properties remain the best protection.</p>
 
           <h2>What should you do?</h2>
           <p>The investors succeeding in 2026 are those who:</p>

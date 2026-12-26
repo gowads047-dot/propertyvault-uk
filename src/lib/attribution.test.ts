@@ -1,5 +1,5 @@
-import { describe, it, expect } from "vitest";
-import { attributionFrom, hasCampaign, pickAttribution } from "./attribution";
+import { describe, it, expect, vi, afterEach } from "vitest";
+import { attributionFields, attributionFrom, captureAttribution, hasCampaign, pickAttribution } from "./attribution";
 
 const now = new Date("2026-09-19T10:00:00Z");
 
@@ -40,5 +40,35 @@ describe("pickAttribution", () => {
     expect(pickAttribution({ name: "A", email: "a@b.com", utm_source: " ig ", gclid: "g1", landing_page: "/", junk: "no" }))
       .toEqual({ utm_source: "ig", gclid: "g1", landing_page: "/" });
     expect(pickAttribution({ name: "A" })).toBeNull();
+  });
+});
+
+describe("consent", () => {
+  afterEach(() => vi.unstubAllGlobals());
+
+  function visit(choice: string | null) {
+    const store = new Map<string, string>([["pv_attribution", JSON.stringify({ gclid: "old", captured_at: new Date().toISOString() })]]);
+    if (choice) store.set("cookie_consent", choice);
+    vi.stubGlobal("localStorage", {
+      getItem: (k: string) => store.get(k) ?? null,
+      setItem: (k: string, v: string) => void store.set(k, v),
+      removeItem: (k: string) => void store.delete(k),
+    });
+    vi.stubGlobal("window", { location: { search: "?gclid=new", pathname: "/" } });
+    vi.stubGlobal("document", { referrer: "" });
+    captureAttribution();
+    return store;
+  }
+
+  it("stores nothing, and clears what was stored, without analytics consent", () => {
+    for (const choice of [null, "essential"]) {
+      expect(visit(choice).has("pv_attribution"), String(choice)).toBe(false);
+      expect(attributionFields()).toEqual({});
+    }
+  });
+
+  it("stores the click once analytics is allowed", () => {
+    visit("all");
+    expect(attributionFields()).toMatchObject({ gclid: "new" });
   });
 });

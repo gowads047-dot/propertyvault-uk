@@ -119,13 +119,13 @@ export function VoidPeriodCalculator() {
             </div>
           </div>
           {results.savingVsGuaranteed > 0 ? (
-            <p className="text-xs text-green-700 mt-3 font-semibold">Guaranteed rent earns you {fmt(results.savingVsGuaranteed)} MORE per year with zero hassle</p>
+            <p className="text-xs text-green-700 mt-3 font-semibold">Guaranteed rent earns you {fmt(results.savingVsGuaranteed)} more per year in this example</p>
           ) : (
             <p className="text-xs text-amber-700 mt-3 font-semibold">Your voids are low — you currently earn more managing it yourself</p>
           )}
         </div>
 
-        <Link href="/guaranteed-rent" className="btn-gold w-full text-center block">Get a free guaranteed rent estimate →</Link>
+        <Link href="/guaranteed-rent" className="btn-gold w-full text-center block">How guaranteed rent works →</Link>
         <ShareResults
           title="Void Period Cost Calculator"
           summary={`Void period cost: £${Math.round(results.annualVoidCost).toLocaleString("en-GB")}/yr (${voidWeeks} weeks × ${voidsPerYear} void${voidsPerYear > 1 ? "s" : ""} per year, £${monthlyRent}/mo rent)`}

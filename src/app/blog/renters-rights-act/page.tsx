@@ -28,11 +28,11 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What did the Renters' Rights Act 2025 change for UK landlords?",
-    a: "The Renters' Rights Act is the most significant change to the private rented sector in England for 30 years. It abolishes Section 21 no-fault evictions, ends fixed-term ASTs (replacing them with periodic tenancies), restricts rent increases to once per year via Section 13 notices, bans rental bidding wars, requires landlords to respond to pet requests within 28 days, introduces mandatory repair timescales under Awaab's Law, and makes membership of the PRS Ombudsman compulsory.",
+    a: "The Renters' Rights Act is the most significant change to the private rented sector in England for 30 years. It abolishes Section 21 no-fault evictions, ends fixed-term ASTs (replacing them with periodic tenancies), restricts rent increases to once per year via Section 13 notices, bans rental bidding wars, requires landlords to respond to pet requests within 28 days, and allows for repair time limits under Awaab's Law and a compulsory landlord ombudsman. Those last two are not in force for private lets yet.",
   },
   {
     q: "Can landlords still evict tenants after Section 21 was abolished?",
-    a: "Yes, but only through Section 8, which requires you to prove a specific legal ground. Grounds include selling the property (Ground 1A, 4 months' notice), a family member moving in (Ground 1B, 4 months' notice), 3+ months' rent arrears at both notice and hearing (Ground 8, mandatory), and antisocial behaviour (Ground 14, immediate notice). Courts can refuse possession even on mandatory grounds if the correct procedure has not been followed.",
+    a: "Yes, but only through Section 8, which requires you to prove a specific legal ground. Grounds include selling the property (Ground 1A, 4 months' notice), a family member moving in (Ground 1, 4 months' notice), 3+ months' rent arrears at both notice and hearing (Ground 8, mandatory), and antisocial behaviour (Ground 14, immediate notice). Courts can refuse possession even on mandatory grounds if the correct procedure has not been followed.",
   },
   {
     q: "Do existing fixed-term tenancies become periodic under the Renters' Rights Act?",
@@ -44,7 +44,7 @@ const faqs = [
   },
   {
     q: "What is Awaab's Law and how does it apply to private landlords?",
-    a: "Awaab's Law was named after Awaab Ishak, a toddler who died following prolonged mould exposure in social housing. Extended to private rented properties under the Renters' Rights Act, it requires landlords to investigate and begin fixing emergency hazards (such as total heating failure) within 24 hours and non-emergency hazards (such as damp and mould) within 14 days. Failure to comply within these timescales can result in council enforcement action and rent repayment orders.",
+    a: "Awaab's Law is named after Awaab Ishak, a toddler who died after long exposure to mould in social housing. It sets time limits for social landlords to deal with serious hazards. The Renters' Rights Act will extend it to private lets, but the date and the time limits have not been set yet. Private landlords already have to keep the home in repair and free of serious hazards, and the council can take action if they do not.",
   },
 ];
 
@@ -83,7 +83,7 @@ export default function RentersRightsActArticle() {
                 ["4. Rent increases restricted to once per year", "#rent"],
                 ["5. Rental bidding wars banned", "#bidding"],
                 ["6. Pet ownership — landlords cannot unreasonably refuse", "#pets"],
-                ["7. Awaab's Law — mandatory repair timescales", "#awaab"],
+                ["7. Awaab's Law — coming to private lets", "#awaab"],
                 ["8. PRS Ombudsman and Landlord Register", "#ombudsman"],
                 ["9. Advance rent and deposit rules", "#deposits"],
                 ["10. What you must do now", "#action"],
@@ -136,12 +136,11 @@ export default function RentersRightsActArticle() {
               <tbody className="divide-y divide-navy-100">
                 {[
                   ["Ground 1A", "Landlord wishes to sell the property", "4 months", "Mandatory"],
-                  ["Ground 1B", "Landlord or family member to occupy", "4 months", "Mandatory"],
+                  ["Ground 1", "Landlord or family member to occupy", "4 months", "Mandatory"],
                   ["Ground 8", "3+ months rent arrears at notice and hearing", "4 weeks", "Mandatory"],
                   ["Ground 10", "Some rent arrears (less than 3 months)", "4 weeks", "Discretionary"],
                   ["Ground 11", "Persistent late payment of rent", "4 weeks", "Discretionary"],
                   ["Ground 14", "Antisocial behaviour or nuisance", "Immediate (from date of notice)", "Discretionary"],
-                  ["Ground 14A", "Domestic abuse", "2 weeks", "Mandatory"],
                   ["Ground 17", "Tenancy obtained by false statement", "2 weeks", "Discretionary"],
                 ].map(([g, r, n, t]) => (
                   <tr key={g as string} className="hover:bg-navy-50">
@@ -196,22 +195,18 @@ export default function RentersRightsActArticle() {
             <li>Can require the tenant to take out <strong>pet damage insurance</strong> as a condition of approval</li>
             <li>Silence or ignoring the request is treated as unreasonable refusal</li>
           </ul>
-          <p>Tenants whose requests are refused without reasonable grounds can take the matter to the PRS Ombudsman.</p>
+          <p>Tenants whose requests are refused without reasonable grounds can challenge the decision in court. A private rented sector ombudsman will be able to look at complaints when it opens.</p>
 
           {/* Awaab's */}
-          <h2 id="awaab" className="text-xl font-bold text-navy-800 mt-10" style={{ fontFamily: "var(--font-family-heading)" }}>7. Awaab's Law — Mandatory Repair Timescales</h2>
-          <p>Awaab's Law (named after Awaab Ishak, a toddler who died from mould exposure in social housing) has been extended to the private rented sector. It requires landlords to investigate and fix reported hazards within set timescales:</p>
-          <ul className="list-disc pl-6 space-y-2">
-            <li><strong>Emergency hazards</strong> (e.g., total heating failure in winter, structural danger): 24 hours to begin remediation</li>
-            <li><strong>Non-emergency hazards</strong> (e.g., damp, mould, minor leaks): 14 days to investigate, repair within a "reasonable period" thereafter</li>
-            <li><strong>Damp and mould specifically:</strong> Must be treated as a hazard, not attributed to "lifestyle" or "condensation" without investigation</li>
-          </ul>
-          <p>Failure to act within these timescales exposes landlords to enforcement action by local councils and potential rent repayment orders.</p>
+          <h2 id="awaab" className="text-xl font-bold text-navy-800 mt-10" style={{ fontFamily: "var(--font-family-heading)" }}>7. Awaab's Law — Coming to Private Lets</h2>
+          <p>Awaab&apos;s Law is named after Awaab Ishak, a toddler who died after long exposure to mould in social housing. It sets time limits for social landlords to look into and fix serious hazards.</p>
+          <p><strong>It does not apply to private landlords yet.</strong> The Renters&apos; Rights Act allows it to be extended to private lets. The government still has to consult on the time limits and set a date (checked on GOV.UK, 26 December 2026).</p>
+          <p>You already have a duty to keep the home in repair and free of serious hazards. Treat damp and mould as a hazard, look into it promptly, and do not put it down to &quot;lifestyle&quot; without checking. Your council can take enforcement action.</p>
 
           {/* Ombudsman */}
           <h2 id="ombudsman" className="text-xl font-bold text-navy-800 mt-10" style={{ fontFamily: "var(--font-family-heading)" }}>8. PRS Ombudsman and Landlord Register</h2>
           <p><strong>Private Rented Sector Ombudsman:</strong> Membership <strong>will be</strong> mandatory for all private landlords in England, and the Ombudsman will handle tenant complaints about repairs, conduct and the handling of a tenancy. It is not live: no administrator has been appointed and there is nothing to join today. Mandatory membership is currently expected in 2028 — a planning assumption, not a date.</p>
-          <p><strong>PRS Database:</strong> The register of landlords and properties is the part with a date. It opens for registration on 15 December 2026, West Midlands first, with other regions called forward through 2027. Once you are called forward, letting without registering will carry penalties. <Link href="/landlords/prs-database" className="text-gold-600 font-semibold">What it asks for and what it costs.</Link></p>
+          <p><strong>PRS Database:</strong> The register of landlords and properties is the part with a date. It opened for registration on 15 December 2026, West Midlands first, with other regions called forward through 2027. Once you are called forward, letting without registering will carry penalties. <Link href="/landlords/prs-database" className="text-gold-600 font-semibold">What it asks for and what it costs.</Link></p>
 
           {/* Deposits */}
           <h2 id="deposits" className="text-xl font-bold text-navy-800 mt-10" style={{ fontFamily: "var(--font-family-heading)" }}>9. Advance Rent and Deposit Rules</h2>
@@ -227,12 +222,12 @@ export default function RentersRightsActArticle() {
           <h2 id="action" className="text-xl font-bold text-navy-800 mt-10" style={{ fontFamily: "var(--font-family-heading)" }}>10. What You Must Do Now</h2>
           <div className="not-prose space-y-3">
             {[
-              { n: "01", title: "Prepare for the PRS Database", desc: "Opens 15 December 2026, West Midlands first. Have the property and certificate details ready before you are called forward." },
+              { n: "01", title: "Prepare for the PRS Database", desc: "Opened 15 December 2026, West Midlands first. Have the property and certificate details ready before you are called forward." },
               { n: "02", title: "Ombudsman — nothing to do yet", desc: "Not live, no register to join, currently expected in 2028. When it opens, give tenants its details at the start of any tenancy." },
               { n: "03", title: "Remove Section 21 notices from your process", desc: "Do not serve any Section 21 notice — they are void. Update your eviction process to Section 8 only." },
               { n: "04", title: "Update your tenancy agreements", desc: "Remove any fixed-term provisions, renewal clauses, pet restriction clauses, and rent review provisions. Use a solicitor-drafted periodic tenancy agreement." },
               { n: "05", title: "Update your rent increase process", desc: "Switch entirely to Section 13 notices. Keep records of every notice served and the date it took effect." },
-              { n: "06", title: "Create a repair reporting and response log", desc: "To comply with Awaab's Law, document every repair report, the date received, and when remediation began and completed." },
+              { n: "06", title: "Create a repair reporting and response log", desc: "Good practice now, and useful when Awaab's Law reaches private lets: document every repair report, the date received, and when remediation began and completed." },
               { n: "07", title: "Issue your tenants the 'Tenant Rights Notice'", desc: "The law does not require a specific notice, but issuing a Tenant Rights Notice is best practice. It demonstrates good faith and protects you if disputes arise." },
             ].map(item => (
               <div key={item.n} className="flex gap-4 p-4 bg-navy-50 rounded-xl">
@@ -248,10 +243,10 @@ export default function RentersRightsActArticle() {
           {/* GR CTA */}
           <div className="not-prose mt-10 bg-navy-800 rounded-2xl p-8 text-white">
             <h3 className="text-lg font-bold mb-2">Worried about losing the right to evict bad tenants?</h3>
-            <p className="text-navy-200 text-sm mb-5">Guaranteed rent removes this risk entirely. We take on all tenancy management, comply with all legislation, and pay you a fixed rent every month — regardless of what happens with the tenant. You have no possession risk because you have no direct tenancy relationship.</p>
+            <p className="text-navy-200 text-sm mb-5">With guaranteed rent, a company leases the property, manages the tenants and owes you a fixed rent. It lowers some risks and adds one: you depend on that company to pay, and you keep some legal duties as the owner. Our own service has not started yet.</p>
             <div className="flex flex-wrap gap-3">
               <Link href="/guaranteed-rent" className="btn-gold text-sm">Learn about guaranteed rent →</Link>
-              <Link href="/guaranteed-rent" className="btn-secondary text-sm">Get a free rent estimate</Link>
+              <Link href="/guaranteed-rent" className="btn-secondary text-sm">How ours will work</Link>
             </div>
           </div>
 

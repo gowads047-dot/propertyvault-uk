@@ -111,9 +111,9 @@ export default function IsGuaranteedRentAScamArticle() {
           </ul>
 
           <h2 className="text-xl font-bold text-navy-800 mt-8" style={{ fontFamily: "var(--font-family-heading)" }}>Our Guaranteed Rent Scheme</h2>
-          <p>PropertyVault UK has been operating guaranteed rent across Birmingham, Nottingham, Derby, Leicester, Coventry, and Sheffield. We offer 3–5 year leases at transparent rates, full management, and direct contact with Nass — not a call centre.</p>
+          <p>PropertyVault UK is setting up a guaranteed rent service and is not taking on properties yet, so we have no track record to show you. Use the checks above on any company, including us when we start.</p>
           <div className="not-prose flex flex-wrap gap-3 mt-4">
-            <Link href="/guaranteed-rent" className="btn-gold">Get a free rent estimate →</Link>
+            <Link href="/guaranteed-rent" className="btn-gold">How ours will work →</Link>
             <Link href="/guaranteed-rent" className="btn-outline">How it works →</Link>
           </div>
 

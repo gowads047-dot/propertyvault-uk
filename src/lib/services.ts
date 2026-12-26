@@ -161,11 +161,11 @@ export const SERVICES: Service[] = [
   {
     slug: "guaranteed-rent",
     name: "Guaranteed Rent",
-    summary: `A fixed rent every month on a 3–5 year lease, paid whether the property is occupied or not. Currently ${guaranteedRentCities.length} cities.`,
+    summary: `A fixed rent on a 3–5 year lease, due whether the property is occupied or not. Planned for ${guaranteedRentCities.length} cities.`,
     stage: "let",
-    readiness: "request",
+    readiness: "waitlist",
     href: "/guaranteed-rent",
-    cta: "Get a rent estimate",
+    cta: "Join the waitlist",
   },
   {
     slug: "rentura",
@@ -180,7 +180,7 @@ export const SERVICES: Service[] = [
   {
     slug: "prs-readiness",
     name: "PRS Database Readiness",
-    summary: "England's landlord database opens 15 December 2026, West Midlands first. A person looks at what you hold and tells you what is missing before your region is called.",
+    summary: "England's landlord database opened 15 December 2026, West Midlands first. A person looks at what you hold and tells you what is missing before your region is called.",
     stage: "manage",
     // Proposed as a priced "PRS-Ready Pack" at £12 a property and Rentura at
     // £39 a month. Neither figure exists in Stripe — Rentura is £9.99 — and

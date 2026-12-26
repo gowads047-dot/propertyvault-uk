@@ -49,11 +49,11 @@ const faqs = [
   },
   {
     q: "What is the PRS Ombudsman and do I need to register?",
-    a: "The Act creates a Private Rented Sector (PRS) Ombudsman that all private landlords in England will have to join, offering tenants a free, impartial route for complaints. It is not live yet: no scheme administrator has been appointed and there is nothing to register for today. Mandatory membership is currently expected in 2028 — treat that as a planning assumption, not a date. The thing with a date is the PRS Database, which opens for registration on 15 December 2026.",
+    a: "The Act creates a Private Rented Sector (PRS) Ombudsman that all private landlords in England will have to join, offering tenants a free, impartial route for complaints. It is not live yet: no scheme administrator has been appointed and there is nothing to register for today. Mandatory membership is currently expected in 2028 — treat that as a planning assumption, not a date. The thing with a date is the PRS Database, which opened for registration on 15 December 2026.",
   },
   {
     q: "What is the new Decent Homes Standard for rentals?",
-    a: "The Renters' Rights Act extended the Decent Homes Standard — previously applying only to social housing — to the private rented sector. Rental properties must meet minimum standards for structural integrity, heating, sanitation, and freedom from serious hazards. Local councils have enhanced enforcement powers to require landlords to make improvements.",
+    a: "The Renters' Rights Act allows the Decent Homes Standard, which now covers social housing, to be extended to private lets. It is not in force for private landlords yet: further regulations will set what it asks for and when it starts. Councils can already act on serious hazards in rented homes.",
   },
   {
     q: "Can landlords still reference tenants under the new rules?",
@@ -139,32 +139,26 @@ Landlords may require the tenant to obtain pet damage insurance as a condition o
 
 It is not live. No scheme administrator has been appointed, there is no register to join, and nothing is owed. Mandatory membership is currently expected in 2028; until a date is published, treat that as a planning assumption.
 
-**What has a date:** the PRS Database — a separate register of landlords and properties — opens for registration on 15 December 2026, West Midlands first. That is the one to prepare for now.
+**What has a date:** the PRS Database — a separate register of landlords and properties — opened for registration on 15 December 2026, West Midlands first. That is the one to prepare for now.
 
 **Action required:**
 - Nothing for the Ombudsman today. Do not pay anyone offering to "register" you.
-- Get the PRS Database registration ready for 15 December 2026
+- Register on the PRS Database before your region’s deadline
 - When the Ombudsman opens, give tenants its details at the start of any tenancy`,
   },
   {
     id: "decent-homes",
     icon: "🏠",
     title: "Decent Homes Standard",
-    subtitle: "Minimum property standards now enforceable in private rented sector",
-    content: `The Decent Homes Standard — previously only applicable to social housing — has been extended to the private rented sector. All rental properties must now meet minimum standards across four areas:
+    subtitle: "Planned for private lets, not in force yet",
+    content: `The Act allows the Decent Homes Standard to be extended to private lets. It is not in force for private landlords yet. Further regulations will set the details and the start date.
 
-1. **Structural integrity** — sound structure and roof
-2. **Modern facilities** — reasonably modern kitchen and bathroom
-3. **Thermal comfort** — effective heating and insulation
-4. **Freedom from serious hazards** — no Category 1 HHSRS hazards
+**What already applies:** councils can inspect rented homes under the Housing Health and Safety Rating System and make landlords fix serious hazards.
 
-Local councils have significantly enhanced enforcement powers. They can issue Improvement Notices, Prohibition Orders, and in serious cases, take over management of a property. Civil penalties of up to £30,000 are available for breaches.
-
-**Compliance checklist:**
-- Commission an HHSRS assessment if you have any concerns about hazard categories
-- Check boiler and heating system condition — EPC C preparation is good practice
-- Ensure kitchens and bathrooms meet minimum functional standards
-- Address any Category 1 hazards identified during inspection immediately`,
+**What to do now:**
+- Fix serious hazards such as damp, unsafe electrics or a broken boiler
+- Keep a dated record of repairs
+- Watch GOV.UK for the start date of the new standard`,
   },
 ];
 
@@ -218,9 +212,9 @@ export default function RentersRightsActPage() {
             </div>
             <div>
               <p className="text-3xl font-extrabold text-navy-900" style={{ fontFamily: "var(--font-family-heading)" }}>
-                £5,000
+                £7,000
               </p>
-              <p className="text-sm text-navy-500 mt-1">Fine per property for non-registration</p>
+              <p className="text-sm text-navy-500 mt-1">Maximum first fine for not registering. Up to £40,000 for repeat breaches</p>
             </div>
             <div>
               <p className="text-3xl font-extrabold text-navy-900" style={{ fontFamily: "var(--font-family-heading)" }}>
@@ -312,13 +306,13 @@ export default function RentersRightsActPage() {
           </p>
           <div className="space-y-3">
             {[
-              { priority: "High", item: "Prepare for the PRS Database, which opens 15 December 2026 — the Ombudsman is not open yet" },
+              { priority: "High", item: "Prepare for the PRS Database, which opened 15 December 2026 — the Ombudsman is not open yet" },
               { priority: "Urgent", item: "Remove all Section 21 notices from AST templates immediately" },
               { priority: "Urgent", item: "Ensure all tenancies are converted to periodic — no new fixed-terms" },
               { priority: "High", item: "Update Section 8 notice templates with all new mandatory grounds" },
               { priority: "High", item: "Review rent review clauses — contractual review clauses are ineffective; use Section 13 only" },
               { priority: "High", item: "Complete an HHSRS hazard assessment for each property" },
-              { priority: "High", item: "Provide tenants with the PRS Ombudsman contact details and procedure" },
+              { priority: "High", item: "When the Ombudsman opens, give tenants its contact details" },
               { priority: "Medium", item: "Add a pet clause to all new AST agreements" },
               { priority: "Medium", item: "Prepare Section 13 notice templates for upcoming rent reviews" },
               { priority: "Medium", item: "Gather rental comparables evidence to support any proposed rent increases" },
@@ -368,7 +362,7 @@ export default function RentersRightsActPage() {
             </Link>
             <Link href="/guaranteed-rent" className="group bg-gold-50 rounded-2xl border border-gold-200 p-5 hover:border-gold-400 transition-colors">
               <p className="font-bold text-navy-900 group-hover:text-gold-600 transition-colors text-sm">Guaranteed Rent — eliminate all risk</p>
-              <p className="text-xs text-navy-500 mt-1 leading-relaxed">We lease your property for 3–5 years and take on the day-to-day management. No Section 8, no Ombudsman, no compliance headaches.</p>
+              <p className="text-xs text-navy-500 mt-1 leading-relaxed">We are setting up a service that leases homes for 3–5 years and handles day-to-day management. It has not started yet.</p>
               <span className="text-xs font-semibold text-gold-600 mt-3 block">Learn more →</span>
             </Link>
           </div>

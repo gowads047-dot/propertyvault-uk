@@ -1,21 +1,23 @@
 import type { Metadata } from "next";
+import { WithdrawnTemplate } from "@/components/templates/WithdrawnTemplate";
+import { ogImages } from "@/lib/site";
+
+const TITLE = "Rent Increase Notice: Use the Official Form 4A";
+const DESC = "Our old Section 13 template has been withdrawn. Private landlords in England now use the official Form 4A from GOV.UK.";
 
 export const metadata: Metadata = {
-  title: "Free Section 13 Rent Increase Notice UK Template",
-  description: "Download a free Section 13 notice template to increase rent on an AST. Compliant with Housing Act 1988. Enter the new rent and notice period — print and serve.",
-  keywords: "Section 13 notice template UK, rent increase notice template, Section 13 Housing Act 1988, free rent increase notice landlord",
-  openGraph: {
-    title: "Free Section 13 Rent Increase Notice UK | PropertyVault",
-    description: "Free Section 13 notice template — legally increase your tenant's rent the right way. Download instantly.",
-    type: "website",
-    url: "https://www.propertyvaultuk.co.uk/templates/section-13-notice/",
-    siteName: "PropertyVault UK",
-    images: [{ url: "https://www.propertyvaultuk.co.uk/opengraph-image/", width: 1200, height: 630, alt: "Free Section 13 Notice Template — PropertyVault UK" }],
-  },
-  twitter: { card: "summary_large_image", title: "Free Section 13 Rent Increase Notice UK | PropertyVault", description: "Free Section 13 notice — increase rent legally with one click." },
+  title: TITLE,
+  description: DESC,
   alternates: { canonical: "https://www.propertyvaultuk.co.uk/templates/section-13-notice/" },
+  openGraph: { title: TITLE, description: DESC, type: "website", url: "https://www.propertyvaultuk.co.uk/templates/section-13-notice/", siteName: "PropertyVault UK", images: ogImages(TITLE) },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESC },
 };
 
-export default function Layout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+/** The old generator in page.tsx is deliberately not rendered. */
+export default function Layout() {
+  return (
+    <WithdrawnTemplate title="Rent increase notice: use Form 4A">
+      <p>To raise the rent, a private landlord in England must use the official <strong>Form 4A</strong>. The rent can go up once a year at most, with at least 2 months of notice, and the tenant can challenge it at a tribunal.</p>
+    </WithdrawnTemplate>
+  );
 }
