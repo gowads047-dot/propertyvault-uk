@@ -53,7 +53,7 @@ export default function BlogPage() {
                 <span style={{ color: "var(--gold-ink)" }}>guides that pay off.</span>
               </h1>
               <p style={{ fontSize: 15, color: "rgba(255,255,255,0.62)", maxWidth: 440, lineHeight: 1.7 }}>
-                Expert guides on UK property investing, tax, landlord law, and deal sourcing. Every article links to our free tools and calculators.
+                Plain-English guides on UK property investing, tax, landlord law, and deal sourcing. Every article links to our free tools and calculators.
               </p>
               <div style={{ marginTop: 20 }}>
                 <PreferredSourceBadge />

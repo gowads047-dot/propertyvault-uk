@@ -31,7 +31,7 @@ export default function HowItWorksPage() {
               { icon: "£0", label: "Zero fees", sub: "forever, for everyone" },
             ].map(p => (
               <div key={p.label}>
-                <p className="text-2xl mb-1">{p.icon}</p>
+                <p className="text-2xl mb-1" style={{ color: "var(--h-text)" }}>{p.icon}</p>
                 <p className="text-sm font-bold" style={{ color: "var(--h-text)" }}>{p.label}</p>
                 <p className="text-xs" style={{ color: "var(--h-muted)" }}>{p.sub}</p>
               </div>

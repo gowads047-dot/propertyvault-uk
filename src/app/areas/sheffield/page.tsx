@@ -125,7 +125,7 @@ export default function SheffieldPage() {
         <div className="container-max px-4 max-w-3xl">
           <div className="bg-navy-800 rounded-2xl p-8 md:p-10 text-center">
             <p className="text-xs font-semibold text-gold-400 uppercase tracking-widest mb-2">For Sheffield landlords</p>
-            <h2 className="text-2xl font-extrabold text-white mb-3" style={{ fontFamily: "var(--font-family-heading)" }}>Guaranteed rent across Sheffield</h2>
+            <h2 className="text-2xl font-extrabold text-white mb-3" style={{ fontFamily: "var(--font-family-heading)" }}>Guaranteed rent: coming soon</h2>
             <p className="text-white/60 text-sm mb-6">We are setting up a service that leases homes for 3–5 years at a fixed rent. It has not started yet.</p>
             <div className="flex flex-wrap gap-3 justify-center">
               <Link href="/guaranteed-rent/sheffield" className="btn-gold">How it will work</Link>

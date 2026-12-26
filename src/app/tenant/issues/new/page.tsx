@@ -16,9 +16,9 @@ const CATEGORIES = [
   { value: "general", label: "🔧 General", desc: "Everything else" },
 ];
 
-const S = { bg: "#f8f7f5", card: "white", ink: "#1a2942", ink2: "rgba(26,41,66,0.55)", border: "rgba(26,41,66,0.1)", accent: "#1a2942" };
+const S = { bg: "#f8f7f5", card: "white", ink: "#1a2942", ink2: "rgba(26,41,66,0.72)", border: "rgba(26,41,66,0.1)", accent: "#1a2942" };
 const input = { width: "100%", background: "rgba(26,41,66,0.03)", border: `1px solid rgba(26,41,66,0.1)`, borderRadius: 10, padding: "11px 14px", color: "#1a2942", fontSize: 14, outline: "none", boxSizing: "border-box" as const, fontFamily: "inherit" };
-const label = { display: "block" as const, fontSize: 11, fontWeight: 700 as const, color: "rgba(26,41,66,0.5)", marginBottom: 6, textTransform: "uppercase" as const, letterSpacing: "0.07em" };
+const label = { display: "block" as const, fontSize: 11, fontWeight: 700 as const, color: "rgba(26,41,66,0.72)", marginBottom: 6, textTransform: "uppercase" as const, letterSpacing: "0.07em" };
 
 
 function NewIssueInner() {
