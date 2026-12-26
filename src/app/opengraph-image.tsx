@@ -30,7 +30,7 @@ export default function Image() {
           <div style={{ width: 460, height: 2, background: "rgba(201,168,76,0.4)", marginTop: 22, marginBottom: 22, display: "flex" }} />
 
           <span style={{ fontSize: 19, color: "rgba(255,255,255,0.48)", letterSpacing: "5px", fontFamily: "sans-serif" }}>
-            FREE TOOLS · CALCULATORS · GUARANTEED RENT
+            FREE TOOLS · CALCULATORS · GUIDES
           </span>
           <span style={{ fontSize: 15, color: "rgba(255,255,255,0.28)", letterSpacing: "4px", fontFamily: "sans-serif", marginTop: 14 }}>
             PROPERTYVAULTUK.CO.UK

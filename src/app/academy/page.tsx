@@ -128,6 +128,7 @@ export default function AcademyPage() {
                 {busy ? "Joining…" : "Notify Me →"}
               </button>
               <Turnstile className="basis-full" />
+              <p className="basis-full text-xs text-white/60">We will only email you about the Academy. See our <Link href="/privacy" className="underline">privacy policy</Link>.</p>
             </form>
           )}
           {error && <p className="text-red-300 text-sm mt-3" role="alert">{error}</p>}

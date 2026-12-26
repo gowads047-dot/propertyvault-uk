@@ -64,7 +64,7 @@ export const navGroups: NavGroup[] = [
     label: "Services",
     href: "/services",
     links: [
-      { href: "/guaranteed-rent", label: "Guaranteed Rent", desc: `Fixed monthly rent on a 3–5 year lease, ${siteMetrics.guaranteedRentCities} cities`, feature: true },
+      { href: "/guaranteed-rent", label: "Guaranteed Rent", desc: `Coming soon: a fixed rent on a 3–5 year lease, ${siteMetrics.guaranteedRentCities} cities`, feature: true },
       { href: "/services", label: "All Services", desc: "Every service, and whether it is running yet" },
       { href: "/find-agent", label: "Find a Professional", desc: "Brokers, solicitors and agents" },
       { href: "/trades", label: "Find a Trade", desc: "Contractors and maintenance" },

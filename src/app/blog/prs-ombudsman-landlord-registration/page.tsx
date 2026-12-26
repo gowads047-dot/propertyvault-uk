@@ -122,7 +122,7 @@ export default function PRSOmbudsmanGuideArticle() {
           <p>The Ombudsman&apos;s process is free for tenants and faster than court. Decisions are made within a set timeframe and compensation awards are binding — landlords cannot appeal to court to overturn an award.</p>
 
           <h2 className="text-xl font-bold text-navy-800 mt-8" style={{ fontFamily: "var(--font-family-heading)" }}>How Guaranteed Rent Protects You</h2>
-          <p>Landlords on a guaranteed rent agreement with PropertyVault have all compliance obligations handled by us. We register, manage all tenant communication, handle maintenance, and deal with any Ombudsman complaints on your behalf — so you never have to interact with the scheme directly.</p>
+          <p>A guaranteed rent company can manage tenants and routine repairs, but it does not take away your own legal duties. As the owner you may still have to register and answer to the Ombudsman, so ask who does what before you sign. Our own service has not started yet.</p>
           <div className="not-prose flex flex-wrap gap-3 mt-4">
             <Link href="/guaranteed-rent" className="btn-gold">See how guaranteed rent works →</Link>
           </div>
@@ -139,11 +139,11 @@ export default function PRSOmbudsmanGuideArticle() {
                 <p className="font-bold text-navy-800 text-sm group-hover:text-gold-600 transition-colors mt-1">Renters&apos; Rights Act — The Landlord Checklist</p>
               </Link>
               <Link href="/templates/section-8-notice" className="group block bg-white rounded-xl border border-navy-100 p-4 hover:shadow-md transition-all">
-                <span className="text-xs font-bold text-navy-500">Template</span>
-                <p className="font-bold text-navy-800 text-sm group-hover:text-gold-600 transition-colors mt-1">Free Section 8 Notice Template</p>
+                <span className="text-xs font-bold text-navy-500">Guide</span>
+                <p className="font-bold text-navy-800 text-sm group-hover:text-gold-600 transition-colors mt-1">Section 8: which form to use</p>
               </Link>
               <Link href="/templates/landlord-compliance" className="group block bg-white rounded-xl border border-navy-100 p-4 hover:shadow-md transition-all">
-                <span className="text-xs font-bold text-navy-500">Template</span>
+                <span className="text-xs font-bold text-navy-500">Guide</span>
                 <p className="font-bold text-navy-800 text-sm group-hover:text-gold-600 transition-colors mt-1">Landlord Compliance Checklist</p>
               </Link>
             </div>

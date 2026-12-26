@@ -40,7 +40,7 @@ export default function PrivacyPage() {
             <p>We only ask for what we need. Fields marked optional can be left empty.</p>
             <ul className="list-disc pl-6 space-y-1 mt-2">
               <li><strong>Enquiries</strong> (contact, guaranteed rent, property listing and service forms): your name, email, message and, depending on the form, your phone number and details of the property. We use these to answer you. Lawful basis: steps you asked for before a contract, or our legitimate interest in replying.</li>
-              <li><strong>Email sign-ups:</strong> your name, email and, if you tell us, what kind of user you are. We send the starter pack you asked for and occasional property updates. Lawful basis: your consent. Every email has an unsubscribe link.</li>
+              <li><strong>Email sign-ups:</strong> your name, email and, if you tell us, what kind of user you are. We send the one starter pack email you asked for. If we ever want to send more, we will ask you first. Lawful basis: your consent.</li>
               <li><strong>Accounts</strong> (Rentura, Makan, Vault, Academy): your name, email, password and, for Rentura and Makan, a phone number if you give one. Your password is stored by our sign-in provider in hashed form; we cannot read it. Lawful basis: our contract with you.</li>
               <li><strong>Rentura records:</strong> what you enter about your properties, tenancies, mortgages, income, expenses, contacts, repairs and documents. Lawful basis: our contract with you.</li>
               <li><strong>Payments:</strong> Stripe takes card payments. We never see your full card number. We keep the Stripe customer reference, subscription status and dates. Lawful basis: contract, and our legal duty to keep tax records.</li>
@@ -126,7 +126,7 @@ export default function PrivacyPage() {
 
           <div>
             <h2 className="text-xl font-bold text-navy-800 mb-3">11. Security</h2>
-            <p>Connections to the Site are encrypted, and signed-in records are limited to the account they belong to. No website can promise complete security. If a breach is likely to put you at high risk, we will tell you.</p>
+            <p>Connections to the Site are encrypted, and signed-in records are limited to the account they belong to. Photos and files attached to a repair report are stored at long, random web addresses: anyone who is given the exact address can open the file, so do not include anything you would not want seen. Photos on Makan listings are public. No website can promise complete security. If a breach is likely to put you at high risk, we will tell you.</p>
           </div>
 
           <div>

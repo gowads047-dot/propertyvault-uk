@@ -113,7 +113,7 @@ export function RentIncreaseCalculator() {
         </div>
 
         <div className="flex flex-wrap gap-3">
-          <Link href="/templates/section-13-notice" className="btn-primary text-sm !py-2.5 !px-5">Section 13 Template →</Link>
+          <Link href="/templates/section-13-notice" className="btn-primary text-sm !py-2.5 !px-5">Which form to use →</Link>
           <Link href="/calculators/landlord-costs" className="btn-outline text-sm !py-2.5 !px-5">Full P&amp;L →</Link>
         </div>
         <ShareResults

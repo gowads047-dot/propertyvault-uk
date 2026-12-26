@@ -68,9 +68,9 @@ export default function PostcodesIndexPage() {
             Own a property in the Midlands?
           </h2>
           <p className="text-white/60 text-sm mb-6">
-            We cover all Midlands postcodes — B, CV, NG, DE, LE, and S. We lease your property and pay you every month for 3–5 years.
+            We are setting up a service that leases homes for 3–5 years at a fixed rent, starting with B, CV, NG, DE, LE and S postcodes. It has not started yet.
           </p>
-          <Link href="/guaranteed-rent" className="btn-gold">Check your property qualifies →</Link>
+          <Link href="/guaranteed-rent" className="btn-gold">How guaranteed rent will work →</Link>
         </div>
       </section>
       <DataProvenance />

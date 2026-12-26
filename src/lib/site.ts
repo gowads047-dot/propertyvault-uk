@@ -87,6 +87,9 @@ export const guaranteedRentCities = [
   { slug: "sheffield",  name: "Sheffield" },
 ] as const;
 
+/** Pages that now only point to the official GOV.UK form. */
+export const WITHDRAWN_TEMPLATES: string[] = ["ast", "section-8-notice", "section-13-notice"];
+
 /**
  * Public metrics quoted in marketing copy.
  *
@@ -101,8 +104,8 @@ export const guaranteedRentCities = [
 export const siteMetrics = {
   /** Directories under src/app/calculators (includes the Deal Analyser). */
   calculators: 23,
-  /** Directories under src/app/templates. */
-  templates: 19,
+  /** Directories under src/app/templates, except WITHDRAWN_TEMPLATES. */
+  templates: 16,
   /** City guides under src/app/areas, excluding the postcodes hub. */
   areaGuides: 20,
   /** Directories under src/app/blog. */

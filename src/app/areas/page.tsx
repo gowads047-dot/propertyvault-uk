@@ -365,7 +365,7 @@ export default function AreasPage() {
           <div className="mb-8 flex flex-wrap items-end gap-4">
             <div>
               <h2 className="text-2xl font-extrabold text-navy-800" style={{ fontFamily: "var(--font-family-heading)" }}>Midlands</h2>
-              <p className="text-navy-500 text-sm mt-1">Our core operating region — guaranteed rent available in Birmingham, Coventry, Leicester, Nottingham, Derby, and Sheffield.</p>
+              <p className="text-navy-500 text-sm mt-1">Our planned guaranteed rent service would start in Birmingham, Coventry, Leicester, Nottingham, Derby, and Sheffield.</p>
             </div>
             <Link href="/areas/postcodes" className="text-xs font-semibold text-gold-600 hover:text-gold-700 whitespace-nowrap">Postcode guides →</Link>
           </div>

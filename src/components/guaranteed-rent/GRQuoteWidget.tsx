@@ -249,7 +249,7 @@ export function GRQuoteWidget() {
                 Book a Free 15-Min Call →
               </a>
               <a href="#enquiry" style={{ display: "block", padding: "12px", background: "rgba(15,27,54,0.08)", color: "#0f1b36", borderRadius: 12, fontWeight: 700, fontSize: 14, textAlign: "center", textDecoration: "none", border: "1.5px solid #e2e8f0" }}>
-                Get my exact offer (form) →
+                Register interest (form) →
               </a>
               <a href="https://wa.me/447415721628?text=Hi%2C%20I%20used%20the%20quote%20tool%20and%20I%27d%20like%20to%20discuss%20guaranteed%20rent%20for%20my%20property." target="_blank" rel="noopener noreferrer"
                 style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 8, padding: "11px", background: "#22c55e", color: "white", borderRadius: 12, fontWeight: 700, fontSize: 13, textDecoration: "none" }}>
@@ -258,7 +258,7 @@ export function GRQuoteWidget() {
               </a>
             </div>
             <p style={{ fontSize: 11, color: "#475569", textAlign: "center", marginTop: 10 }}>
-              No obligation · We respond within 2 hours · Free property valuation
+              Example only, not an offer. We are not taking on properties yet.
             </p>
           </div>
         )}

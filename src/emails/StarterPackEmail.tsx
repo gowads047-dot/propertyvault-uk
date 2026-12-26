@@ -55,9 +55,9 @@ const CHECKLIST = [
   { n: "1", text: "Stop using Section 21 — it is now abolished. Use Section 8 with a specific ground." },
   { n: "2", text: "Update your tenancy agreement — fixed-term ASTs are no longer valid for new tenancies." },
   { n: "3", text: "Set up Section 13 rent review process — the only legal way to increase rent." },
-  { n: "4", text: "Register with the PRS Ombudsman — fines up to £40,000 for non-compliance." },
-  { n: "5", text: "Join the national Property Portal (Landlord Register) — phasing in through 2025–2026." },
-  { n: "6", text: "Respond to repair requests within 14 days — Awaab's Law now applies to private rentals." },
+  { n: "4", text: "Get ready for the PRS Database — your council area has a date to register. The PRS Ombudsman is not open yet." },
+  { n: "5", text: "Use the official GOV.UK forms for rent increases (Form 4A) and possession (Form 3A)." },
+  { n: "6", text: "Deal with damp, mould and other hazards promptly and keep a record. Awaab's Law time limits will be extended to private lets later." },
   { n: "7", text: "Create a pet policy — you must respond to pet requests in writing within 28 days." },
 ];
 
@@ -186,7 +186,7 @@ export default function StarterPackEmail({ name, delayed = false, unsubscribeUrl
               ✅ Landlord Compliance Checklist
             </Heading>
             <Text style={{ color: TEXT, fontSize: 13, margin: "0 0 20px", lineHeight: 1.6 }}>
-              The Renters' Rights Act is live. These are the 7 things that carry the biggest fines if you ignore them. Tick them off now.
+              The Renters' Rights Act is live. These are 7 things to check now.
             </Text>
 
             {CHECKLIST.map((item) => (
@@ -219,37 +219,37 @@ export default function StarterPackEmail({ name, delayed = false, unsubscribeUrl
               Section 4
             </Text>
             <Heading as="h2" style={{ color: NAVY, fontFamily: "Arial, sans-serif", fontSize: 20, fontWeight: 800, margin: "0 0 4px" }}>
-              📄 Free Legal Templates
+              📄 Free Templates
             </Heading>
             <Text style={{ color: MUTED, fontSize: 13, margin: "0 0 16px" }}>
-              Ready-to-use documents. Fill in, download as PDF, use straight away.
+              Fill in and save as PDF. For notices and tenancy agreements, use the official forms.
             </Text>
 
             <Row>
               <Column style={{ paddingRight: 8 }}>
                 <Section style={{ backgroundColor: "#ffffff", border: "1px solid #e5e7eb", borderRadius: 8, padding: "12px 14px" }}>
-                  <Link href={`${BASE}/templates/ast`} style={{ color: NAVY, fontFamily: "Arial, sans-serif", fontSize: 13, fontWeight: 600, textDecoration: "none" }}>Assured Shorthold Tenancy</Link>
-                  <Text style={{ color: MUTED, fontSize: 11, margin: "4px 0 0" }}>Drafted for periodic tenancies</Text>
+                  <Link href={`${BASE}/templates/tenant-application`} style={{ color: NAVY, fontFamily: "Arial, sans-serif", fontSize: 13, fontWeight: 600, textDecoration: "none" }}>Tenant Application</Link>
+                  <Text style={{ color: MUTED, fontSize: 11, margin: "4px 0 0" }}>Collect what you need to check</Text>
                 </Section>
               </Column>
               <Column style={{ paddingLeft: 8 }}>
                 <Section style={{ backgroundColor: "#ffffff", border: "1px solid #e5e7eb", borderRadius: 8, padding: "12px 14px" }}>
-                  <Link href={`${BASE}/templates/section-8-notice`} style={{ color: NAVY, fontFamily: "Arial, sans-serif", fontSize: 13, fontWeight: 600, textDecoration: "none" }}>Section 8 Notice</Link>
-                  <Text style={{ color: MUTED, fontSize: 11, margin: "4px 0 0" }}>Replaces Section 21 for possession</Text>
+                  <Link href={`${BASE}/templates/inventory-checklist`} style={{ color: NAVY, fontFamily: "Arial, sans-serif", fontSize: 13, fontWeight: 600, textDecoration: "none" }}>Inventory Checklist</Link>
+                  <Text style={{ color: MUTED, fontSize: 11, margin: "4px 0 0" }}>Record condition room by room</Text>
                 </Section>
               </Column>
             </Row>
             <Row style={{ marginTop: 8 }}>
               <Column style={{ paddingRight: 8 }}>
                 <Section style={{ backgroundColor: "#ffffff", border: "1px solid #e5e7eb", borderRadius: 8, padding: "12px 14px" }}>
-                  <Link href={`${BASE}/templates/section-13-notice`} style={{ color: NAVY, fontFamily: "Arial, sans-serif", fontSize: 13, fontWeight: 600, textDecoration: "none" }}>Section 13 Rent Notice</Link>
-                  <Text style={{ color: MUTED, fontSize: 11, margin: "4px 0 0" }}>Only legal route to raise rent</Text>
+                  <Link href={`${BASE}/templates/landlord-compliance`} style={{ color: NAVY, fontFamily: "Arial, sans-serif", fontSize: 13, fontWeight: 600, textDecoration: "none" }}>Compliance Checklist</Link>
+                  <Text style={{ color: MUTED, fontSize: 11, margin: "4px 0 0" }}>Certificates and dates to track</Text>
                 </Section>
               </Column>
               <Column style={{ paddingLeft: 8 }}>
                 <Section style={{ backgroundColor: "#ffffff", border: "1px solid #e5e7eb", borderRadius: 8, padding: "12px 14px" }}>
                   <Link href={`${BASE}/templates`} style={{ color: NAVY, fontFamily: "Arial, sans-serif", fontSize: 13, fontWeight: 600, textDecoration: "none" }}>View all ${siteMetrics.templates} templates →</Link>
-                  <Text style={{ color: MUTED, fontSize: 11, margin: "4px 0 0" }}>Deposit receipts, inventories & more</Text>
+                  <Text style={{ color: MUTED, fontSize: 11, margin: "4px 0 0" }}>Rent receipts, inspections & more</Text>
                 </Section>
               </Column>
             </Row>
@@ -260,17 +260,17 @@ export default function StarterPackEmail({ name, delayed = false, unsubscribeUrl
           {/* ── GUARANTEED RENT CTA ── */}
           <Section style={{ backgroundColor: NAVY, borderRadius: 12, padding: "28px 24px", textAlign: "center" as const }}>
             <Text style={{ color: GOLD, fontFamily: "Arial, sans-serif", fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: "2px", margin: "0 0 10px" }}>
-              Serving Birmingham · Nottingham · Derby · Leicester · Coventry · Sheffield
+              Coming soon: Birmingham · Nottingham · Derby · Leicester · Coventry · Sheffield
             </Text>
             <Heading as="h2" style={{ color: "#ffffff", fontFamily: "Arial, sans-serif", fontSize: 22, fontWeight: 800, margin: "0 0 12px", lineHeight: 1.2 }}>
-              Want your rent guaranteed every month?
+              A fixed rent on a 3–5 year lease
             </Heading>
             <Text style={{ color: "rgba(255,255,255,0.6)", fontSize: 14, lineHeight: 1.65, margin: "0 0 24px" }}>
-              No void periods for you, no tenant management, no arrears chasing. We pay you a fixed amount every month for 3–5 years, whether the property is occupied or not. Day-to-day maintenance is ours; structure, buildings insurance, the boiler and major electrical work stay with you.
+              We are setting up a service that leases homes from landlords at a fixed rent, due whether or not the property is occupied. It has not started yet. Structure, buildings insurance, the boiler and major electrical work would stay with you.
             </Text>
             <Button href={`${BASE}/guaranteed-rent`}
               style={{ backgroundColor: GOLD, color: NAVY, fontFamily: "Arial, sans-serif", fontSize: 14, fontWeight: 800, padding: "14px 28px", borderRadius: 10, textDecoration: "none", display: "inline-block" }}>
-              Get a Free Rent Estimate →
+              Read how it will work →
             </Button>
           </Section>
 

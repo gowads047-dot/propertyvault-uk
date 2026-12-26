@@ -1,7 +1,7 @@
 import { describe, it, expect } from "vitest";
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
-import { siteMetrics } from "./site";
+import { WITHDRAWN_TEMPLATES, siteMetrics } from "./site";
 
 /**
  * The site quotes its own counts in one voice.
@@ -99,7 +99,7 @@ describe("counts come from siteMetrics, never from a literal", () => {
       readdirSync(join(SRC, "app", p), { encoding: "utf8" })
         .filter(name => statSync(join(SRC, "app", p, name)).isDirectory()).length;
     expect(siteMetrics.calculators).toBe(dirs("calculators"));
-    expect(siteMetrics.templates).toBe(dirs("templates"));
+    expect(siteMetrics.templates).toBe(dirs("templates") - WITHDRAWN_TEMPLATES.length);
   });
 
   it("finds no hardcoded counts in the copy", () => {

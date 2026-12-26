@@ -11,11 +11,11 @@ export const metadata: Metadata = {
   // COMING_SOON entry in src/lib/routes.ts, when the page is real.
   robots: { index: false, follow: true },
   title: "Deal Sourcing Marketplace — Coming Soon | PropertyVault UK",
-  description: "The UK's property deal sourcing marketplace. Find below market value deals from verified sourcers, or list your sourced deals to reach investors. Coming soon.",
+  description: "The UK's property deal sourcing marketplace. For investors looking for deals and sourcers who have them. Coming soon.",
   alternates: { canonical: "https://www.propertyvaultuk.co.uk/deal-sourcing/" },
   openGraph: {
     title: "Deal Sourcing Marketplace — Coming Soon | PropertyVault UK",
-    description: "The UK's property deal sourcing marketplace. Find below market value deals from verified sourcers, or list your sourced deals to reach investors. Coming soon.",
+    description: "The UK's property deal sourcing marketplace. For investors looking for deals and sourcers who have them. Coming soon.",
     type: "article",
     url: "https://www.propertyvaultuk.co.uk/deal-sourcing/",
     siteName: "PropertyVault UK",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Deal Sourcing Marketplace — Coming Soon | PropertyVault UK",
-    description: "The UK's property deal sourcing marketplace. Find below market value deals from verified sourcers, or list your sourced deals to reach investors. Coming soon.",
+    description: "The UK's property deal sourcing marketplace. For investors looking for deals and sourcers who have them. Coming soon.",
   },
 };
 
@@ -36,7 +36,7 @@ export default function DealSourcingPage() {
           <div className="max-w-2xl mx-auto">
             <span className="inline-block px-4 py-1.5 bg-gold-400/10 border border-gold-400/30 rounded-full text-gold-400 text-sm font-medium mb-6">Coming Soon</span>
             <h1 className="text-3xl md:text-5xl font-bold text-white mb-4">Deal Sourcing Marketplace</h1>
-            <p className="text-navy-200 text-lg">We&apos;re building the UK&apos;s largest marketplace for sourced property deals. Find below market value opportunities from verified sourcers, or list your deals to reach thousands of active investors.</p>
+            <p className="text-navy-200 text-lg">We&apos;re building a marketplace for sourced property deals, where investors can find opportunities and sourcers can list them.</p>
           </div>
         </div>
       </section>
@@ -48,7 +48,7 @@ export default function DealSourcingPage() {
             <div className="bg-navy-50 rounded-xl p-6">
               <h3 className="font-bold text-navy-800 mb-2">For Investors</h3>
               <ul className="space-y-2 text-sm text-navy-600">
-                <li>• Browse verified BMV deals across the UK</li>
+                <li>• Browse sourced deals</li>
                 <li>• Filter by strategy (BRRR, BTL, HMO, SA, development)</li>
                 <li>• See comparables and deal analysis</li>
                 <li>• Request deal packs directly</li>
@@ -58,8 +58,8 @@ export default function DealSourcingPage() {
             <div className="bg-navy-50 rounded-xl p-6">
               <h3 className="font-bold text-navy-800 mb-2">For Deal Sourcers</h3>
               <ul className="space-y-2 text-sm text-navy-600">
-                <li>• List deals to our active investor base</li>
-                <li>• Get verified sourcer badge</li>
+                <li>• List deals for investors to see</li>
+                <li>• Show your redress and money-laundering registrations</li>
                 <li>• No upfront listing costs</li>
                 <li>• Track investor interest and enquiries</li>
                 <li>• Build your reputation with reviews</li>

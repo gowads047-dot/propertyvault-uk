@@ -137,7 +137,7 @@ export default function Home() {
 
               <div className="hero-line" style={{ display: "flex", gap: 20, flexWrap: "wrap" }}>
                 {[
-                  { icon: "⚡", text: "WhatsApp reply in 2hrs" },
+                  { icon: "⚡", text: "Ask us on WhatsApp" },
                 ].map(t => (
                   <div key={t.text} style={{ display: "flex", alignItems: "center", gap: 6 }}>
                     <span style={{ fontSize: 13 }}>{t.icon}</span>
@@ -153,7 +153,7 @@ export default function Home() {
               <div style={{ background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: 20, padding: 24, backdropFilter: "blur(8px)" }}>
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 20 }}>
                   <div>
-                    <p style={{ fontSize: 11, color: "rgba(255,255,255,0.62)", textTransform: "uppercase", letterSpacing: "0.08em", marginBottom: 4 }}>Your portfolio</p>
+                    <p style={{ fontSize: 11, color: "rgba(255,255,255,0.62)", textTransform: "uppercase", letterSpacing: "0.08em", marginBottom: 4 }}>Example portfolio</p>
                     <p style={{ fontSize: 28, fontWeight: 800, color: "white", fontFamily: "ui-monospace, monospace", fontVariantNumeric: "tabular-nums" }}>£4,250</p>
                     <p style={{ fontSize: 12, color: "rgba(201,168,76,0.8)", marginTop: 2 }}>▲ rent received this month</p>
                   </div>
@@ -496,11 +496,11 @@ export default function Home() {
                     <path d="M26 22V6" stroke="#c9a84c" strokeWidth="3" strokeLinecap="round"/>
                   </svg>
                 ),
-                title: "Earn more",
-                desc: "Guaranteed rent paid every month for 3–5 years. No void periods, no chasing tenants, no arrears.",
-                stat: "Paid when empty",
+                title: "Steadier income",
+                desc: "Planned: a fixed rent on a 3–5 year lease, due even when the property is empty.",
+                stat: "Coming soon",
                 href: "/guaranteed-rent",
-                cta: "Get guaranteed rent",
+                cta: "How it will work",
               },
               {
                 icon: (
@@ -557,13 +557,13 @@ export default function Home() {
             <div>
               <p style={{ fontSize: 12, fontWeight: 700, color: "var(--gold-ink)", textTransform: "uppercase", letterSpacing: "0.1em", marginBottom: 16 }}>For landlords</p>
               <h2 style={{ fontFamily: "var(--font-family-heading)", fontSize: "clamp(26px, 4vw, 38px)", fontWeight: 800, color: "var(--ink)", lineHeight: 1.1, letterSpacing: "-0.01em", marginBottom: 20 }}>
-                We pay your rent.<br />Every month.<br /><em style={{ fontStyle: "italic", fontWeight: 600, color: "var(--ink-muted)" }}>Whether tenanted or not.</em>
+                A fixed rent.<br />Coming soon.<br /><em style={{ fontStyle: "italic", fontWeight: 600, color: "var(--ink-muted)" }}>Whether tenanted or not.</em>
               </h2>
               <p style={{ fontSize: 15, color: "var(--ink-muted)", lineHeight: 1.7, marginBottom: 32 }}>
-                We take on your property on a 3–5 year lease and pay you a fixed monthly amount, whether or not it is occupied. No management fees, no tenant hassle — we handle the day-to-day management, tenants and routine repairs.
+                We are setting up a service that leases your property for 3–5 years at a fixed monthly rent, due whether or not it is occupied. We would manage the tenants and routine repairs. You would keep the structure, boiler, major electrics and buildings insurance.
               </p>
               <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
-                <Link href="/guaranteed-rent" className="btn-gold">Get a free rent estimate</Link>
+                <Link href="/guaranteed-rent" className="btn-gold">Register your interest</Link>
                 <a href="https://calendly.com/gowads047/30min" target="_blank" rel="noopener noreferrer"
                   style={{ display: "inline-flex", alignItems: "center", gap: 8, fontSize: 14, fontWeight: 600, color: "var(--ink)", padding: "10px 20px", border: "1.5px solid var(--hairline)", borderRadius: 10, background: "var(--page-surface)", textDecoration: "none" }}>
                   <svg width="16" height="16" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="#0f1b36"><path strokeLinecap="round" strokeLinejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" /></svg>
@@ -576,9 +576,9 @@ export default function Home() {
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 12 }}>
               {[
                 { n: "3–5", l: "Year leases", sub: "long-term security" },
-                { n: "£0", l: "Management fees", sub: "ever" },
-                { n: "Zero", l: "Void periods for you", sub: "paid even when empty" },
-                { n: "Zero", l: "Tenant contact", sub: "we manage day to day" },
+                { n: "£0", l: "Management fees", sub: "you keep owner costs" },
+                { n: "80–90%", l: "Of market rent", sub: "the planned range" },
+                { n: "Day to day", l: "Management", sub: "tenants and routine repairs" },
               ].map(s => (
                 <div key={s.l} style={{ background: "var(--page-surface)", border: "1.5px solid var(--hairline)", borderRadius: 16, padding: "24px 20px", textAlign: "center" }}>
                   <p style={{ fontSize: 26, fontWeight: 800, color: "var(--ink)", lineHeight: 1 }}>{s.n}</p>
@@ -657,15 +657,15 @@ export default function Home() {
           <FadeIn>
             <p style={{ fontSize: 12, fontWeight: 700, color: "var(--gold-ink)", textTransform: "uppercase", letterSpacing: "0.1em", textAlign: "center", marginBottom: 12 }}>Simple process</p>
             <h2 style={{ fontFamily: "var(--font-family-heading)", fontSize: "clamp(26px, 4vw, 38px)", fontWeight: 800, textAlign: "center", color: "white", marginBottom: 52 }}>
-              Guaranteed rent in 3 steps
+              How guaranteed rent will work
             </h2>
           </FadeIn>
           <FadeIn>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: 16 }}>
             {[
-              { step: "01", title: "Book in 60 seconds", desc: "Tell us about your property. We'll give you a guaranteed monthly figure — no obligation, no commitment.", icon: (<svg viewBox="0 0 32 32" fill="none" width="28" height="28"><rect x="4" y="2" width="24" height="28" rx="4" fill="rgba(201,168,76,0.15)" stroke="rgba(201,168,76,0.4)" strokeWidth="1.5"/><path d="M10 10h12M10 15h8M10 20h10" stroke="#c9a84c" strokeWidth="2" strokeLinecap="round"/></svg>) },
-              { step: "02", title: "We take it on", desc: "We sign a 3–5 year lease and take over full management. You receive your first payment within 5 working days.", icon: (<svg viewBox="0 0 32 32" fill="none" width="28" height="28"><path d="M16 3L4 9v9c0 6.075 5.373 10.5 12 12 6.627-1.5 12-5.925 12-12V9L16 3z" fill="rgba(201,168,76,0.15)" stroke="rgba(201,168,76,0.4)" strokeWidth="1.5"/><path d="M11 16l3.5 3.5L21 13" stroke="#c9a84c" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/></svg>) },
-              { step: "03", title: "You get paid — every month", desc: "We handle tenants, repairs, compliance, and inspections. Your rent lands in your account no matter what.", icon: (<svg viewBox="0 0 32 32" fill="none" width="28" height="28"><rect x="3" y="8" width="26" height="18" rx="4" fill="rgba(201,168,76,0.15)" stroke="rgba(201,168,76,0.4)" strokeWidth="1.5"/><path d="M3 13h26" stroke="rgba(201,168,76,0.4)" strokeWidth="1.5"/><circle cx="10" cy="20" r="2" fill="#c9a84c"/></svg>) },
+              { step: "01", title: "Tell us about your property", desc: "Register your interest now. When we start, you get a written offer with no obligation.", icon: (<svg viewBox="0 0 32 32" fill="none" width="28" height="28"><rect x="4" y="2" width="24" height="28" rx="4" fill="rgba(201,168,76,0.15)" stroke="rgba(201,168,76,0.4)" strokeWidth="1.5"/><path d="M10 10h12M10 15h8M10 20h10" stroke="#c9a84c" strokeWidth="2" strokeLinecap="round"/></svg>) },
+              { step: "02", title: "We take it on", desc: "If you accept, we sign a 3–5 year lease and take over day-to-day management. The lease says when rent starts.", icon: (<svg viewBox="0 0 32 32" fill="none" width="28" height="28"><path d="M16 3L4 9v9c0 6.075 5.373 10.5 12 12 6.627-1.5 12-5.925 12-12V9L16 3z" fill="rgba(201,168,76,0.15)" stroke="rgba(201,168,76,0.4)" strokeWidth="1.5"/><path d="M11 16l3.5 3.5L21 13" stroke="#c9a84c" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/></svg>) },
+              { step: "03", title: "Rent is due every month", desc: "We manage tenants, routine repairs and inspections. The rent is due to you even when the property is empty.", icon: (<svg viewBox="0 0 32 32" fill="none" width="28" height="28"><rect x="3" y="8" width="26" height="18" rx="4" fill="rgba(201,168,76,0.15)" stroke="rgba(201,168,76,0.4)" strokeWidth="1.5"/><path d="M3 13h26" stroke="rgba(201,168,76,0.4)" strokeWidth="1.5"/><circle cx="10" cy="20" r="2" fill="#c9a84c"/></svg>) },
             ].map(s => (
               <div key={s.step} className="step-card" style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.08)", borderRadius: 20, padding: 32 }}>
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 20 }}>
@@ -680,7 +680,7 @@ export default function Home() {
           </FadeIn>
           <FadeIn>
           <div style={{ textAlign: "center", marginTop: 40 }}>
-            <Link href="/guaranteed-rent" className="btn-gold">Book your free valuation</Link>
+            <Link href="/guaranteed-rent" className="btn-gold">Read how it works</Link>
           </div>
           </FadeIn>
         </div>
@@ -740,13 +740,13 @@ export default function Home() {
             <div>
               <p style={{ fontSize: 12, fontWeight: 700, color: "var(--gold-ink)", textTransform: "uppercase", letterSpacing: "0.1em", marginBottom: 16 }}>How guaranteed rent works</p>
               <h2 style={{ fontFamily: "var(--font-family-heading)", fontSize: "clamp(26px, 4vw, 38px)", fontWeight: 800, color: "var(--ink)", lineHeight: 1.1, letterSpacing: "-0.01em", marginBottom: 20 }}>
-                Rent that arrives whether the tenant does or not
+                Rent that is due whether there is a tenant or not
               </h2>
               <p style={{ fontSize: 15, color: "var(--ink-muted)", lineHeight: 1.7, marginBottom: 8 }}>
-                We lease the property from you for three to five years and pay a fixed amount every month, occupied or not. The trade is simple: less rent than a good year on the open market, and none of the bad ones.
+                The plan: we lease the property from you for three to five years and pay a fixed amount every month, occupied or not. The trade is simple: less rent than a good year on the open market, and none of the bad ones.
               </p>
               <p style={{ fontSize: 14, color: "var(--ink-subtle)", marginBottom: 32 }}>No chasing rent, no tenant calls, and no letting agent taking a percentage. You stay responsible for the structure, the boiler and buildings insurance.</p>
-              <Link href="/guaranteed-rent" className="btn-gold">See if your property qualifies</Link>
+              <Link href="/guaranteed-rent" className="btn-gold">Read how it will work</Link>
             </div>
 
             {/* Right: video placeholder (swap src for real video when ready) */}
@@ -860,7 +860,7 @@ export default function Home() {
             {[
               { href: "/search", label: "Property Search", sub: "Rightmove, Zoopla & more" },
               { href: "/areas", label: "Area Guides", sub: "Birmingham, Nottingham, Derby" },
-              { href: "/property-investing", label: "Expert Guides", sub: "BTL, BRRR, HMO, tax, law" },
+              { href: "/property-investing", label: "Plain-English Guides", sub: "BTL, BRRR, HMO, tax, law" },
               { href: "/glossary", label: "Property Glossary", sub: "49 terms explained" },
             ].map(t => (
               <Link key={t.href} href={t.href} style={{ background: "var(--page-surface)", border: "1.5px solid var(--hairline)", borderRadius: 14, padding: "20px 16px", textDecoration: "none", display: "block" }}

@@ -301,8 +301,9 @@ export default function HquqAlmustajirUK() {
                 المراسلة
               </li>
               <li>
-                <strong>ثانياً:</strong> تقدم بشكوى إلى PRS Ombudsman (مُفوّض
-                قطاع الإيجار الخاص)
+                <strong>ثانياً:</strong> اطلب مشورة مجانية من Shelter أو
+                Citizens Advice (أمين مظالم الإيجار الخاص PRS Ombudsman لم يبدأ
+                العمل بعد)
               </li>
               <li>
                 <strong>ثالثاً:</strong> تواصل مع المجلس المحلي لمشاكل

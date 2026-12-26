@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Free Renters Rights Act Notice Template UK 2025",
-  description: "Download a free Renters Rights Act 2025 information notice template for UK landlords. Inform tenants of their rights under the new legislation. Legally compliant.",
+  description: "Download a free Renters Rights Act 2025 information notice template for UK landlords. Inform tenants of their rights under the new legislation. It does not replace the official GOV.UK information.",
   keywords: "Renters Rights Act notice template 2025, Renters Rights Act 2025 landlord notice, RRB 2025 tenant notice, landlord notice Renters Rights Act UK",
   openGraph: {
     title: "Free Renters Rights Act Notice Template UK 2025",

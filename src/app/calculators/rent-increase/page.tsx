@@ -66,7 +66,7 @@ export default function RentIncreasePage() {
           <div className="pt-4 border-t border-navy-200 not-prose mt-6">
             <p className="font-bold text-navy-800 mb-3 text-sm">Related Tools & Templates</p>
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
-              <Link href="/templates/section-13-notice" className="block bg-white rounded-lg border border-navy-100 p-3 text-center hover:shadow-md transition-all"><p className="font-semibold text-navy-800 text-xs">Section 13 Template</p><p className="text-xs text-navy-400 mt-0.5">Free download</p></Link>
+              <Link href="/templates/section-13-notice" className="block bg-white rounded-lg border border-navy-100 p-3 text-center hover:shadow-md transition-all"><p className="font-semibold text-navy-800 text-xs">Rent increase form</p><p className="text-xs text-navy-400 mt-0.5">Which one to use</p></Link>
               <Link href="/calculators/landlord-costs" className="block bg-white rounded-lg border border-navy-100 p-3 text-center hover:shadow-md transition-all"><p className="font-semibold text-navy-800 text-xs">Landlord Costs</p><p className="text-xs text-navy-400 mt-0.5">Full P&amp;L</p></Link>
               <Link href="/calculators/rental-yield" className="block bg-white rounded-lg border border-navy-100 p-3 text-center hover:shadow-md transition-all"><p className="font-semibold text-navy-800 text-xs">Rental Yield</p><p className="text-xs text-navy-400 mt-0.5">Gross &amp; net</p></Link>
             </div>

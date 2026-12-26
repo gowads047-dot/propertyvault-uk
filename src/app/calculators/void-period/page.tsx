@@ -62,7 +62,7 @@ export default function VoidPeriodPage() {
             <p>The UK average void between tenancies is 3–4 weeks, but this varies widely by area, property type, and management quality. HMO landlords often see shorter voids per room but must manage multiple changeovers per year. Portfolio landlords with 5+ properties can expect at least one significant void per year somewhere in their portfolio.</p>
             <p><strong>The guaranteed rent alternative:</strong> Rather than managing void risk yourself, a guaranteed rent scheme eliminates it entirely. You receive a fixed monthly payment whether the property is occupied or not, for the full 3–5 year lease term.</p>
             <div className="mt-4">
-              <Link href="/guaranteed-rent" className="btn-gold inline-flex">Get a free guaranteed rent estimate →</Link>
+              <Link href="/guaranteed-rent" className="btn-gold inline-flex">How guaranteed rent will work →</Link>
             </div>
           </div>
 

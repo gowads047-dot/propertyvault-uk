@@ -52,7 +52,7 @@ const sections = [
     { href: "/about", label: "About Us" },
     { href: "/contact", label: "Contact" },
     { href: "/faq", label: "FAQ" },
-    { href: "/reviews", label: "References" },
+    { href: "/reviews", label: "Reviews" },
     { href: "/complaints", label: "Complaints" },
     { href: "/accessibility", label: "Accessibility" },
     { href: "/privacy", label: "Privacy" },

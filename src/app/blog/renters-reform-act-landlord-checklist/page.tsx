@@ -52,7 +52,7 @@ const CHECKLIST = [
     urgent: true,
     detail: "Section 21 is abolished. Any notice served after the commencement date is void and could result in a fine up to £7,000. If you were planning a no-fault eviction, you now need a Section 8 ground. The most commonly used grounds are: rent arrears (Ground 8/10/11), selling the property (Ground 1A), family occupation (Ground 1), or antisocial behaviour.",
     action: "Review any pending possession proceedings with a solicitor.",
-    link: { text: "Download Section 8 notice template →", href: "/templates/section-8-notice" },
+    link: { text: "Which possession form to use →", href: "/templates/section-8-notice" },
   },
   {
     n: "02",
@@ -60,15 +60,15 @@ const CHECKLIST = [
     urgent: true,
     detail: "Fixed-term ASTs cannot be used for new tenancies. All new tenancies are periodic from day one — rolling monthly by default. Remove any fixed-term end dates, break clauses, or fixed-term renewal terms from your templates. Rent review clauses (e.g. 'rent increases by 3% per year') are also void — delete them.",
     action: "Replace your AST template with a periodic tenancy agreement.",
-    link: { text: "Download free AST template →", href: "/templates/ast" },
+    link: { text: "What a new agreement needs →", href: "/templates/ast" },
   },
   {
     n: "03",
     title: "Set up the Section 13 rent review process",
     urgent: true,
     detail: "Rent can only increase once every 12 months, via a formal Section 13 notice served at least 2 months before the new rent takes effect. You cannot increase rent in any other way — not via a clause in the tenancy, not via informal agreement documented in an email. The Section 13 route is the only valid legal route.",
-    action: "Calendar your rent review dates and use a compliant Section 13 notice.",
-    link: { text: "Download Section 13 notice template →", href: "/templates/section-13-notice" },
+    action: "Calendar your rent review dates and use the official Form 4A.",
+    link: { text: "Which rent increase form to use →", href: "/templates/section-13-notice" },
   },
   {
     n: "04",
@@ -86,9 +86,9 @@ const CHECKLIST = [
   },
   {
     n: "06",
-    title: "Audit your properties for Awaab's Law compliance",
+    title: "Get ready for Awaab's Law",
     urgent: false,
-    detail: "Awaab's Law — named after a child who died from mould exposure — now applies to private rented properties. You must investigate and begin fixing emergency hazards (heating failure, major leaks) within 24 hours and respond to non-emergency hazards like damp and mould within 14 days. Councils can now issue emergency repair notices with enforcement action.",
+    detail: "Awaab's Law sets time limits for landlords to deal with serious hazards such as damp and mould. It applies to social housing now. The Renters' Rights Act will extend it to private lets, but the date and the time limits are not set yet (checked on GOV.UK, 26 December 2026). You already have to keep the home in repair and free of serious hazards, and the council can act if you do not.",
     action: "Inspect all properties for damp, mould, and ventilation issues. Log all repair requests and response times.",
     link: { text: "Download repair log template →", href: "/templates/repair-report" },
   },
@@ -113,7 +113,7 @@ const CHECKLIST = [
     urgent: false,
     detail: "Section 8 now has expanded mandatory grounds to compensate for losing Section 21. Key new/updated grounds: Ground 1A (selling — 4 months' notice, cannot serve in first 12 months), Ground 1 (family occupation — 4 months' notice), Ground 6A (demolition/redevelopment), Ground 7A (antisocial behaviour — immediate/serious cases). Courts can still refuse possession if proper procedure is not followed.",
     action: "Familiarise yourself with all 18+ Section 8 grounds before you ever need them.",
-    link: { text: "Read the full Section 8 guide →", href: "/templates/section-8-notice" },
+    link: { text: "Which possession form to use →", href: "/templates/section-8-notice" },
   },
   {
     n: "10",
@@ -124,11 +124,11 @@ const CHECKLIST = [
   },
   {
     n: "11",
-    title: "Decide whether guaranteed rent removes your risk",
+    title: "Decide whether guaranteed rent suits you",
     urgent: false,
-    detail: "With Section 21 gone, getting a problem tenant out is slower and more expensive than before. The minimum timeline for possession through the courts — even on a clear rent arrears case — is typically 3-6 months. Some landlords in the Midlands are switching to guaranteed rent schemes to remove tenant risk entirely: you get paid every month regardless, and the scheme provider takes on tenancy management, compliance, and void risk.",
+    detail: "With Section 21 gone, getting a problem tenant out is slower and more expensive than before. The minimum timeline for possession through the courts — even on a clear rent arrears case — is typically 3-6 months. Some landlords in the Midlands are looking at guaranteed rent: a company leases the property and owes you a fixed rent, whether or not it is occupied. You then depend on that company being able to pay, and you keep some legal duties as the owner.",
     action: "Compare your current net income against a guaranteed rent offer.",
-    link: { text: "Get a free guaranteed rent quote →", href: "/guaranteed-rent" },
+    link: { text: "How guaranteed rent works →", href: "/guaranteed-rent" },
   },
   {
     n: "12",
@@ -198,16 +198,16 @@ export default function RentersReformChecklistPage() {
           <div className="mt-12 p-6 bg-navy-800 rounded-2xl text-white text-center">
             <p className="text-gold-400 font-bold text-xs uppercase tracking-widest mb-2">The stress-free alternative</p>
             <h3 className="text-xl font-extrabold mb-3" style={{ fontFamily: "var(--font-family-heading)" }}>Tired of compliance headaches?</h3>
-            <p className="text-navy-200 text-sm leading-relaxed mb-5">With Section 21 gone, removing a problem tenant now takes months and thousands in legal costs. Some landlords in the Midlands are switching to guaranteed rent — no tenants to manage, no possession proceedings, no compliance risk. You just receive your rent every month.</p>
+            <p className="text-navy-200 text-sm leading-relaxed mb-5">With Section 21 gone, removing a problem tenant now takes months and thousands in legal costs. Some landlords in the Midlands are looking at guaranteed rent, where a company leases the property and manages the tenants. It lowers some risks and adds one: you depend on that company to pay.</p>
             <Link href="/guaranteed-rent" className="inline-block bg-gold-400 text-navy-900 font-bold px-6 py-3 rounded-xl hover:bg-gold-300 transition-colors">See how guaranteed rent works →</Link>
           </div>
 
           <h2>Further reading</h2>
           <ul>
             <li><Link href="/blog/renters-rights-act">Full Renters&apos; Rights Act 2025 guide — every change explained</Link></li>
-            <li><Link href="/templates/section-8-notice">Section 8 Notice template — free download</Link></li>
-            <li><Link href="/templates/section-13-notice">Section 13 Rent Increase Notice template</Link></li>
-            <li><Link href="/templates/ast">Assured Shorthold Tenancy template</Link></li>
+            <li><Link href="/templates/section-8-notice">Section 8: which form to use</Link></li>
+            <li><Link href="/templates/section-13-notice">Rent increases: which form to use</Link></li>
+            <li><Link href="/templates/ast">Tenancy agreements after 1 May 2026</Link></li>
             <li><Link href="/calculators/void-period">Void period cost calculator — what empty months are costing you</Link></li>
           </ul>
 

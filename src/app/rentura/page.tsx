@@ -102,9 +102,9 @@ export default function RenturaPage() {
           <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 16 }}>
             {[
               { icon: "🔒", label: "SSL Encrypted", sub: "All data in transit" },
-              { icon: "🇬🇧", label: "UK Data Storage", sub: "Hosted in London (eu-west-2)" },
+              { icon: "🇬🇧", label: "Privacy policy", sub: "Says who holds your data" },
               { icon: "🏦", label: "Payments processed by Stripe", sub: "Stripe is PCI DSS Level 1 certified" },
-              { icon: "🗑️", label: "Right to erasure", sub: "Delete your data anytime" },
+              { icon: "🗑️", label: "Your data", sub: "Ask us to delete it" },
             ].map((b) => (
               <div key={b.label} style={{ display: "flex", alignItems: "center", gap: 10, background: "white", border: "1px solid rgba(15,27,45,0.08)", borderRadius: 12, padding: "10px 16px" }}>
                 <span style={{ fontSize: 20 }}>{b.icon}</span>

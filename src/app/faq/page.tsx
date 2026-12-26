@@ -5,12 +5,12 @@ import { siteMetrics } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "FAQ — Guaranteed Rent, Calculators & Property Questions",
-  description: "Answers to common questions about PropertyVault UK's guaranteed rent service, free property calculators, landlord management, and the Academy. Find what you need instantly.",
+  description: "Answers to common questions about PropertyVault UK's planned guaranteed rent service, free property calculators, landlord management, and the Academy. Find what you need instantly.",
   keywords: "PropertyVault FAQ, guaranteed rent questions, landlord FAQ UK, property calculator help, PropertyVault Academy FAQ",
   alternates: { canonical: "https://www.propertyvaultuk.co.uk/faq/" },
   openGraph: {
     title: "FAQ — Guaranteed Rent, Calculators & Property Questions",
-    description: "Answers to common questions about PropertyVault UK's guaranteed rent service, free property calculators, landlord management, and the Academy. Find what you need instantly.",
+    description: "Answers to common questions about PropertyVault UK's planned guaranteed rent service, free property calculators, landlord management, and the Academy. Find what you need instantly.",
     type: "article",
     url: "https://www.propertyvaultuk.co.uk/faq/",
     siteName: "PropertyVault UK",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "FAQ — Guaranteed Rent, Calculators & Property Questions",
-    description: "Answers to common questions about PropertyVault UK's guaranteed rent service, free property calculators, landlord management, and the Academy. Find what you need instantly.",
+    description: "Answers to common questions about PropertyVault UK's planned guaranteed rent service, free property calculators, landlord management, and the Academy. Find what you need instantly.",
   },
 };
 
@@ -27,12 +27,12 @@ const sections = [
   {
     heading: "Guaranteed Rent",
     faqs: [
-      { q: "What is guaranteed rent?", a: "Guaranteed rent is a property management model where a company leases your property from you on a 3–5 year agreement and pays you a fixed monthly amount — regardless of whether the property is occupied. You receive your rent even during voids, without agent fees, maintenance headaches, or compliance stress." },
+      { q: "What is guaranteed rent?", a: "Guaranteed rent is a property management model where a company leases your property from you on a 3–5 year agreement and pays you a fixed monthly amount — regardless of whether the property is occupied. The rent is due to you even when the property is empty. We are still setting our own service up and are not taking on properties yet." },
       { q: "How much below market rate will I receive?", a: "Typically 80–90% of the open market rent, depending on the property's location, condition, and how we intend to use it. The number to compare is the net: a letting agent's fee, the weeks a property stands empty between tenants, routine repairs and compliance all come off market rent before it reaches you, and none of them come off a guaranteed rent. We have worked through one property both ways with every assumption shown — so you can put your own figures in rather than take ours.", href: "/guaranteed-rent/vs-letting-agent", hrefLabel: "One property, both ways, assumptions shown" },
-      { q: "What areas do you cover?", a: "We currently cover Birmingham, Nottingham, Derby, Leicester, Coventry, and Sheffield. If you have a property outside these areas, contact us — we are expanding and may be able to help." },
+      { q: "What areas do you cover?", a: "We plan to start in Birmingham, Nottingham, Derby, Leicester, Coventry, and Sheffield." },
       { q: "How long is the lease?", a: "Standard leases are 3–5 years. Shorter or longer terms can sometimes be accommodated — contact us to discuss your situation." },
-      { q: "How quickly can you take on my property?", a: "We can typically complete an assessment and make a formal offer within 48 hours of viewing. Onboarding (lease signing and handover) usually takes 1–2 weeks." },
-      { q: "What happens if you stop paying?", a: "Your lease agreement specifies exactly what happens in this scenario, including your right to reclaim vacant possession. This is why having a proper written lease — not a verbal agreement — is critical. All our agreements are in writing, on our headed paper, and clearly specify all obligations." },
+      { q: "How quickly can you take on my property?", a: "We are not taking on properties yet. Register your interest and we will tell you when we start." },
+      { q: "What happens if you stop paying?", a: "The rent would be a debt we owe you, and the lease should say how you can end it and what happens to the people living there. It is not insurance. Have a solicitor read any guaranteed rent lease before you sign, ours included." },
       { q: "Can I sell my property while it's on guaranteed rent?", a: "Yes — you can sell your property during a guaranteed rent lease. The new owner would take on the existing lease obligations, which is actually a selling point (sitting tenants producing consistent income). Alternatively, we can discuss early exit arrangements if you need to sell vacant." },
     ],
   },
@@ -57,7 +57,7 @@ const sections = [
     heading: "Rentura",
     faqs: [
       { q: "What is Rentura?", a: "Rentura is PropertyVault's property management SaaS platform — a digital Property Passport for landlords to manage compliance, tenants, maintenance, finances, and documents in one place." },
-      { q: "Is Rentura only for PropertyVault landlords?", a: "No — Rentura is available to any UK landlord. You do not need to use PropertyVault's guaranteed rent service to access the platform." },
+      { q: "Is Rentura only for PropertyVault landlords?", a: "No — Rentura is available to any UK landlord. Any landlord can sign up." },
     ],
   },
   {

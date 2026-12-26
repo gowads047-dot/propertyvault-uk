@@ -2,19 +2,10 @@
 
 import { useState } from "react";
 import Link from "@/components/ui/Link";
+import { OFFICIAL_FORMS } from "@/components/templates/WithdrawnTemplate";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 
 const TEMPLATES = [
-  {
-    id: "ast",
-    title: "Assured Shorthold Tenancy Agreement",
-    desc: "Generate a compliant AST for England & Wales — fixed term or periodic, furnished or unfurnished. Includes deposit terms, bill responsibilities, house rules, and signature blocks.",
-    category: "landlord",
-    time: "10 min",
-    pages: "4–6 pages",
-    badge: "Essential",
-    icon: "📄",
-  },
   {
     id: "tenant-application",
     title: "Tenant Application Form",
@@ -98,7 +89,7 @@ const TEMPLATES = [
   {
     id: "renters-rights-notice",
     title: "Tenant Rights Notice",
-    desc: "Formal notice to issue to tenants explaining their rights under the Renters' Rights Act 2025 — security of tenure, rent increases, repairs, pets, and the PRS Ombudsman.",
+    desc: "A plain summary for tenants of their rights under the Renters' Rights Act 2025 — security of tenure, rent increases, repairs and pets. It does not replace the official GOV.UK information sheet.",
     category: "landlord",
     time: "3 min",
     pages: "2 pages",
@@ -114,26 +105,6 @@ const TEMPLATES = [
     pages: "4 pages",
     badge: "",
     icon: "🏢",
-  },
-  {
-    id: "section-8-notice",
-    title: "Section 8 Possession Notice",
-    desc: "Legal notice to seek possession under the Housing Act 1988. Select grounds, auto-calculate notice periods, and generate a court-ready notice — now the only route to possession under the Renters' Rights Act.",
-    category: "landlord",
-    time: "5 min",
-    pages: "2 pages",
-    badge: "Legal",
-    icon: "⚖️",
-  },
-  {
-    id: "section-13-notice",
-    title: "Section 13 Rent Increase Notice",
-    desc: "The only lawful way to raise rent on a periodic tenancy. Calculates the effective date automatically, shows the increase amount, and includes the tenant's right to challenge at tribunal.",
-    category: "landlord",
-    time: "3 min",
-    pages: "1 page",
-    badge: "New law",
-    icon: "📈",
   },
   {
     id: "reference-request",
@@ -158,7 +129,7 @@ const TEMPLATES = [
   {
     id: "repair-report",
     title: "Repair Report Letter",
-    desc: "Tenants: formally document a repair issue in writing. Creates a paper trail under Awaab's Law — critical if the landlord fails to act and the matter goes to the council or Ombudsman.",
+    desc: "Tenants: formally document a repair issue in writing. Creates a paper trail in case you need to ask the council for help.",
     category: "tenant",
     time: "5 min",
     pages: "1 page",
@@ -215,7 +186,7 @@ const CAT_COLORS: Record<string, { dot: string; label: string }> = {
 };
 
 // Templates with full interactive forms
-const INTERACTIVE = new Set(["ast", "tenant-application", "viewing-checklist", "landlord-compliance", "inventory-checklist", "checkout-report", "inspection-record", "offer-worksheet", "renters-rights-notice", "sale-prep-checklist", "due-diligence", "section-8-notice", "section-13-notice", "reference-request", "pet-permission", "repair-report", "hmo-management-log", "rent-receipt", "commercial-lease"]);
+const INTERACTIVE = new Set(["tenant-application", "viewing-checklist", "landlord-compliance", "inventory-checklist", "checkout-report", "inspection-record", "offer-worksheet", "renters-rights-notice", "sale-prep-checklist", "due-diligence", "reference-request", "pet-permission", "repair-report", "hmo-management-log", "rent-receipt", "commercial-lease"]);
 
 export default function TemplatesPage() {
   const [activeCategory, setActiveCategory] = useState("all");
@@ -261,6 +232,13 @@ export default function TemplatesPage() {
         </div>
       </section>
 
+      <section className="bg-white px-4 py-5 text-sm text-navy-700 border-b border-navy-100">
+        <p className="container-max" style={{ maxWidth: 1100 }}>
+          Need a possession notice, a rent increase notice or a new tenancy agreement? We have taken ours down. Use the{" "}
+          <a href={OFFICIAL_FORMS} className="underline font-semibold">official forms on GOV.UK</a>.
+        </p>
+      </section>
+
       {/* Filter + Search + Grid */}
       <section style={{ background: "#f8f9fc", padding: "48px 0 80px" }}>
         <div className="container-max px-4" style={{ maxWidth: 1100 }}>
@@ -290,7 +268,7 @@ export default function TemplatesPage() {
 
           {/* Template grid. The heading is visually hidden: the hero and the
               results count already say what this is, but without an <h2> the
-              nineteen card titles hung straight off the <h1>. */}
+              card titles hung straight off the <h1>. */}
           <h2 className="sr-only">All templates</h2>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(320px, 1fr))", gap: 20 }}>
             {filtered.map(t => {

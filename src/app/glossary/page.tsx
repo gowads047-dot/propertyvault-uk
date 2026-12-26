@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 
 const terms: { term: string; def: string; link?: string; linkLabel?: string }[] = [
   { term: "ARV (After Refurbishment Value)", def: "The estimated market value of a property after renovation works are completed. Used in BRRR and flip strategies to calculate potential profit and refinance amounts.", link: "/calculators/brrr", linkLabel: "BRRR Calculator" },
-  { term: "AST (Assured Shorthold Tenancy)", def: "The most common type of tenancy in England and Wales. Gives the tenant the right to stay for a fixed term (usually 6 or 12 months) with a minimum notice period.", link: "/templates/ast", linkLabel: "Free AST Template" },
+  { term: "AST (Assured Shorthold Tenancy)", def: "The old standard private tenancy in England. Since 1 May 2026, private tenancies in England are rolling, with no fixed end date. Wales uses occupation contracts.", link: "/templates/ast", linkLabel: "Tenancy agreements now" },
   { term: "Below Market Value (BMV)", def: "A property priced below its true market value. Often found through motivated sellers, auctions, or direct-to-vendor marketing. Key to BRRR and flip strategies." },
   { term: "Bridging Loan", def: "Short-term finance (typically 1-18 months) used to bridge a gap — for example, buying at auction before a mortgage completes, or funding a refurb before refinancing.", link: "/calculators/bridging", linkLabel: "Bridging Loan Calculator" },
   { term: "BRRR", def: "Buy, Refurbish, Refinance, Rent. A strategy where you buy below market value, renovate, refinance to pull your capital out, then rent the property. Goal is to recycle your deposit.", link: "/blog/brrr-strategy-explained", linkLabel: "BRRR Strategy Guide" },

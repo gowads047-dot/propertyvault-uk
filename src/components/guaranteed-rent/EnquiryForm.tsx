@@ -30,7 +30,7 @@ export function EnquiryForm() {
       `Hi PropertyVault! I just submitted an enquiry and wanted to follow up on WhatsApp.`,
       ``,
       `Name: ${fields.name}`,
-      `Phone: ${fields.phone}`,
+      fields.phone ? `Phone: ${fields.phone}` : null,
       `Email: ${fields.email}`,
       fields.postcode ? `Postcode: ${fields.postcode}` : null,
       `Bedrooms: ${fields.bedrooms}`,
@@ -46,7 +46,7 @@ export function EnquiryForm() {
     // This used to post to formsubmit.co and call itself a success regardless
     // of the outcome — the response was never checked, and FormSubmit was
     // silently discarding every enquiry because the destination address had
-    // never been activated there. The page promises a reply within 2 hours, so
+    // never been activated there. Somebody is waiting for a reply, so
     // a false success here is the most expensive bug on the site.
     try {
       const res = await fetch("/api/contact/", {
@@ -70,7 +70,7 @@ export function EnquiryForm() {
         </div>
         <div>
           <h3 className="text-xl font-extrabold text-navy-800 mb-2">Enquiry received, {fields.name.split(" ")[0]}!</h3>
-          <p className="text-navy-500 text-sm">We&apos;ve got your details and will reply within 2 hours. For a faster response, tap below to continue on WhatsApp — your details will be pre-filled.</p>
+          <p className="text-navy-500 text-sm">We&apos;ve got your details and will reply by email. You can also continue on WhatsApp — your details will be pre-filled.</p>
         </div>
         <a
           href={buildWhatsAppUrl()}
@@ -81,7 +81,7 @@ export function EnquiryForm() {
           <WhatsAppIcon />
           Continue on WhatsApp →
         </a>
-        <p className="text-xs text-navy-400">Tapping sends your details to our WhatsApp so we can reply instantly.</p>
+        <p className="text-xs text-navy-400">Tapping opens WhatsApp with your details in a message for you to send.</p>
       </div>
     );
   }
@@ -94,8 +94,8 @@ export function EnquiryForm() {
           <input id="guaranteedre-your-name" type="text" required value={fields.name} onChange={set("name")} className="w-full px-4 py-3 border border-navy-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-gold-400" />
         </div>
         <div>
-          <label htmlFor="guaranteedre-phone-number" className="block text-sm font-semibold text-navy-700 mb-1">Phone Number *</label>
-          <input id="guaranteedre-phone-number" type="tel" required value={fields.phone} onChange={set("phone")} className="w-full px-4 py-3 border border-navy-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-gold-400" />
+          <label htmlFor="guaranteedre-phone-number" className="block text-sm font-semibold text-navy-700 mb-1">Phone Number (optional)</label>
+          <input id="guaranteedre-phone-number" type="tel" value={fields.phone} onChange={set("phone")} className="w-full px-4 py-3 border border-navy-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-gold-400" />
         </div>
       </div>
       <div>
@@ -129,7 +129,7 @@ export function EnquiryForm() {
           className="mt-1 h-5 w-5 shrink-0 rounded border-navy-300 accent-[#0f1b36]"
         />
         <label htmlFor="guaranteedre-consent" className="text-sm text-navy-600 leading-relaxed">
-          I agree to PropertyVault UK contacting me about this enquiry by phone, WhatsApp or email.
+          I agree to PropertyVault UK contacting me about this enquiry by email and, if I give my number, by phone or WhatsApp.
           We use your details for this only — see the{" "}
           <a href="/privacy/" className="underline text-navy-800">privacy policy</a>. *
         </label>
@@ -142,7 +142,7 @@ export function EnquiryForm() {
       )}
 
       <button type="submit" disabled={status === "submitting"} className="btn-primary w-full text-lg !py-4 !rounded-xl disabled:opacity-60">
-        {status === "submitting" ? "Sending…" : "Book My Free Valuation →"}
+        {status === "submitting" ? "Sending…" : "Register my interest →"}
       </button>
 
       <div className="grid grid-cols-2 gap-3 mt-3">
@@ -157,7 +157,7 @@ export function EnquiryForm() {
           WhatsApp
         </a>
       </div>
-      <p className="text-xs text-navy-400 text-center mt-2">No obligation. We respond within 2 hours.</p>
+      <p className="text-xs text-navy-400 text-center mt-2">No obligation. We are not taking on properties yet.</p>
     </form>
   );
 }

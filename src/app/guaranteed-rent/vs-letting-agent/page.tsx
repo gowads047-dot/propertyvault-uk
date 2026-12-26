@@ -45,7 +45,7 @@ const breadcrumbSchema = {
 const faqs = [
   {
     q: "Is guaranteed rent actually less than letting agent rent?",
-    a: "On paper, yes — guaranteed rent is typically 80–90% of market rent. But once you deduct letting agent fees (8–12%), void periods, maintenance call-outs, and compliance costs, most landlords net more with guaranteed rent. The key word is 'net'.",
+    a: "On paper, yes — guaranteed rent is typically 80–90% of market rent. But once you deduct letting agent fees (8–12%), void periods, maintenance call-outs, and compliance costs, the two can end up close, or guaranteed rent can come out ahead. It depends on your own costs. The key word is 'net'.",
   },
   {
     q: "Do letting agents charge fees on top of their management percentage?",
@@ -53,19 +53,19 @@ const faqs = [
   },
   {
     q: "How do void periods affect my letting agent income?",
-    a: "This page assumes three weeks empty a year, which on a £1,000/month property is about £692 of lost rent — before any re-marketing fee. Yours may be nothing or may be months; the void period calculator lets you use your own figure. With guaranteed rent, void periods don't exist: you're paid whether the property is occupied or not.",
+    a: "This page assumes three weeks empty a year, which on a £1,000/month property is about £692 of lost rent — before any re-marketing fee. Yours may be nothing or may be months; the void period calculator lets you use your own figure. With guaranteed rent, the rent is due to you whether the property is occupied or not.",
   },
   {
     q: "Who handles maintenance with guaranteed rent?",
-    a: "We do. All day-to-day maintenance is handled and paid for by us during the lease term. With a letting agent, you're still responsible for all repairs — and some agents add a mark-up on contractor costs.",
+    a: "Day-to-day repairs would be done and paid for by us. You would still pay for the structure, the boiler, major electrical work and buildings insurance. With a letting agent, you're responsible for all repairs — and some agents add a mark-up on contractor costs.",
   },
   {
     q: "Can I switch from a letting agent to guaranteed rent?",
-    a: "Yes. Once your current tenancy agreement expires (or with the tenant's agreement), you can transition to a guaranteed rent scheme. We can talk you through the process — most transitions happen within 2–4 weeks of agreement.",
+    a: "Yes. Once your current tenancy agreement expires (or with the tenant's agreement), you can transition to a guaranteed rent scheme. Check your agent's notice terms first. We are not taking on properties yet.",
   },
   {
     q: "What if my property needs work before guaranteed rent is possible?",
-    a: "In many cases we'll take the property as-is, or advise on minor improvements. We don't require pristine properties — we need them to meet basic safety standards (EPC, gas safety, electrics). We can advise on what's needed during the free estimate call.",
+    a: "The property would need to meet the legal safety standards (EPC, gas safety, electrics) before it is let. We can talk about what is needed.",
   },
 ];
 
@@ -77,8 +77,8 @@ const rows = [
   { label: "Renewal fees", gr: "None", la: "£100–£200 per renewal" },
   { label: "Inventory / check-in fee", gr: "None", la: "£100–£250" },
   { label: "Maintenance & repairs", gr: "We pay all day-to-day costs", la: "Landlord pays all repairs" },
-  { label: "Compliance (gas, EICR, EPC)", gr: "We coordinate everything", la: "Landlord arranges & pays" },
-  { label: "Midnight emergency calls", gr: "Never", la: "Your responsibility" },
+  { label: "Compliance (gas, EICR, EPC)", gr: "We arrange the checks", la: "Landlord arranges & pays" },
+  { label: "Midnight emergency calls", gr: "We take the call", la: "Your responsibility" },
   { label: "Rent chasing / arrears", gr: "Not your problem", la: "You absorb arrears risk" },
   { label: "Contract length", gr: "3–5 years (stable)", la: "6–12 month tenancies (uncertainty)" },
   { label: "Income predictability", gr: "Same amount, same date", la: "Varies month to month" },
@@ -352,10 +352,10 @@ export default function VsLettingAgentPage() {
       <section className="gradient-navy section-padding">
         <div className="container-max px-4 max-w-2xl mx-auto text-center">
           <h2 className="text-3xl font-extrabold text-white mb-4" style={{ fontFamily: "var(--font-family-heading)" }}>
-            Find Out What We&apos;d Pay for Your Property
+            Ask About Your Property
           </h2>
           <p className="text-navy-200 mb-8">
-            No obligation. No hard sell. Just a guaranteed rent figure for your specific property — typically within 24 hours.
+            No obligation. Register your interest and we will tell you when we start.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/guaranteed-rent" className="btn-gold text-base !py-4 !px-8">

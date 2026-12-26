@@ -318,7 +318,7 @@ export default function RentersRightsActPage() {
               { priority: "High", item: "Update Section 8 notice templates with all new mandatory grounds" },
               { priority: "High", item: "Review rent review clauses — contractual review clauses are ineffective; use Section 13 only" },
               { priority: "High", item: "Complete an HHSRS hazard assessment for each property" },
-              { priority: "High", item: "Provide tenants with the PRS Ombudsman contact details and procedure" },
+              { priority: "High", item: "When the Ombudsman opens, give tenants its contact details" },
               { priority: "Medium", item: "Add a pet clause to all new AST agreements" },
               { priority: "Medium", item: "Prepare Section 13 notice templates for upcoming rent reviews" },
               { priority: "Medium", item: "Gather rental comparables evidence to support any proposed rent increases" },
@@ -368,7 +368,7 @@ export default function RentersRightsActPage() {
             </Link>
             <Link href="/guaranteed-rent" className="group bg-gold-50 rounded-2xl border border-gold-200 p-5 hover:border-gold-400 transition-colors">
               <p className="font-bold text-navy-900 group-hover:text-gold-600 transition-colors text-sm">Guaranteed Rent — eliminate all risk</p>
-              <p className="text-xs text-navy-500 mt-1 leading-relaxed">We lease your property for 3–5 years and take on the day-to-day management. No Section 8, no Ombudsman, no compliance headaches.</p>
+              <p className="text-xs text-navy-500 mt-1 leading-relaxed">We are setting up a service that leases homes for 3–5 years and handles day-to-day management. It has not started yet.</p>
               <span className="text-xs font-semibold text-gold-600 mt-3 block">Learn more →</span>
             </Link>
           </div>

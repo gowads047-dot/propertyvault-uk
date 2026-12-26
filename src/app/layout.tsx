@@ -69,7 +69,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "PropertyVault UK — Free Property Calculators, Templates & Guides",
   description:
-    `${siteMetrics.calculators} free property calculators, ${siteMetrics.templates} landlord templates and plain-English guides, plus guaranteed rent for landlords in the Midlands. No sign-up for any of it.`,
+    `${siteMetrics.calculators} free property calculators, ${siteMetrics.templates} landlord templates and plain-English guides. No sign-up for any of it.`,
   keywords:
     "property investing UK, buy to let, BRRR calculator, stamp duty calculator, rental yield calculator, property templates, HMO yield, Section 24 calculator, UK mortgages, property law, guaranteed rent Birmingham, Renters Rights Act 2025",
   openGraph: {
@@ -123,7 +123,7 @@ const jsonLd = {
   "@type": "WebSite",
   name: "PropertyVault UK",
   url: "https://www.propertyvaultuk.co.uk",
-  description: "Free property calculators, templates, guides and tools for UK investors, landlords and buyers, and guaranteed rent for landlords in the Midlands.",
+  description: "Free property calculators, templates, guides and tools for UK investors, landlords and buyers.",
   potentialAction: {
     "@type": "SearchAction",
     target: "https://www.propertyvaultuk.co.uk/search/?q={search_term_string}",
@@ -151,7 +151,7 @@ const localBusinessJsonLd = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   name: "PropertyVault UK",
-  description: "Guaranteed rent for landlords in the Midlands: a fixed monthly rent for 3–5 years, paid whether or not the property is occupied, with the letting and day-to-day management handled. Birmingham, Nottingham, Derby, Leicester, Coventry and Sheffield.",
+  description: "Free property calculators, templates and guides for landlords, investors and buyers, and Rentura, a dashboard for landlords.",
   url: "https://www.propertyvaultuk.co.uk",
   logo: "https://www.propertyvaultuk.co.uk/opengraph-image/",
   image: "https://www.propertyvaultuk.co.uk/opengraph-image/",
@@ -173,7 +173,6 @@ const localBusinessJsonLd = {
     { "@type": "City", "name": "Sheffield", "sameAs": "https://www.wikidata.org/wiki/Q42448" },
   ],
   knowsAbout: [
-    "Guaranteed Rent",
     "Buy to Let",
     "Property Investment",
     "Landlord Management",
@@ -186,16 +185,6 @@ const localBusinessJsonLd = {
     "@type": "OfferCatalog",
     name: "PropertyVault Services",
     itemListElement: [
-      {
-        "@type": "Offer",
-        itemOffered: {
-          "@type": "Service",
-          name: "Guaranteed Rent Scheme",
-          description: "Fixed monthly rental income for landlords for 3–5 years. Paid whether or not the property is occupied, with day-to-day management, tenants and routine repairs handled for you.",
-          url: "https://www.propertyvaultuk.co.uk/guaranteed-rent",
-          areaServed: ["Birmingham", "Nottingham", "Derby", "Leicester", "Coventry", "Sheffield"],
-        },
-      },
       {
         "@type": "Offer",
         itemOffered: {

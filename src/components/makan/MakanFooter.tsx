@@ -1,4 +1,5 @@
 import Link from "@/components/ui/Link";
+import { OWNER_ADDRESS, OWNER_NAME } from "@/lib/business";
 import { countries } from "@/lib/makan-config";
 
 // Derived from the same list the country pages generate from. A hand-written
@@ -64,6 +65,15 @@ export function MakanFooter() {
         </div>
         <div className="border-t mt-8 pt-6 text-center" style={{ borderColor: "var(--h-border)" }}>
           <p className="text-xs" style={{ color: "var(--h-subtle)" }}>© 2026 Makan by PropertyVault UK. Free for everyone.</p>
+          <p className="text-xs mt-2" style={{ color: "var(--h-subtle)" }}>Run by {OWNER_NAME}, {OWNER_ADDRESS}.</p>
+          <p className="text-xs mt-2 flex flex-wrap justify-center gap-x-4 gap-y-2" style={{ color: "var(--h-muted)" }}>
+            <Link href="/privacy" className="underline">Privacy</Link>
+            <Link href="/terms" className="underline">Terms</Link>
+            <Link href="/cookies" className="underline">Cookies</Link>
+            <Link href="/complaints" className="underline">Complaints</Link>
+            <Link href="/accessibility" className="underline">Accessibility</Link>
+            <Link href="/contact" className="underline">Contact</Link>
+          </p>
         </div>
       </div>
     </footer>

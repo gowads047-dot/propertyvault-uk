@@ -7,28 +7,28 @@ interface GuaranteedRentCTAProps {
 
 const COPY: Record<NonNullable<GuaranteedRentCTAProps["context"]>, { headline: string; body: string }> = {
   yield: {
-    headline: "Want this yield — guaranteed, every month?",
+    headline: "Want a steadier income?",
     body: "PropertyVault leases your property for 3–5 years and pays you a fixed rent whether it's occupied or not. No voids, no management, no fees.",
   },
   cashflow: {
     headline: "Make your cash flow predictable",
-    body: "Guaranteed rent means the number you calculated above is what you actually receive — every month, on time, without chasing.",
+    body: "Guaranteed rent swaps some of the market rent for a fixed amount, due whether or not the property is occupied.",
   },
   mortgage: {
-    headline: "Guaranteed rent clears the stress test automatically",
-    body: "Because we pay you a fixed monthly rent, lenders see 100% rental coverage with zero voids. Many landlords find it easier to remortgage or refinance on a guaranteed rent agreement.",
+    headline: "Will a lender accept guaranteed rent?",
+    body: "Some lenders allow a lease to a company and some do not. Ask yours in writing before you rely on it.",
   },
   brrr: {
     headline: "Lock in your exit yield before you refinance",
-    body: "Add a guaranteed rent agreement after your BRRR refurb and you'll have a fully managed, void-free property — exactly what lenders want to see at remortgage stage.",
+    body: "A lease to a company can affect which lenders will refinance you. Check with a broker first.",
   },
   deal: {
-    headline: "Found a deal that works? We can take it off your hands.",
-    body: "PropertyVault offers guaranteed rent on properties across the Midlands. If the numbers above look good, we may be interested in leasing the property directly.",
+    headline: "Thinking about how to let it?",
+    body: "We are setting up a guaranteed rent service in the Midlands. It has not started yet.",
   },
   general: {
     headline: "Want guaranteed rent instead?",
-    body: "Skip the voids and management entirely. PropertyVault leases your property for 3–5 years and pays you every month, guaranteed.",
+    body: "We are setting up a service that leases homes for 3–5 years at a fixed rent. It has not started yet.",
   },
 };
 
@@ -42,7 +42,7 @@ export function GuaranteedRentCTA({ context = "general" }: GuaranteedRentCTAProp
       </h2>
       <p className="text-white/60 text-sm mb-5 max-w-lg mx-auto">{body}</p>
       <div className="flex flex-wrap gap-3 justify-center">
-        <Link href="/guaranteed-rent" className="btn-gold">Get a free rent estimate</Link>
+        <Link href="/guaranteed-rent" className="btn-gold">How it will work</Link>
         <a
           href="https://wa.me/447415721628?text=Hi%2C%20I%27d%20like%20to%20know%20what%20guaranteed%20rent%20you%20offer%20for%20my%20property."
           target="_blank"

@@ -64,15 +64,15 @@ export default function AboutPage() {
               The good information existed. It was just gatekept.
             </p>
             <p>
-              PropertyVault was the resource I wished had existed. Free calculators that actually model a stress test the way a lender does. Templates that are legally current, not from 2019. Guides written in plain English by people who have been through the process — not by legal departments reviewing for liability.
+              PropertyVault was the resource I wished had existed. Free calculators that actually model a stress test the way a lender does. Templates with a date on them, and a link to the official form where there is one. Guides written in plain English by people who have been through the process — not by legal departments reviewing for liability.
             </p>
             <p>
               That was the beginning. A free toolkit for a community that deserved one.
             </p>
             <p>
               Then the gaps became obvious. Landlords needed operational infrastructure, not just one-off guides — so we built{" "}
-              <strong className="text-navy-800">Rentura</strong>, a proper portfolio management platform. Aspiring deal sourcers were wasting thousands on theory-heavy courses and getting no results — so we built the{" "}
-              <strong className="text-navy-800">Academy</strong>, with real tools and me answering personally on the Q&amp;A board. And diaspora communities — UK families wanting to invest back home in Egypt, Morocco, and across North Africa — had nowhere to find verified property without paying an agent 3% to open a door — so we built{" "}
+              <strong className="text-navy-800">Rentura</strong>, a proper portfolio management platform. Aspiring deal sourcers were wasting thousands on theory-heavy courses and getting no results — so we are building the{" "}
+              <strong className="text-navy-800">Academy</strong>, with real tools and me answering personally on the Q&amp;A board. And diaspora communities — UK families wanting to invest back home in Egypt, Morocco, and across North Africa — had nowhere to find property without paying an agent 3% to open a door — so we built{" "}
               <strong className="text-navy-800">Makan</strong>.
             </p>
             <p>
@@ -111,10 +111,10 @@ export default function AboutPage() {
                 </div>
               </div>
               <p className="text-navy-600 text-sm leading-relaxed mb-5 flex-1">
-                The hub. Free calculators, legal templates, expert guides, and a guaranteed rent service for UK landlords. Everything a property investor, landlord, or buyer needs — without a paywall in sight.
+                The hub. Free calculators, templates, guides, and a planned guaranteed rent service. Everything a property investor, landlord, or buyer needs — without a paywall in sight.
               </p>
               <div className="flex flex-wrap gap-2 mb-5">
-                {[`${siteMetrics.calculators} calculators`, `${siteMetrics.templates} templates`, "Guaranteed rent", "Expert guides"].map((t) => (
+                {[`${siteMetrics.calculators} calculators`, `${siteMetrics.templates} templates`, "Guaranteed rent (soon)", "Guides"].map((t) => (
                   <span key={t} className="text-xs font-semibold px-3 py-1 rounded-full bg-navy-50 text-navy-600 border border-navy-100">
                     {t}
                   </span>
@@ -171,10 +171,10 @@ export default function AboutPage() {
                 </div>
               </div>
               <p className="text-navy-600 text-sm leading-relaxed mb-5 flex-1">
-                12 modules, a 7-day challenge, and a full toolkit — email swipe file, investor CRM, deal calculator, compliance hub. Not the Instagram version of deal sourcing. The real business model, in plain English.
+                A planned course on deal sourcing in plain English. It is not built yet, and there is no launch date or price. You can join the waitlist.
               </p>
               <div className="flex flex-wrap gap-2 mb-5">
-                {["12 modules", "7-day challenge", "Email scripts", "Nass answers personally"].map((t) => (
+                {["Planned", "Waitlist open"].map((t) => (
                   <span key={t} className="text-xs font-semibold px-3 py-1 rounded-full bg-navy-50 text-navy-600 border border-navy-100">
                     {t}
                   </span>
@@ -202,10 +202,10 @@ export default function AboutPage() {
                 </div>
               </div>
               <p className="text-navy-600 text-sm leading-relaxed mb-5 flex-1">
-                مكان — Arabic for &ldquo;place&rdquo;. A listings platform built for the diaspora: UK, Egypt, Morocco, and beyond. Direct landlord contact via WhatsApp. Zero agent fees. Browse free, list free, forever.
+                مكان — Arabic for &ldquo;place&rdquo;. A listings platform built for the diaspora: starting in the UK, with Arabic throughout. Direct landlord contact via WhatsApp. Zero agent fees. Browse free, list free, forever.
               </p>
               <div className="flex flex-wrap gap-2 mb-5">
-                {["UK · Egypt · Morocco", "Zero agent fees", "WhatsApp-direct", "Free to list"].map((t) => (
+                {["English and Arabic", "Zero agent fees", "WhatsApp-direct", "Free to list"].map((t) => (
                   <span key={t} className="text-xs font-semibold px-3 py-1 rounded-full bg-navy-50 text-navy-600 border border-navy-100">
                     {t}
                   </span>
@@ -258,16 +258,16 @@ export default function AboutPage() {
         <div className="container-max max-w-3xl px-4 text-center">
           <p className="text-gold-400 font-semibold text-sm uppercase tracking-wider mb-4">Guaranteed Rent</p>
           <h2 className="text-3xl font-bold text-white mb-5">
-            We also pay landlords directly — every month, guaranteed.
+            Guaranteed rent: coming soon.
           </h2>
           <p className="text-navy-200 text-lg leading-relaxed mb-8">
-            Beyond the free tools, PropertyVault operates a guaranteed rent service across the Midlands. We take on your property under a 3–5 year lease and pay you a fixed monthly income — no voids, no arrears, no management calls. You get paid whether the property is occupied or not.
+            We are setting up a service that leases homes from landlords for 3–5 years at a fixed monthly rent. We are not taking on properties yet.
           </p>
           <Link
             href="/guaranteed-rent"
             className="inline-block bg-gold-400 text-navy-900 font-bold px-8 py-4 rounded-xl hover:bg-gold-500 transition-colors"
           >
-            Find out if your property qualifies →
+            Read how it will work →
           </Link>
         </div>
       </section>

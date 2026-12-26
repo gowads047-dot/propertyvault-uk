@@ -47,7 +47,7 @@ function NewsletterBlock() {
       const res = await fetch("/api/subscribe/", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...attributionFields(), name: email.split("@")[0], email, user_type: "blog", "cf-turnstile-response": humanToken }),
+        body: JSON.stringify({ ...attributionFields(), name: "there", email, user_type: "blog", "cf-turnstile-response": humanToken }),
       });
       const data = await res.json();
       if (!res.ok) { setError(data.error ?? "Something went wrong."); return; }
@@ -72,17 +72,17 @@ function NewsletterBlock() {
       <div style={{ position: "relative", zIndex: 1 }}>
         <div style={{ display: "flex", alignItems: "center", gap: 8, marginBottom: 12 }}>
           <span style={{ fontSize: 20 }}>✉️</span>
-          <span style={{ fontSize: 11, fontWeight: 700, color: "var(--gold-ink)", textTransform: "uppercase", letterSpacing: "0.1em" }}>Free weekly insights</span>
+          <span style={{ fontSize: 11, fontWeight: 700, color: "var(--gold-ink)", textTransform: "uppercase", letterSpacing: "0.1em" }}>Free starter pack</span>
         </div>
-        <h3 style={{ fontSize: 22, fontWeight: 800, color: "white", marginBottom: 8, lineHeight: 1.2 }}>
-          Get the best property articles<br />straight to your inbox
-        </h3>
-        <p style={{ fontSize: 13, color: "rgba(255,255,255,0.5)", marginBottom: 24, lineHeight: 1.6 }}>
-          No spam. One email per week. Unsubscribe anytime.
+        <h2 style={{ fontSize: 22, fontWeight: 800, color: "white", marginBottom: 8, lineHeight: 1.2 }}>
+          Get our best guides and<br />calculators by email
+        </h2>
+        <p style={{ fontSize: 13, color: "rgba(255,255,255,0.7)", marginBottom: 24, lineHeight: 1.6 }}>
+          One email with links to our guides, calculators and landlord checklist.
         </p>
         {sent ? (
           <div style={{ background: "rgba(201,168,76,0.15)", border: "1px solid rgba(201,168,76,0.3)", borderRadius: 12, padding: "14px 20px", color: "var(--gold-ink)", fontSize: 14, fontWeight: 600 }}>
-            ✓ Thanks! We&apos;ll be in touch shortly.
+            ✓ Thank you. Your starter pack is on its way.
           </div>
         ) : (
           <>
@@ -118,15 +118,15 @@ function NewsletterBlock() {
               whiteSpace: "nowrap",
               opacity: loading ? 0.7 : 1,
             }}>
-              {loading ? "Subscribing…" : "Subscribe →"}
+              {loading ? "Sending…" : "Send me the pack →"}
             </button>
             <Turnstile className="basis-full w-full" />
           </form>
-          {error && <p style={{ fontSize: 12, color: "#fca5a5", marginTop: 8 }}>{error}</p>}
+          {error && <p role="alert" style={{ fontSize: 12, color: "#fca5a5", marginTop: 8 }}>{error}</p>}
           </>
         )}
         <p style={{ fontSize: 11, color: "rgba(255,255,255,0.6)", marginTop: 12 }}>
-          For landlords, investors and deal sourcers. Unsubscribe any time.
+          We only use your email to send this one message. See our <Link href="/privacy" className="underline">privacy policy</Link>.
         </p>
       </div>
     </div>

@@ -161,11 +161,11 @@ export const SERVICES: Service[] = [
   {
     slug: "guaranteed-rent",
     name: "Guaranteed Rent",
-    summary: `A fixed rent every month on a 3–5 year lease, paid whether the property is occupied or not. Currently ${guaranteedRentCities.length} cities.`,
+    summary: `A fixed rent on a 3–5 year lease, due whether the property is occupied or not. Planned for ${guaranteedRentCities.length} cities.`,
     stage: "let",
-    readiness: "request",
+    readiness: "waitlist",
     href: "/guaranteed-rent",
-    cta: "Get a rent estimate",
+    cta: "Join the waitlist",
   },
   {
     slug: "rentura",

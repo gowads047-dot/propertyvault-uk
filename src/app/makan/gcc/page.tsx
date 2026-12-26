@@ -94,7 +94,7 @@ const STEPS_EN = [
   {
     n: "05",
     title: "Manage the property",
-    body: "You can self-manage or use a letting agent. If you're based overseas, guaranteed rent gives you a fixed monthly income with zero management. No tenants to deal with, no voids, no calls at 2am.",
+    body: "You can self-manage or use a letting agent. If you're based overseas, some companies lease the property and pay a fixed rent. You then depend on that company to pay, so check it carefully.",
   },
 ];
 
@@ -368,7 +368,7 @@ export default function GCCBuyersPage() {
               { icon: "⚖️", en: ["Solicitor fees", "Typically £1,500–£3,000 for conveyancing. Non-resident buyers may pay slightly more due to additional AML checks."], ar: ["رسوم المحامي", "عادةً ١,٥٠٠ إلى ٣,٠٠٠ جنيه للتوثيق القانوني. قد يدفع غير المقيمين أكثر قليلاً بسبب فحوصات AML الإضافية."] },
               { icon: "🔍", en: ["Survey", "Basic valuation: free (from lender). RICS Homebuyer Survey: £400–£700. Full structural survey: £600–£1,500."], ar: ["تقرير الفحص الهندسي", "تقييم أساسي: مجاني (من المُقرض). استطلاع RICS: ٤٠٠–٧٠٠ جنيه. فحص هيكلي كامل: ٦٠٠–١,٥٠٠ جنيه."] },
               { icon: "🏦", en: ["Mortgage arrangement fee", "Typically £1,000–£2,000. Some lenders add this to the loan, but you pay interest on it."], ar: ["رسوم ترتيب القرض العقاري", "عادةً ١,٠٠٠ إلى ٢,٠٠٠ جنيه. قد يضيفها بعض المُقرضين إلى القرض، لكن ستدفع عليها فائدة (أو هامش ربح في حالة التمويل الإسلامي)."] },
-              { icon: "📦", en: ["Letting agent / management", "High street agents charge 10–15% of rent. Fully managed: 15–20%. Or use guaranteed rent — we pay you a fixed monthly rate and manage everything."], ar: ["وكالة التأجير والإدارة", "تتقاضى وكالات الشوارع الرئيسية ١٠–١٥٪ من الإيجار. الإدارة الكاملة: ١٥–٢٠٪. أو استخدم نظام الإيجار المضمون — ندفع لك مبلغاً شهرياً ثابتاً ونتولى كل شيء."] },
+              { icon: "📦", en: ["Letting agent / management", "High street agents charge 10–15% of rent. Fully managed: 15–20%. Some companies offer a fixed rent on a lease instead: check them carefully."], ar: ["وكالة التأجير والإدارة", "تتقاضى وكالات الشوارع الرئيسية ١٠–١٥٪ من الإيجار. الإدارة الكاملة: ١٥–٢٠٪. وتعرض بعض الشركات إيجاراً ثابتاً بموجب عقد: تحقق منها جيداً."] },
               { icon: "🧾", en: ["UK income tax on rental income", "Non-residents must register for UK Self Assessment and pay income tax on rental profit (after allowable expenses). You get a personal allowance of £12,570/year."], ar: ["ضريبة الدخل البريطانية على الإيجار", "يجب على غير المقيمين التسجيل في نظام Self Assessment البريطاني ودفع ضريبة الدخل على الأرباح الإيجارية (بعد النفقات المسموح بها). يحق لك إعفاء شخصي بقيمة ١٢,٥٧٠ جنيهاً سنوياً."] },
             ].map((c) => (
               <div key={c.en[0]} className="flex gap-4 bg-white/5 border border-white/10 rounded-xl p-5 hover:border-[var(--h-accent-on-ink)]/20 transition-colors">
@@ -383,61 +383,16 @@ export default function GCCBuyersPage() {
         </div>
       </section>
 
-      {/* GUARANTEED RENT CTA */}
-      <section className="bg-[var(--h-ink)] py-20 px-6">
-        <div className="max-w-4xl mx-auto">
-          <div className="grid md:grid-cols-2 gap-10 items-center" dir={ar ? "rtl" : "ltr"}>
-            <div className={ar ? "text-right" : ""}>
-              <div className="inline-flex items-center gap-2 bg-[var(--h-accent)]/15 border border-[var(--h-accent)]/30 rounded-full px-3 py-1.5 mb-5">
-                <span className="w-1.5 h-1.5 rounded-full bg-[var(--h-accent)] animate-pulse" />
-                <span className="text-[var(--h-accent-on-ink)] text-xs font-bold uppercase tracking-widest">{ar ? "مثالي للمستثمرين الخليجيين" : "Perfect for Gulf Investors"}</span>
-              </div>
-              <h2 className="text-3xl font-black mb-4">
-                {ar ? (
-                  <><span className="text-[var(--h-accent-on-ink)]">إيجار مضمون</span><br />دون إدارة من الخليج</>
-                ) : (
-                  <><span className="text-[var(--h-accent-on-ink)]">Guaranteed rent.</span><br />Managed from the Gulf.</>
-                )}
-              </h2>
-              <div className="space-y-3 text-white/65 text-sm leading-relaxed mb-8">
-                <p>{ar ? "إذا كنت مقيماً في الخليج، فإن إدارة العقار عن بُعد تُسبب الصداع. المستأجرون الذين لا يدفعون. فترات شغور. مكالمات في منتصف الليل." : "If you're based in the Gulf, managing a UK property remotely is a headache. Tenants who don't pay. Void periods. Calls in the middle of the night."}</p>
-                <p>{ar ? "مع نظامنا للإيجار المضمون، نتولى إدارة كل شيء. نعقد معك اتفاقية إيجار تتراوح بين ٣ و٥ سنوات ونضمن دفع الإيجار في موعده كل شهر — سواء كان العقار مأهولاً أم لا." : "With our guaranteed rent scheme, we take care of everything. We enter a 3–5 year lease agreement with you and guarantee your rent every month — whether the property is occupied or not."}</p>
-              </div>
-              <div className="space-y-2 mb-8">
-                {[
-                  { en: "Fixed monthly income — we pay you, on time", ar: "دخل شهري ثابت — ندفع لك في الموعد" },
-                  { en: "No voids, no arrears, no management fees", ar: "لا فترات شغور، لا متأخرات، لا رسوم إدارة" },
-                  { en: "We handle all tenant selection and maintenance", ar: "نتولى اختيار المستأجرين وصيانة العقار" },
-                  { en: "We cover Birmingham, Nottingham, Derby, Leicester, Sheffield", ar: "نغطي برمنغهام ونوتنغهام ودربي وليستر وشيفيلد" },
-                ].map((b) => (
-                  <div key={b.en} className={`flex items-center gap-3 text-sm ${ar ? "flex-row-reverse" : ""}`}>
-                    <span className="text-green-400 shrink-0">✓</span>
-                    <span className="text-white/75">{ar ? b.ar : b.en}</span>
-                  </div>
-                ))}
-              </div>
-              <a href={WA} target="_blank" rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-[var(--h-accent)] hover:bg-[#b8973b] text-white font-bold px-7 py-3.5 rounded-xl transition-colors">
-                {ar ? "تحدث معنا عبر واتساب" : "WhatsApp Us"} →
-              </a>
-            </div>
-            <div className="space-y-4">
-              {[
-                { label_en: "Monthly rent (market rate)", label_ar: "الإيجار الشهري (السوق)", value: "£900 / mo" },
-                { label_en: "Guaranteed rent we pay you", label_ar: "الإيجار المضمون الذي ندفعه", value: "£810 / mo", highlight: true },
-                { label_en: "Void months in 12", label_ar: "أشهر الشغور في السنة", value: "0" },
-                { label_en: "Annual income (self-managed, 1 void)", label_ar: "الدخل السنوي (إدارة ذاتية، شغور شهر)", value: "£9,900" },
-                { label_en: "Annual income (guaranteed rent)", label_ar: "الدخل السنوي (إيجار مضمون)", value: "£9,720", highlight: true },
-                { label_en: "Management fee saved", label_ar: "رسوم الإدارة الموفّرة", value: "~£1,800 / yr" },
-              ].map((r) => (
-                <div key={r.label_en} className={`flex items-center justify-between bg-white/5 border ${r.highlight ? "border-[var(--h-accent)]/30 bg-[var(--h-accent)]/5" : "border-white/10"} rounded-xl px-5 py-3.5 ${ar ? "flex-row-reverse" : ""}`}>
-                  <span className="text-white/75 text-sm">{ar ? r.label_ar : r.label_en}</span>
-                  <span className={`font-bold text-sm ${r.highlight ? "text-[var(--h-accent-on-ink)]" : "text-white"}`}>{r.value}</span>
-                </div>
-              ))}
-              <p className="text-white/55 text-xs" dir={ar ? "rtl" : "ltr"}>{ar ? "مثال على عقار بـ٩٠٠ جنيه/شهر. الأرقام للتوضيح." : "Example for a £900/mo property. Figures for illustration."}</p>
-            </div>
-          </div>
+      {/* GUARANTEED RENT: not running yet, so no offer is made here. */}
+      <section className="bg-[var(--h-ink)] py-16 px-6">
+        <div className="max-w-2xl mx-auto text-center" dir={ar ? "rtl" : "ltr"}>
+          <h2 className="text-3xl font-black mb-4">{ar ? "الإيجار المضمون: قريباً" : "Guaranteed rent: coming soon"}</h2>
+          <p className="text-white/75 text-sm leading-relaxed mb-6">
+            {ar
+              ? "نعمل على إعداد خدمة نستأجر فيها العقار من المالك مقابل إيجار ثابت. لم تبدأ الخدمة بعد ولا نستقبل عقارات حالياً."
+              : "We are setting up a service that leases homes from landlords at a fixed rent. It has not started yet and we are not taking on properties."}
+          </p>
+          <Link href="/guaranteed-rent" className="underline font-semibold">{ar ? "كيف ستعمل الخدمة" : "How it will work"}</Link>
         </div>
       </section>
 
@@ -448,8 +403,8 @@ export default function GCCBuyersPage() {
           <h2 className="text-3xl font-black mb-3">{ar ? "جاهز لبدء الاستثمار؟" : "Ready to Start?"}</h2>
           <p className="text-white/55 mb-8 text-sm leading-relaxed">
             {ar
-              ? "تحدث مع فريقنا عبر واتساب. لا تزال الأسئلة الأساسية مجانية. إذا كنت جاهزاً، يمكننا مساعدتك في العثور على عقار مناسب ونظام الإيجار المضمون."
-              : "Talk to our team on WhatsApp. Basic questions are always free. If you're ready, we can help you find a suitable property and pair it with a guaranteed rent arrangement."}
+              ? "تحدث مع فريقنا عبر واتساب. لا تزال الأسئلة الأساسية مجانية. لا نقدم استشارات قانونية أو ضريبية أو تمويلية."
+              : "Talk to our team on WhatsApp. Basic questions are always free. We are not a mortgage, tax or legal adviser."}
           </p>
           <div className={`flex flex-wrap gap-4 justify-center ${ar ? "flex-row-reverse" : ""}`}>
             <a href={WA} target="_blank" rel="noopener noreferrer"

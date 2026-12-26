@@ -27,7 +27,7 @@ export default function PropertiesPage() {
         <div className="container-max px-4 text-center">
           <h1 className="text-3xl md:text-5xl font-bold text-white mb-4">Property Listings</h1>
           <p className="text-navy-200 text-lg max-w-2xl mx-auto">
-            List your property to reach thousands of tenants and investors, or search all major UK portals from one place.
+            List your property, or search all major UK portals from one place.
           </p>
         </div>
       </section>

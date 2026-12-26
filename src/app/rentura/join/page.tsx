@@ -18,14 +18,13 @@ export default function RenturaJoinPage() {
     e.preventDefault();
     setError("");
     if (!name.trim()) { setError("Please enter your full name."); return; }
-    if (!phone.trim()) { setError("Please enter your phone number."); return; }
     if (password.length < 8) { setError("Password must be at least 8 characters."); return; }
     setLoading(true);
 
     const { data, error: signUpError } = await supabase.auth.signUp({
       email: email.trim(),
       password,
-      options: { data: { full_name: name.trim(), phone: phone.trim() } },
+      options: { data: { full_name: name.trim(), phone: phone.trim() || null } },
     });
 
     if (signUpError) { setError(signUpError.message); setLoading(false); return; }
@@ -38,7 +37,7 @@ export default function RenturaJoinPage() {
       await supabase.from("rentura_subscriptions").upsert({
         user_id: data.user.id,
         name: name.trim(),
-        phone: phone.trim(),
+        phone: phone.trim() || null,
         status: "pending",
         created_at: new Date().toISOString(),
       }, { onConflict: "user_id" });
@@ -131,9 +130,9 @@ export default function RenturaJoinPage() {
                   <input id="join-email-address" type="email" value={email} onChange={e => setEmail(e.target.value)} required placeholder="you@email.com" style={inputStyle} />
                 </div>
                 <div>
-                  <label htmlFor="join-phone-number" style={labelStyle}>Phone number</label>
-                  <input id="join-phone-number" type="tel" value={phone} onChange={e => setPhone(e.target.value)} required placeholder="+44 7xxx xxxxxx" style={inputStyle} />
-                  <p style={{ fontSize: 11, color: "rgba(15,27,45,0.66)", marginTop: 5 }}>Used for account recovery and important property alerts only.</p>
+                  <label htmlFor="join-phone-number" style={labelStyle}>Phone number (optional)</label>
+                  <input id="join-phone-number" type="tel" value={phone} onChange={e => setPhone(e.target.value)} placeholder="+44 7xxx xxxxxx" style={inputStyle} />
+                  <p style={{ fontSize: 11, color: "rgba(15,27,45,0.66)", marginTop: 5 }}>Only so we can call you if you ask for help.</p>
                 </div>
                 <div>
                   <label htmlFor="join-password" style={labelStyle}>Password</label>
@@ -141,7 +140,7 @@ export default function RenturaJoinPage() {
                 </div>
 
                 {error && (
-                  <div style={{ background: "rgba(239,68,68,0.06)", border: "1px solid rgba(239,68,68,0.2)", borderRadius: 10, padding: "10px 14px", fontSize: 13, color: "#b91c1c" }}>
+                  <div role="alert" style={{ background: "rgba(239,68,68,0.06)", border: "1px solid rgba(239,68,68,0.2)", borderRadius: 10, padding: "10px 14px", fontSize: 13, color: "#b91c1c" }}>
                     {error}
                   </div>
                 )}
@@ -155,7 +154,8 @@ export default function RenturaJoinPage() {
                 By signing up you agree to our{" "}
                 <Link href="/terms" style={{ color: "rgba(15,27,45,0.66)", textDecoration: "underline" }}>Terms</Link>{" "}and{" "}
                 <Link href="/privacy" style={{ color: "rgba(15,27,45,0.66)", textDecoration: "underline" }}>Privacy Policy</Link>.
-                <br />Your card won&apos;t be charged for 30 days. Cancel anytime before then at no cost.
+                <br />£9.99 is taken every month after the 30-day trial until you cancel. Cancel in Settings before then and you pay nothing.{" "}
+                <Link href="/refunds" style={{ color: "rgba(15,27,45,0.66)", textDecoration: "underline" }}>Cancelling and refunds</Link>.
               </p>
             </>
           )}
