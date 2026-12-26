@@ -109,7 +109,7 @@ export default function MembershipPage() {
               <p className="text-xs text-navy-500">Checklists, trackers & forms</p>
             </Link>
             <Link href="/property-investing" className="block bg-white rounded-xl border border-navy-100 p-4 hover:shadow-md transition-all">
-              <p className="font-bold text-navy-800 text-sm">Expert Guides</p>
+              <p className="font-bold text-navy-800 text-sm">Plain-English Guides</p>
               <p className="text-xs text-navy-500">BTL, BRRR, HMO, tax, law & more</p>
             </Link>
           </div>

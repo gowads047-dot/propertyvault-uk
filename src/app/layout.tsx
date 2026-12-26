@@ -78,7 +78,7 @@ export const metadata: Metadata = {
       default: "PropertyVault UK — Free Property Calculators, Templates & Guides",
     },
     description:
-      `${siteMetrics.calculators} free calculators, ${siteMetrics.templates} free templates, and expert guides for UK property investors, landlords, and buyers. Completely free, no sign-up required.`,
+      `${siteMetrics.calculators} free calculators, ${siteMetrics.templates} free templates, and plain-English guides for UK property investors, landlords, and buyers. Completely free, no sign-up required.`,
     type: "website",
     locale: "en_GB",
     siteName: "PropertyVault UK",
