@@ -32,7 +32,7 @@ const faqs = [
   },
   {
     q: "Can landlords still evict tenants after Section 21 was abolished?",
-    a: "Yes, but only through Section 8, which requires you to prove a specific legal ground. Grounds include selling the property (Ground 1A, 4 months' notice), a family member moving in (Ground 1B, 4 months' notice), 3+ months' rent arrears at both notice and hearing (Ground 8, mandatory), and antisocial behaviour (Ground 14, immediate notice). Courts can refuse possession even on mandatory grounds if the correct procedure has not been followed.",
+    a: "Yes, but only through Section 8, which requires you to prove a specific legal ground. Grounds include selling the property (Ground 1A, 4 months' notice), a family member moving in (Ground 1, 4 months' notice), 3+ months' rent arrears at both notice and hearing (Ground 8, mandatory), and antisocial behaviour (Ground 14, immediate notice). Courts can refuse possession even on mandatory grounds if the correct procedure has not been followed.",
   },
   {
     q: "Do existing fixed-term tenancies become periodic under the Renters' Rights Act?",
@@ -136,12 +136,11 @@ export default function RentersRightsActArticle() {
               <tbody className="divide-y divide-navy-100">
                 {[
                   ["Ground 1A", "Landlord wishes to sell the property", "4 months", "Mandatory"],
-                  ["Ground 1B", "Landlord or family member to occupy", "4 months", "Mandatory"],
+                  ["Ground 1", "Landlord or family member to occupy", "4 months", "Mandatory"],
                   ["Ground 8", "3+ months rent arrears at notice and hearing", "4 weeks", "Mandatory"],
                   ["Ground 10", "Some rent arrears (less than 3 months)", "4 weeks", "Discretionary"],
                   ["Ground 11", "Persistent late payment of rent", "4 weeks", "Discretionary"],
                   ["Ground 14", "Antisocial behaviour or nuisance", "Immediate (from date of notice)", "Discretionary"],
-                  ["Ground 14A", "Domestic abuse", "2 weeks", "Mandatory"],
                   ["Ground 17", "Tenancy obtained by false statement", "2 weeks", "Discretionary"],
                 ].map(([g, r, n, t]) => (
                   <tr key={g as string} className="hover:bg-navy-50">

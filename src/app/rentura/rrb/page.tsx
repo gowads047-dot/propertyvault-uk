@@ -84,10 +84,10 @@ const PROPERTY_CHECKS: Check[] = [
   },
   {
     key: "how_to_rent",
-    label: '"How to Rent" guide served to current tenant',
-    detail: "Government guide must be served at tenancy start or whenever a new version is published. Failure invalidates Section 8 notices.",
-    action: "Download latest version from GOV.UK and email or hand-deliver to tenant. Keep proof.",
-    severity: "critical",
+    label: "Tenancy information given to current tenant",
+    detail: "Tenants whose tenancy began before 1 May 2026 should have the government's information sheet about the Renters' Rights Act. New tenancies need the key terms in writing.",
+    action: "Check GOV.UK for what your tenancy needs, give it to the tenant and keep proof.",
+    severity: "high",
   },
   {
     key: "deposit_protected",
@@ -150,16 +150,16 @@ const PORTFOLIO_CHECKS: Check[] = [
   },
   {
     key: "property_portal",
-    label: "Properties registered on the new Rented Property Portal",
-    detail: "All private landlords must register each property on the new government Rented Sector Property Portal. Failure to register means you cannot legally let the property.",
-    action: "Register each property on the Rented Property Portal when your registration window opens. Monitor GOV.UK for your area's rollout date.",
+    label: "Each let property registered by its region's deadline",
+    detail: "Each let property needs its own registration on the PRS Database (GOV.UK calls it Register your rental property). You can register before your region opens. The council can fine you up to £7,000 for not registering.",
+    action: "Find your region's deadline on GOV.UK and register each let property before it.",
     severity: "high",
   },
   {
     key: "decent_homes",
-    label: "Aware of Decent Homes Standard applying to PRS",
-    detail: "The Decent Homes Standard now extends to the private rented sector. Properties must be structurally sound, free from Category 1 HHSRS hazards, with modern facilities.",
-    action: "Assess each property against the DHS criteria. Address outstanding maintenance. Log in Maintenance page.",
+    label: "Aware of the planned Decent Homes Standard",
+    detail: "The Renters' Rights Act allows a Decent Homes Standard for private lets, but it is not in force yet. Councils can already act on serious hazards.",
+    action: "Fix serious hazards now and log repairs in the Maintenance page. Check GOV.UK for the start date.",
     severity: "medium",
   },
 ];
@@ -608,13 +608,12 @@ export default function RRBPage() {
             <Card>
               <p style={{ fontSize: 11, fontWeight: 800, color: INK3, textTransform: "uppercase", letterSpacing: "0.1em", marginBottom: 14 }}>Key dates</p>
               {[
-                { label: "Royal Assent", date: "March 2025", note: "Renters' Rights Act 2025 becomes law", color: RED },
-                { label: "Commencement", date: "June 2025", note: "All provisions now in force", color: RED },
-                { label: "Section 21 abolished", date: "June 2025", note: "No more no-fault evictions — in force now", color: RED },
-                { label: "All tenancies periodic", date: "June 2025", note: "Fixed terms expired into periodic", color: AMBER },
-                { label: "PRS Database", date: "15 Dec 2026", note: "Registration opens, West Midlands first; the Ombudsman is expected in 2028", color: AMBER },
-                { label: "Property Portal", date: "Rolling rollout", note: "Registration required when your area goes live", color: AMBER },
-                { label: "Decent Homes Standard", date: "In force", note: "PRS properties must meet DHS", color: BLUE },
+                { label: "Royal Assent", date: "27 October 2025", note: "Renters' Rights Act 2025 becomes law", color: RED },
+                { label: "Main tenancy changes", date: "1 May 2026", note: "In force. Some parts start later", color: RED },
+                { label: "Section 21 abolished", date: "1 May 2026", note: "No more no-fault evictions — in force now", color: RED },
+                { label: "All tenancies periodic", date: "1 May 2026", note: "Fixed terms expired into periodic", color: AMBER },
+                { label: "PRS Database", date: "15 Dec 2026", note: "Registration opened, West Midlands first; the Ombudsman is expected in 2028", color: AMBER },
+                { label: "Decent Homes Standard", date: "Not set yet", note: "Will apply to private lets after further regulations", color: BLUE },
               ].map(d => (
                 <div key={d.label} style={{ display: "flex", gap: 10, padding: "8px 0", borderBottom: `1px solid ${BORDER}` }}>
                   <div style={{ width: 3, background: d.color, borderRadius: 2, flexShrink: 0, alignSelf: "stretch" }} />
@@ -632,11 +631,11 @@ export default function RRBPage() {
               <p style={{ fontSize: 11, fontWeight: 800, color: INK3, textTransform: "uppercase", letterSpacing: "0.1em", marginBottom: 14 }}>Section 8 grounds — replacing Section 21</p>
               <p style={{ fontSize: 11, color: INK2, marginBottom: 12, lineHeight: 1.55 }}>When you need possession, you must now cite a Section 8 ground. Key grounds:</p>
               {[
-                { ground: "Ground 1B", name: "Owner-occupier", notice: "4 months", type: "Mandatory", desc: "You or a close family member needs to move into the property. Cannot be used in first 12 months." },
+                { ground: "Ground 1", name: "Owner-occupier", notice: "4 months", type: "Mandatory", desc: "You or a close family member needs to move into the property. Cannot be used in first 12 months." },
                 { ground: "Ground 1A", name: "Landlord selling", notice: "4 months", type: "Mandatory", desc: "You intend to sell the property. Cannot be used in first 12 months. Must actually sell." },
                 { ground: "Ground 8", name: "Serious arrears", notice: "4 weeks", type: "Mandatory", desc: "At least 3 months rent in arrears at notice AND at hearing date. Court must grant possession." },
-                { ground: "Ground 10", name: "Some arrears", notice: "2 weeks", type: "Discretionary", desc: "Any rent arrears at time of notice and hearing. Court has discretion." },
-                { ground: "Ground 11", name: "Persistent late pay", notice: "2 weeks", type: "Discretionary", desc: "Persistent late payment even if not in arrears at notice date." },
+                { ground: "Ground 10", name: "Some arrears", notice: "4 weeks", type: "Discretionary", desc: "Any rent arrears at time of notice and hearing. Court has discretion." },
+                { ground: "Ground 11", name: "Persistent late pay", notice: "4 weeks", type: "Discretionary", desc: "Persistent late payment even if not in arrears at notice date." },
                 { ground: "Ground 12", name: "Breach of tenancy", notice: "2 weeks", type: "Discretionary", desc: "Breach of tenancy term other than rent (e.g. subletting, damage, pets without consent)." },
                 { ground: "Ground 14", name: "Nuisance", notice: "Immediate", type: "Discretionary", desc: "Antisocial behaviour, criminal activity, nuisance to neighbours." },
               ].map(g => (

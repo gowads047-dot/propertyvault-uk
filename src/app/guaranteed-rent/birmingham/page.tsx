@@ -53,7 +53,7 @@ export default function BirminghamPage() {
             Guaranteed Rent in Birmingham
           </h1>
           <p className="text-lg text-navy-200 max-w-2xl mx-auto mb-8">
-            Lease your Birmingham property and receive guaranteed rent every month for 3-5 years. The rent is due to you even if the property is empty.
+            The plan: you would lease us your Birmingham property for 3-5 years at a fixed monthly rent, due even if the property is empty.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a href="https://wa.me/447415721628?text=Hi%2C%20I%27m%20a%20landlord%20in%20Birmingham%20interested%20in%20guaranteed%20rent." target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-green-500 text-[#0b2e18] font-bold rounded-xl hover:bg-green-600 transition-all shadow-lg text-lg">
@@ -78,7 +78,7 @@ export default function BirminghamPage() {
             ))}
           </div>
 
-          <h3 className="font-bold text-navy-800 mb-3">What You Get</h3>
+          <h3 className="font-bold text-navy-800 mb-3">What You Would Get</h3>
           <ul className="space-y-2 mb-6">
             {[
               "A fixed rent, due on the same date every month",
@@ -167,7 +167,7 @@ export default function BirminghamPage() {
             },
             {
               q: "Who handles maintenance and repairs at my Birmingham property?",
-              a: "We handle the day-to-day: tenant-reported repairs, general wear and tear, and routine maintenance — at our cost, for the length of the lease. As the owner you remain responsible for the building structure, buildings insurance, the boiler, and any major electrical work. We arrange and coordinate those too, and always notify you in advance, but the cost sits with you as it would under any lease.",
+              a: "We would handle the day-to-day: tenant-reported repairs, general wear and tear, and routine maintenance — at our cost, for the length of the lease. As the owner you remain responsible for the building structure, buildings insurance, the boiler, and any major electrical work. We arrange and coordinate those too, and always notify you in advance, but the cost sits with you as it would under any lease.",
             },
             {
               q: "Can I sell my Birmingham property during the guaranteed rent lease?",

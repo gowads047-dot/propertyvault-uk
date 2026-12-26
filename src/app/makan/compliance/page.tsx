@@ -210,7 +210,7 @@ export default function CompliancePage() {
             Legal & Compliance
           </div>
           <h1 className="text-3xl md:text-4xl font-extrabold mb-4" style={{ color: "var(--h-text)" }}>
-            Staying legal in every market
+            Letting rules in each country
           </h1>
           <p className="text-lg leading-relaxed" style={{ color: "var(--h-muted)" }}>
             Makan operates across 10 countries, each with its own property laws. This guide explains what landlords must do, what tenants are entitled to, and how we keep the platform compliant — in every market we serve.

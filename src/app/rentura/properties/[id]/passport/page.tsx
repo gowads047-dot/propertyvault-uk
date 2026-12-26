@@ -156,13 +156,12 @@ export default function PassportPage() {
     return { label: `Valid — ${fmtDate(cert.expiry_date)}`, color: "#15803d" };
   }
 
-  const s21Checks = [
+  const recordChecks = [
     { label: "Gas Safety cert valid", pass: !!certMap.gas_safety && (daysUntil(certMap.gas_safety.expiry_date) ?? 1) > 0 },
     { label: "EPC min E (served to tenant)", pass: !!certMap.epc && (daysUntil(certMap.epc.expiry_date) ?? 1) > 0 },
     { label: "EICR valid", pass: !!certMap.eicr && (daysUntil(certMap.eicr.expiry_date) ?? 1) > 0 },
     { label: "Deposit protected", pass: !!(currentTenant?.deposit_scheme) },
     { label: "Deposit PI served", pass: false, unknown: true },
-    { label: "How to Rent guide served", pass: false, unknown: true },
   ];
 
   const NAVY = "#0f1728";
@@ -387,14 +386,14 @@ export default function PassportPage() {
             </Section>
           </div>
 
-          {/* Section 21 readiness */}
+          {/* Certificates and deposit check */}
           <div style={{ padding: "0 40px 32px" }}>
             <div style={{ background: BG2, border: `1px solid ${BORDER}`, borderRadius: 14, padding: "22px 28px" }}>
               <h3 style={{ fontSize: 11, fontWeight: 800, color: NAVY, textTransform: "uppercase", letterSpacing: "0.08em", marginBottom: 16, display: "flex", alignItems: "center", gap: 8 }}>
-                📋 Section 21 Readiness Check
+                📋 Certificates and deposit check
               </h3>
               <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(220px, 100%), 1fr))", gap: 8 }}>
-                {s21Checks.map((item, i) => (
+                {recordChecks.map((item, i) => (
                   <div key={i} style={{ display: "flex", alignItems: "flex-start", gap: 8, padding: "10px 12px", background: "white", borderRadius: 8, border: `1px solid ${item.unknown ? BORDER : item.pass ? "#15803d30" : "#dc262630"}` }}>
                     <span style={{ fontSize: 14, flexShrink: 0, color: item.unknown ? "#9ca3af" : item.pass ? "#15803d" : "#dc2626", fontWeight: 900 }}>
                       {item.unknown ? "?" : item.pass ? "✓" : "✗"}
@@ -406,7 +405,7 @@ export default function PassportPage() {
                 ))}
               </div>
               <p style={{ fontSize: 10, color: INK2, marginTop: 14, lineHeight: 1.6 }}>
-                Note: Section 21 (no-fault eviction) is abolished under the Renters' Rights Act 2025 — now in force. &quot;?&quot; items cannot be auto-verified — confirm manually.
+                Section 21 notices ended on 1 May 2026, so this is a record check only. &quot;?&quot; items cannot be auto-verified — confirm manually.
               </p>
             </div>
           </div>

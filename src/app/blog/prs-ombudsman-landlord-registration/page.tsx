@@ -36,9 +36,9 @@ const faqs = [
 
 const steps = [
   { n: "1", title: "Know which register is which", body: "The PRS Database is a register of landlords and properties. It opened on 15 December 2026, West Midlands first. The PRS Ombudsman is a complaints scheme, not yet open, currently expected in 2028. The steps below are for the database — there is nothing to do for the Ombudsman today." },
-  { n: "2", title: "Gather the dates the database asks for", body: "The published field list asks for the date of the gas safety record, the electrical report (EICR) and the EPC, and the HMO licensing status, for each property. If you cannot put your hand on one of them now, that is the thing to fix before December." },
-  { n: "3", title: "Budget the fee", body: "£65 per property, renewed every year, per the NRLA's summary. Not a large sum; a surprise if you have forty properties and did not know." },
-  { n: "4", title: "Watch for your region", body: "The West Midlands is called forward first, with a deadline of 14 March 2027. Other regions follow through 2027. Register when yours opens, not before — there is no early registration." },
+  { n: "2", title: "Gather the dates the database asks for", body: "The published field list asks for the date of the gas safety record, the electrical report (EICR) and the EPC, and the HMO licensing status, for each property. If you cannot put your hand on one of them now, that is the thing to fix first." },
+  { n: "3", title: "Budget the fee", body: "£65 per property a year. The first payment is reduced during the rollout: GOV.UK's example is £5.34 for a property registered on 15 December 2026." },
+  { n: "4", title: "Watch for your region", body: "The West Midlands is first, with a deadline of 14 March 2027. Other regions follow through 2027. You can register before your region opens, and must register by its end date." },
   { n: "5", title: "Ignore anyone selling Ombudsman registration", body: "Until the scheme is live, there is no portal, no fee and no number. An email or a website offering to register you with the PRS Ombudsman today is either mistaken or a scam." },
 ];
 
@@ -84,7 +84,7 @@ export default function PRSOmbudsmanGuideArticle() {
           <h2 className="text-xl font-bold text-navy-800 mt-8" style={{ fontFamily: "var(--font-family-heading)" }}>Penalties — for the database, once you are called forward</h2>
           <div className="not-prose grid sm:grid-cols-3 gap-3">
             {[
-              { label: "Letting or marketing unregistered", value: "Up to £7,000" },
+              { label: "Letting unregistered after your deadline", value: "Up to £7,000" },
               { label: "False information or continuing breach", value: "Up to £40,000" },
               { label: "Also possible", value: "Rent repayment order" },
             ].map(s => (
@@ -94,7 +94,7 @@ export default function PRSOmbudsmanGuideArticle() {
               </div>
             ))}
           </div>
-          <p>Those are the database&apos;s civil penalties as summarised by the NRLA, and they bite only once your region has been called forward and its deadline has passed. The Ombudsman will have its own penalties, with the same maximums, once membership is compulsory. <Link href="/landlords/prs-database" className="text-gold-600 font-semibold">The database page has the field list, the fee and the dates.</Link></p>
+          <p>Those are the maximums GOV.UK gives for the database. Tenants can also apply for a rent repayment order in serious cases once registration has opened in their area. Rules about advertising an unregistered property come later. The Ombudsman will have its own penalties, with the same maximums, once membership is compulsory. <Link href="/landlords/prs-database" className="text-gold-600 font-semibold">The database page has the field list, the fee and the dates.</Link></p>
 
           <h2 className="text-xl font-bold text-navy-800 mt-8" style={{ fontFamily: "var(--font-family-heading)" }}>How to Prepare — Step by Step</h2>
           <div className="not-prose space-y-3">

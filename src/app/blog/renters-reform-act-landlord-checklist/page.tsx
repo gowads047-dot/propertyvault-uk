@@ -79,10 +79,10 @@ const CHECKLIST = [
   },
   {
     n: "05",
-    title: "Join the Property Portal (Landlord Register)",
+    title: "Register each let property on the landlord database",
     urgent: true,
-    detail: "The Renters' Rights Act introduces a national Property Portal — a mandatory landlord register. You must register each property you let, provide compliance evidence (EPC, gas safety, EICR), and keep information up to date. Failing to register is a criminal offence with a £7,000 penalty. The portal is being phased in through 2025-2026.",
-    action: "Check the portal launch date and register when it opens in your area.",
+    detail: "You must register yourself and each let property, give evidence of the gas, electrical and EPC certificates, and keep the details up to date. The council can fine you up to £7,000 for not registering. It opened on 15 December 2026 and is rolling out by region until 14 November 2027 (GOV.UK, checked 26 December 2026).",
+    action: "Find your region's deadline on GOV.UK and register before it. You can register early.",
   },
   {
     n: "06",

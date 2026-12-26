@@ -76,7 +76,7 @@ const rows = [
   { label: "Tenant-find fee", gr: "None", la: "50–100% of one month's rent" },
   { label: "Renewal fees", gr: "None", la: "£100–£200 per renewal" },
   { label: "Inventory / check-in fee", gr: "None", la: "£100–£250" },
-  { label: "Maintenance & repairs", gr: "We pay all day-to-day costs", la: "Landlord pays all repairs" },
+  { label: "Maintenance & repairs", gr: "We would pay day-to-day costs", la: "Landlord pays all repairs" },
   { label: "Compliance (gas, EICR, EPC)", gr: "We arrange the checks", la: "Landlord arranges & pays" },
   { label: "Midnight emergency calls", gr: "We take the call", la: "Your responsibility" },
   { label: "Rent chasing / arrears", gr: "Not your problem", la: "You absorb arrears risk" },

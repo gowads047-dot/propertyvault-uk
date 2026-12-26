@@ -53,7 +53,7 @@ const faqs = [
   },
   {
     q: "What is the new Decent Homes Standard for rentals?",
-    a: "The Renters' Rights Act extended the Decent Homes Standard — previously applying only to social housing — to the private rented sector. Rental properties must meet minimum standards for structural integrity, heating, sanitation, and freedom from serious hazards. Local councils have enhanced enforcement powers to require landlords to make improvements.",
+    a: "The Renters' Rights Act allows the Decent Homes Standard, which now covers social housing, to be extended to private lets. It is not in force for private landlords yet: further regulations will set what it asks for and when it starts. Councils can already act on serious hazards in rented homes.",
   },
   {
     q: "Can landlords still reference tenants under the new rules?",
@@ -150,21 +150,15 @@ It is not live. No scheme administrator has been appointed, there is no register
     id: "decent-homes",
     icon: "🏠",
     title: "Decent Homes Standard",
-    subtitle: "Minimum property standards now enforceable in private rented sector",
-    content: `The Decent Homes Standard — previously only applicable to social housing — has been extended to the private rented sector. All rental properties must now meet minimum standards across four areas:
+    subtitle: "Planned for private lets, not in force yet",
+    content: `The Act allows the Decent Homes Standard to be extended to private lets. It is not in force for private landlords yet. Further regulations will set the details and the start date.
 
-1. **Structural integrity** — sound structure and roof
-2. **Modern facilities** — reasonably modern kitchen and bathroom
-3. **Thermal comfort** — effective heating and insulation
-4. **Freedom from serious hazards** — no Category 1 HHSRS hazards
+**What already applies:** councils can inspect rented homes under the Housing Health and Safety Rating System and make landlords fix serious hazards.
 
-Local councils have significantly enhanced enforcement powers. They can issue Improvement Notices, Prohibition Orders, and in serious cases, take over management of a property. Civil penalties of up to £30,000 are available for breaches.
-
-**Compliance checklist:**
-- Commission an HHSRS assessment if you have any concerns about hazard categories
-- Check boiler and heating system condition — EPC C preparation is good practice
-- Ensure kitchens and bathrooms meet minimum functional standards
-- Address any Category 1 hazards identified during inspection immediately`,
+**What to do now:**
+- Fix serious hazards such as damp, unsafe electrics or a broken boiler
+- Keep a dated record of repairs
+- Watch GOV.UK for the start date of the new standard`,
   },
 ];
 
@@ -218,9 +212,9 @@ export default function RentersRightsActPage() {
             </div>
             <div>
               <p className="text-3xl font-extrabold text-navy-900" style={{ fontFamily: "var(--font-family-heading)" }}>
-                £5,000
+                £7,000
               </p>
-              <p className="text-sm text-navy-500 mt-1">Fine per property for non-registration</p>
+              <p className="text-sm text-navy-500 mt-1">Maximum first fine for not registering. Up to £40,000 for repeat breaches</p>
             </div>
             <div>
               <p className="text-3xl font-extrabold text-navy-900" style={{ fontFamily: "var(--font-family-heading)" }}>

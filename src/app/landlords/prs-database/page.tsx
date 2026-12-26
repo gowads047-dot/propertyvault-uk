@@ -25,19 +25,10 @@ import { findService } from "@/lib/services";
  * a person answers — and the price is whatever the owner sets when there is
  * one.
  *
- * The proposal also said landlords must "register gas/EICR/EPC evidence".
- * The NRLA's account of the registration fields lists the DATES of those
- * documents, and does not say whether the documents themselves are uploaded.
- * That distinction is the whole difference between "have your certificates
- * to hand" and "have your certificate dates to hand", so the page says what
- * is known and does not guess the rest.
- *
  * ── Legal claims ───────────────────────────────────────────────────────────
  *
  * NEEDS REVIEW BY A SOLICITOR. Every date, fee and penalty figure here is
- * drawn from the National Residential Landlords Association's guidance and
- * the trade press reporting MHCLG's announcement, checked on 12 September
- * 2026. None of it is from primary legislation or regulations read directly.
+ * drawn from the GOV.UK guidance checked on 26 December 2026. None of it is from primary legislation or regulations read directly.
  * The "prs-database" term in legal-review.ts puts this page on the review
  * list so the claims are not treated as settled until somebody qualified
  * says so.
@@ -70,15 +61,15 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
 };
 
-/** Sourced from the NRLA's guidance. The page says so where it is shown. */
-const CHECKED_ON = "12 September 2026";
+/** Sourced from GOV.UK. The page says so where it is shown. */
+const CHECKED_ON = "26 December 2026";
 
 const KEY_FACTS = [
   { label: "Registration opened", value: "15 December 2026" },
   { label: "First region", value: "West Midlands" },
   { label: "West Midlands deadline", value: "14 March 2027" },
   { label: "Other regions", value: "Called forward month by month through 2027" },
-  { label: "Fee", value: "£65 per property, renewed every year" },
+  { label: "Fee", value: "£65 per property a year, with a reduced first payment during the rollout" },
   { label: "Applies to", value: "England only" },
 ];
 
@@ -130,36 +121,31 @@ const faqs = [
     a:
       "Registration opened on 15 December 2026 and rolls out one region at a time, starting with " +
       "the West Midlands. Landlords with property there have until 14 March 2027 to register. " +
-      "Other regions are called forward month by month through 2027. This is drawn from the " +
-      "NRLA's guidance as at 12 September 2026 and should be checked against GOV.UK when your " +
-      "region is called.",
+      "Other regions follow month by month, ending with the South West on 14 November 2027. You " +
+      "can register before your region's start date. Source: GOV.UK, 26 December 2026.",
   },
   {
     q: "What does it cost?",
     a:
-      "£65 per property, paid on registration and again at each annual renewal. A landlord with " +
-      "four properties pays £260 a year.",
+      "£65 per property a year. Your first payment is reduced during the rollout. GOV.UK's " +
+      "examples are £5.34 for a property registered on 15 December 2026 and £39.60 for one " +
+      "registered on 25 June 2027. You then pay the full fee at each yearly renewal.",
   },
   {
     q: "Do I have to upload my gas safety certificate, EICR and EPC?",
     a:
-      "The published list of registration fields asks for the date of the gas safety record, the " +
-      "expiry of the EICR, and the EPC's status. Whether the documents themselves are uploaded or " +
-      "the dates are declared is not something the guidance we have read makes clear, so we are " +
-      "not going to tell you either way. What is certain is that you need those dates to hand, and " +
-      "the certificates behind them, because a false declaration is the most heavily penalised " +
-      "thing you can do on this system.",
+      "GOV.UK asks for evidence of your gas safety certificate (if the property has gas), electrical " +
+      "safety certificate and EPC. You can give it when you register or within 28 days. If you do " +
+      "not, your registration may be switched off.",
   },
   {
     q: "What happens if I do not register?",
     a:
-      "Per the NRLA's summary: a civil penalty of up to £7,000 for letting or marketing a property " +
-      "without registering it, or for failing to keep the record up to date; up to £40,000 for " +
-      "knowingly providing false information or for a continuing breach; rent repayment orders " +
-      "available to tenants; and restrictions on obtaining possession. The larger figure is the " +
-      "one people quote, and it is the penalty for lying or persisting, not the one for being " +
-      "late. Both are worth avoiding and neither is a figure this page can vouch for without a " +
-      "solicitor.",
+      "The council can fine you up to £7,000 for not registering yourself or a let property. Giving " +
+      "false information, or continuing or repeating certain breaches, can mean a fine of up to " +
+      "£40,000 or prosecution, and tenants may apply for a rent repayment order. You may also be " +
+      "unable to get a possession order. During the rollout you only have to register homes that " +
+      "are let. A rule about registering before you advertise comes later.",
   },
   {
     q: "Does this apply in Wales, Scotland or Northern Ireland?",
@@ -181,7 +167,7 @@ const faqs = [
       "Two things, and neither is registering for you. Rentura is a landlord dashboard at £9.99 a " +
       "month whose compliance calendar already holds every safety date the database asks for, per " +
       "property, so the information is ready when you are called forward. And if you would rather " +
-      "somebody looked at your properties and told you what is missing before December, you can " +
+      "somebody looked at your properties and told you what is missing, you can " +
       "ask below and a person will reply — there is no fixed price for that yet, and we will not " +
       "invent one.",
   },
@@ -217,10 +203,9 @@ export default function PrsDatabasePage() {
           <div role="note" className="rounded-xl border border-navy-200 bg-navy-50 p-5 mb-10">
             <p className="text-sm text-navy-700 leading-relaxed m-0">
               <strong>Where these facts come from.</strong> The dates, fee and penalties below are
-              taken from the National Residential Landlords Association&rsquo;s guidance and the
-              trade press reporting the government&rsquo;s announcement, checked on {CHECKED_ON}.
-              They are not read from the regulations directly, and they will be updated as the
-              scheme is. Before you act on any of them, check GOV.UK for your region and, for
+              taken from the GOV.UK guidance &ldquo;Register your rental property service&rdquo;,
+              checked on {CHECKED_ON}. The list of what to have ready also uses the National
+              Residential Landlords Association&rsquo;s guidance. Before you act on any of them, check GOV.UK for your region and, for
               anything with a penalty attached, ask a solicitor.
             </p>
           </div>
@@ -237,7 +222,7 @@ export default function PrsDatabasePage() {
 
           <h2 className="text-xl font-bold text-navy-800 mb-2">What the registration asks for</h2>
           <p className="text-sm text-navy-600 leading-relaxed mb-6">
-            Per the NRLA&rsquo;s list of registration fields. Grouped the way you would gather
+            Grouped the way you would gather
             it. Where a Rentura screen already holds the answer, it says so — that is the reason
             this page exists rather than a sales pitch dressed as one.
           </p>
@@ -263,13 +248,11 @@ export default function PrsDatabasePage() {
           </div>
 
           <div className="mt-10 rounded-xl border border-navy-200 bg-white p-6">
-            <h2 className="text-lg font-bold text-navy-800 mb-2">The one thing we will not tell you</h2>
+            <h2 className="text-lg font-bold text-navy-800 mb-2">Have the certificates ready</h2>
             <p className="text-sm text-navy-600 leading-relaxed m-0">
-              Whether you upload the certificates or declare their dates. The guidance we have
-              read lists the dates as registration fields and says nothing about attaching
-              documents. We are not going to fill that gap with a guess, because the most heavily
-              penalised thing on this system is a false declaration. Have the dates ready, and
-              keep the certificates behind them where you can find them.
+              GOV.UK asks for evidence of the gas, electrical and EPC certificates. You can finish
+              those details within 28 days of registering. Check the dates carefully, because false
+              information carries the heaviest penalties.
             </p>
           </div>
 
@@ -303,7 +286,7 @@ export default function PrsDatabasePage() {
           </h2>
           <p className="text-sm text-navy-600 mb-2 leading-relaxed">
             If you have properties in the West Midlands and would rather somebody looked at what
-            you hold and told you what is missing before December, say so here. A person reads
+            you hold and told you what is missing, say so here. A person reads
             it and replies. There is no fixed price for this yet — we will tell you what it would
             cost, if anything, before doing any of it.
           </p>

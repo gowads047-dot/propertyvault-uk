@@ -259,7 +259,7 @@ Prepared: <strong>${fmtDate(d.todayDate)}</strong></p>
   <li>Copy of the tenancy agreement</li>
   <li>Copy of the Section 8 notice and proof of service</li>
   <li>Schedule of arrears (amount owed, when each payment was missed)</li>
-  <li>Evidence of prerequisites served (Gas Safety, EPC, How to Rent, PI)</li>
+  <li>Evidence of the records above (gas safety, EPC, deposit protection and prescribed information)</li>
 </ul>
 
 <hr>
