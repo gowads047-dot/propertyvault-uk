@@ -409,10 +409,10 @@ export default function AreasPage() {
             Own a property in Birmingham, Coventry, Leicester, Nottingham, Derby, or Sheffield?
           </h2>
           <p className="text-navy-500 mb-6">
-            We&apos;ll lease it from you and pay a fixed monthly income for 3–5 years. No voids, no management, no fees.
+            We are planning a service that would lease homes for 3–5 years at a fixed monthly rent. It has not started yet.
           </p>
           <Link href="/guaranteed-rent" className="btn-gold">
-            Check your property qualifies →
+            How it will work →
           </Link>
         </div>
       </section>

@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "How Makan Works — Safe, Legal, Free Property Listings",
-  description: "How Makan connects landlords and tenants safely across 10 countries. Verified users, reviewed listings, legal compliance in every market.",
+  description: "How Makan connects landlords and tenants across 10 countries. Listings are checked before they go live, with a guide to the main rules in each country.",
   alternates: { canonical: "https://www.propertyvaultuk.co.uk/makan/how-it-works/" },
 };
 

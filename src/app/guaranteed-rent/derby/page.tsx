@@ -4,11 +4,11 @@ import { FAQList } from "@/components/seo/FAQList";
 
 export const metadata: Metadata = {
   title: "Guaranteed Rent Derby — How It Works for Landlords",
-  description: "Guaranteed rent for landlords in Derby. We lease your property for 3-5 years with guaranteed monthly income. How the planned service works and its limits. All Derby postcodes covered.",
+  description: "Guaranteed rent for landlords in Derby. Coming soon: a 3-5 year lease at a fixed monthly rent. How the planned service would work and its limits.",
   keywords: "guaranteed rent Derby, guaranteed rent scheme Derby, landlord guaranteed rent DE postcode, lease my property Derby",
   openGraph: {
     title: "Guaranteed Rent Derby | PropertyVault UK",
-    description: "Lease your Derby property for 3-5 years — guaranteed rent every month, no voids, no management.",
+    description: "Coming soon in Derby: a 3-5 year lease at a fixed monthly rent. How it would work and its limits.",
     type: "website",
     url: "https://www.propertyvaultuk.co.uk/guaranteed-rent/derby/",
     siteName: "PropertyVault UK",
@@ -21,7 +21,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Service",
   name: "Guaranteed Rent Derby",
-  description: "Guaranteed rent for landlords in Derby. We lease your property for 3-5 years with guaranteed monthly income. How the planned service works and its limits.",
+  description: "Guaranteed rent for landlords in Derby. Coming soon: a 3-5 year lease at a fixed monthly rent. How the planned service would work and its limits.",
   url: "https://www.propertyvaultuk.co.uk/guaranteed-rent/derby/",
   provider: {
     "@type": "Organization",

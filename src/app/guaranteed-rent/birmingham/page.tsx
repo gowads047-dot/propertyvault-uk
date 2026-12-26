@@ -4,11 +4,11 @@ import { FAQList } from "@/components/seo/FAQList";
 
 export const metadata: Metadata = {
   title: "Guaranteed Rent Birmingham — How It Works for Landlords",
-  description: "Guaranteed rent for landlords in Birmingham. We lease your property for 3-5 years and pay a fixed monthly rent. How the planned service works and its limits. B postcodes.",
+  description: "Guaranteed rent for landlords in Birmingham. Coming soon: a 3-5 year lease at a fixed monthly rent. How the planned service would work and its limits. B postcodes.",
   keywords: "guaranteed rent Birmingham, guaranteed rent scheme Birmingham, landlord guaranteed rent B postcode, lease my property Birmingham",
   openGraph: {
     title: "Guaranteed Rent Birmingham | PropertyVault UK",
-    description: "Lease your Birmingham property for 3-5 years — guaranteed rent every month, no voids, no management.",
+    description: "Coming soon in Birmingham: a 3-5 year lease at a fixed monthly rent. How it would work and its limits.",
     type: "website",
     url: "https://www.propertyvaultuk.co.uk/guaranteed-rent/birmingham/",
     siteName: "PropertyVault UK",
@@ -21,7 +21,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Service",
   name: "Guaranteed Rent Birmingham",
-  description: "Guaranteed rent for landlords in Birmingham. We lease your property for 3-5 years with guaranteed monthly income. How the planned service works and its limits.",
+  description: "Guaranteed rent for landlords in Birmingham. Coming soon: a 3-5 year lease at a fixed monthly rent. How the planned service would work and its limits.",
   url: "https://www.propertyvaultuk.co.uk/guaranteed-rent/birmingham/",
   provider: {
     "@type": "Organization",

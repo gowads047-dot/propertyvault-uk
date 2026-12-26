@@ -194,7 +194,7 @@ export default function GCCBuyersPage() {
               </p>
               <div className="flex flex-wrap gap-4">
                 <a href={WA} target="_blank" rel="noopener noreferrer" className="bg-[var(--h-accent)] hover:bg-[#b8973b] text-white font-bold px-7 py-3.5 rounded-xl transition-colors">
-                  Speak to an Expert →
+                  Contact us →
                 </a>
                 <a href="#calculator" className="bg-white/10 hover:bg-white/15 text-white font-semibold px-7 py-3.5 rounded-xl transition-colors border border-white/20">
                   Calculate SDLT

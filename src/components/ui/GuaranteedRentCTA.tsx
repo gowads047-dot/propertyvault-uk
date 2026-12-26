@@ -8,7 +8,7 @@ interface GuaranteedRentCTAProps {
 const COPY: Record<NonNullable<GuaranteedRentCTAProps["context"]>, { headline: string; body: string }> = {
   yield: {
     headline: "Want a steadier income?",
-    body: "PropertyVault leases your property for 3–5 years and pays you a fixed rent whether it's occupied or not. No voids, no management, no fees.",
+    body: "We are setting up a service that leases homes for 3–5 years at a fixed rent. It has not started yet.",
   },
   cashflow: {
     headline: "Make your cash flow predictable",
@@ -36,7 +36,7 @@ export function GuaranteedRentCTA({ context = "general" }: GuaranteedRentCTAProp
   const { headline, body } = COPY[context];
   return (
     <section className="mt-10 bg-navy-800 rounded-2xl p-6 md:p-8 text-center">
-      <p className="text-xs font-semibold text-gold-400 uppercase tracking-widest mb-2">No voids. No management. No fees.</p>
+      <p className="text-xs font-semibold text-gold-400 uppercase tracking-widest mb-2">Coming soon</p>
       <h2 className="text-xl font-extrabold text-white mb-2" style={{ fontFamily: "var(--font-family-heading)" }}>
         {headline}
       </h2>

@@ -4,11 +4,11 @@ import { FAQList } from "@/components/seo/FAQList";
 
 export const metadata: Metadata = {
   title: "Guaranteed Rent Sheffield — How It Works for Landlords",
-  description: "Guaranteed rent for landlords in Sheffield. We lease your property for 3-5 years and pay a fixed monthly rent. How the planned service works and its limits. S postcodes.",
+  description: "Guaranteed rent for landlords in Sheffield. Coming soon: a 3-5 year lease at a fixed monthly rent. How the planned service would work and its limits. S postcodes.",
   keywords: "guaranteed rent Sheffield, guaranteed rent scheme Sheffield, landlord guaranteed rent S postcode, lease my property Sheffield",
   openGraph: {
     title: "Guaranteed Rent Sheffield | PropertyVault UK",
-    description: "Lease your Sheffield property for 3-5 years — guaranteed rent every month, no voids, no management.",
+    description: "Coming soon in Sheffield: a 3-5 year lease at a fixed monthly rent. How it would work and its limits.",
     type: "website",
     url: "https://www.propertyvaultuk.co.uk/guaranteed-rent/sheffield/",
     siteName: "PropertyVault UK",
@@ -21,7 +21,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Service",
   name: "Guaranteed Rent Sheffield",
-  description: "Guaranteed rent for landlords in Sheffield. We lease your property for 3-5 years with guaranteed monthly income. How the planned service works and its limits.",
+  description: "Guaranteed rent for landlords in Sheffield. Coming soon: a 3-5 year lease at a fixed monthly rent. How the planned service would work and its limits.",
   url: "https://www.propertyvaultuk.co.uk/guaranteed-rent/sheffield/",
   provider: {
     "@type": "Organization",

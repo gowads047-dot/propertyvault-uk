@@ -481,7 +481,7 @@ export default function Home() {
           <FadeIn>
             <p style={{ fontSize: 12, fontWeight: 700, color: "var(--gold-ink)", textTransform: "uppercase", letterSpacing: "0.1em", textAlign: "center", marginBottom: 12 }}>Why PropertyVault</p>
             <h2 style={{ fontFamily: "var(--font-family-heading)", fontSize: "clamp(28px, 4vw, 40px)", fontWeight: 800, textAlign: "center", color: "var(--ink)", marginBottom: 52, letterSpacing: "-0.01em" }}>
-              No agents. No voids.<br />No calls at midnight.
+              Free tools.<br />Plain answers.
             </h2>
           </FadeIn>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: 20 }}>

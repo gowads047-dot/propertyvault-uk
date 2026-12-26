@@ -6,14 +6,14 @@ import { blogPosts } from "@/lib/blog-posts";
 
 export const metadata: Metadata = {
   title: "Property Investment Blog | PropertyVault UK",
-  description: "Expert property investment articles. BRRR strategy, guaranteed rent, Section 24, HMO investing, stamp duty, leasehold, rent-to-rent, deal sourcing, and more.",
+  description: "Plain-English property investment articles. BRRR strategy, guaranteed rent, Section 24, HMO investing, stamp duty, leasehold, rent-to-rent, deal sourcing, and more.",
   alternates: {
     canonical: "https://www.propertyvaultuk.co.uk/blog/",
     types: { "application/rss+xml": "https://www.propertyvaultuk.co.uk/feed.xml" },
   },
   openGraph: {
     title: "Property Investment Blog | PropertyVault UK",
-    description: "Expert property investment articles. BRRR strategy, guaranteed rent, Section 24, HMO investing, stamp duty, leasehold, rent-to-rent, deal sourcing, and more.",
+    description: "Plain-English property investment articles. BRRR strategy, guaranteed rent, Section 24, HMO investing, stamp duty, leasehold, rent-to-rent, deal sourcing, and more.",
     type: "website",
     url: "https://www.propertyvaultuk.co.uk/blog/",
     siteName: "PropertyVault UK",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Property Investment Blog | PropertyVault UK",
-    description: "Expert property investment articles. BRRR strategy, guaranteed rent, Section 24, HMO investing, stamp duty, leasehold, rent-to-rent, deal sourcing, and more.",
+    description: "Plain-English property investment articles. BRRR strategy, guaranteed rent, Section 24, HMO investing, stamp duty, leasehold, rent-to-rent, deal sourcing, and more.",
   },
 };
 

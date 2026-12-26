@@ -56,7 +56,7 @@ export function GRQuoteWidget() {
       <div style={{ background: "#0f1b36", padding: "20px 24px" }}>
         <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
           <div style={{ width: 10, height: 10, borderRadius: "50%", background: "#c9a84c", animation: "pulse 2s infinite" }} />
-          <p style={{ fontSize: 11, fontWeight: 700, color: "var(--gold-ink)", textTransform: "uppercase", letterSpacing: "0.1em" }}>Instant estimate</p>
+          <p style={{ fontSize: 11, fontWeight: 700, color: "var(--gold-ink)", textTransform: "uppercase", letterSpacing: "0.1em" }}>Example only</p>
         </div>
         <h3 style={{ fontSize: 20, fontWeight: 800, color: "white", marginTop: 4 }}>What would we pay you?</h3>
         <p style={{ fontSize: 12, color: "rgba(255,255,255,0.62)", marginTop: 3 }}>Answer 2 questions — see your estimated guaranteed rent in seconds.</p>

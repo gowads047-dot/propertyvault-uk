@@ -41,7 +41,7 @@ export default function RefundsPage() {
 
           <div>
             <h2 className="text-xl font-bold text-navy-800 mb-3">How to cancel</h2>
-            <p>Sign in to Rentura, open Settings and choose &ldquo;Cancel via billing portal&rdquo;. You can also email info@propertyvaultuk.co.uk from the address on your account, or write to us. Any clear message is enough. We will confirm by email.</p>
+            <p>Sign in to Rentura, open Settings and choose &ldquo;Cancel via billing portal&rdquo;. You can also email info@propertyvaultuk.co.uk from the address on your account, or write to us. Any clear message is enough. We will reply to confirm if you email or write to us.</p>
           </div>
 
           <div>

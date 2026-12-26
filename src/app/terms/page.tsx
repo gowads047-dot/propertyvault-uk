@@ -81,7 +81,7 @@ export default function TermsPage() {
               <li>use the suppliers listed in our <Link href="/privacy" className="text-gold-600 font-semibold underline">Privacy Policy</Link>, under contracts that protect the data, remain responsible for them, and tell you before adding or replacing one so that you can object</li>
               <li>help you answer requests from the people concerned, and help you meet your own duties on security, breaches and risk assessments</li>
               <li>tell you without undue delay if we find a breach affecting it</li>
-              <li>delete it or return it to you when your account ends, unless the law makes us keep it</li>
+              <li>delete it or return it to you when your account ends, whichever you ask for, unless the law makes us keep it</li>
               <li>give you the information you need to show these rules are met, and allow reasonable checks</li>
             </ul>
             <p className="mt-2">This covers names, contact details, tenancy, rent and arrears records, right to rent checks and documents about tenants, applicants, guarantors and contractors, for as long as your account is open.</p>

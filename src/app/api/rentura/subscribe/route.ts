@@ -3,6 +3,7 @@ import { RULES, rateGuard } from "@/lib/rate-limit";
 import { siteOrigin } from "@/lib/site";
 import { getVerifiedUser } from "@/lib/server-auth";
 import Stripe from "stripe";
+import { createClient } from "@supabase/supabase-js";
 
 /**
  * Starts a Rentura subscription checkout for the signed-in member.
@@ -24,6 +25,19 @@ export async function POST(req: Request) {
   if (!user) return NextResponse.json({ error: "Please sign in and try again." }, { status: 401 });
   const userId = user.id;
   const email = user.email;
+
+  // A second checkout would create a second subscription and charge twice.
+  const { data: existing, error: lookupError } = await createClient(
+    process.env.NEXT_PUBLIC_SUPABASE_URL!,
+    process.env.SUPABASE_SERVICE_ROLE_KEY!
+  ).from("rentura_subscriptions").select("status").eq("user_id", userId).maybeSingle();
+  if (lookupError) {
+    console.error("Rentura subscription lookup failed:", lookupError.message);
+    return NextResponse.json({ error: "Could not check your subscription. Please try again." }, { status: 500 });
+  }
+  if (["active", "trialing", "past_due"].includes(existing?.status)) {
+    return NextResponse.json({ error: "You already have a subscription. Manage it in Settings." }, { status: 409 });
+  }
 
   const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!, { apiVersion: "2026-05-27.dahlia" });
   try {

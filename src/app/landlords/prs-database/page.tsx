@@ -11,7 +11,7 @@ import { findService } from "@/lib/services";
  * The landlord database, and what a West Midlands landlord needs ready.
  *
  * A dated regulatory event in the cities this business already operates in.
- * The Renters' Rights Act 2025 database opens for registration on 15 December
+ * The Renters' Rights Act 2025 database opened for registration on 15 December
  * 2026, starting with the West Midlands, and asks for exactly the things
  * Rentura's compliance calendar already holds — the dates of the gas safety
  * record, the EICR, the EPC, and HMO licensing status.
@@ -47,9 +47,9 @@ import { findService } from "@/lib/services";
  * nothing about them.
  */
 
-const TITLE = "Landlord Database Opens 15 December — What to Have Ready";
+const TITLE = "Landlord Database Opened 15 December — What to Have Ready";
 const DESCRIPTION =
-  "England's landlord database opens 15 December 2026, West Midlands first; deadline 14 March 2027. What it asks for, what it costs, the penalties, how to prepare.";
+  "England's landlord database opened 15 December 2026, West Midlands first; deadline 14 March 2027. What it asks for, what it costs, the penalties, how to prepare.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     type: "article",
     url: "https://www.propertyvaultuk.co.uk/landlords/prs-database/",
     siteName: "PropertyVault UK",
-    images: ogImages("The landlord database opens 15 December 2026"),
+    images: ogImages("The landlord database opened 15 December 2026"),
   },
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
 };
@@ -74,7 +74,7 @@ export const metadata: Metadata = {
 const CHECKED_ON = "12 September 2026";
 
 const KEY_FACTS = [
-  { label: "Registration opens", value: "15 December 2026" },
+  { label: "Registration opened", value: "15 December 2026" },
   { label: "First region", value: "West Midlands" },
   { label: "West Midlands deadline", value: "14 March 2027" },
   { label: "Other regions", value: "Called forward month by month through 2027" },
@@ -128,7 +128,7 @@ const faqs = [
   {
     q: "When does the landlord database open?",
     a:
-      "Registration opens on 15 December 2026 and rolls out one region at a time, starting with " +
+      "Registration opened on 15 December 2026 and rolls out one region at a time, starting with " +
       "the West Midlands. Landlords with property there have until 14 March 2027 to register. " +
       "Other regions are called forward month by month through 2027. This is drawn from the " +
       "NRLA's guidance as at 12 September 2026 and should be checked against GOV.UK when your " +
@@ -199,7 +199,7 @@ export default function PrsDatabasePage() {
               England · West Midlands first
             </p>
             <h1 className="text-3xl md:text-4xl font-bold text-white mb-4">
-              The landlord database opens on 15 December. Here is what you need ready.
+              The landlord database opened on 15 December. Here is what you need ready.
             </h1>
             <p className="text-navy-200 text-lg">
               Every landlord in England will have to register themselves and each property, and

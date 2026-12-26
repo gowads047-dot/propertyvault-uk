@@ -37,7 +37,7 @@ const faqs = [
   },
   {
     q: "What happens if I haven't registered with a Property Redress Scheme?",
-    a: "Not yet. The Act creates a Private Rented Sector Ombudsman that self-managing landlords will have to join, but the scheme is not live — no administrator has been appointed and there is nothing to register for today. Mandatory membership is currently expected in 2028. The register with a date is the PRS Database, which opens 15 December 2026; once you are called forward, letting without registering carries penalties.",
+    a: "Not yet. The Act creates a Private Rented Sector Ombudsman that self-managing landlords will have to join, but the scheme is not live — no administrator has been appointed and there is nothing to register for today. Mandatory membership is currently expected in 2028. The register with a date is the PRS Database, which opened 15 December 2026; once you are called forward, letting without registering carries penalties.",
   },
   {
     q: "Can I get tenants out quickly if I want to sell my property?",
@@ -74,7 +74,7 @@ const CHECKLIST = [
     n: "04",
     title: "Get ready for the PRS Database — the Ombudsman is not open yet",
     urgent: false,
-    detail: "The Act creates a Private Rented Sector Ombudsman that every private landlord will have to join, but it is not live: no administrator has been appointed, there is nothing to register for, and mandatory membership is currently expected in 2028. The PRS Database is the one with a date — registration opens 15 December 2026, West Midlands first.",
+    detail: "The Act creates a Private Rented Sector Ombudsman that every private landlord will have to join, but it is not live: no administrator has been appointed, there is nothing to register for, and mandatory membership is currently expected in 2028. The PRS Database is the one with a date — registration opened 15 December 2026, West Midlands first.",
     action: "Have the property and certificate details ready for the database; ignore anyone offering to register you with the Ombudsman today.",
   },
   {

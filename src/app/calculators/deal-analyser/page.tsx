@@ -1309,7 +1309,7 @@ export default function DealAnalyserPage() {
                         </p>
                       </div>
                       <Link href="/guaranteed-rent" style={{ display: "block", marginTop: 12, textAlign: "center", padding: "10px", borderRadius: 10, background: "#0f1b36", color: "var(--gold-ink)", fontWeight: 700, fontSize: 13, textDecoration: "none" }}>
-                        Get a Guaranteed Rent Quote from PropertyVault →
+                        How guaranteed rent works →
                       </Link>
                     </div>
                   )}

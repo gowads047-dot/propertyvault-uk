@@ -39,8 +39,8 @@ const STAGES = [
   { n: 1, label: "Missed Payment",  short: "Missed",   days: "Day 1–7",    color: C.blue,   hint: "Attempt phone/email contact immediately" },
   { n: 2, label: "Written Warning", short: "Warning",  days: "Day 7–28",   color: C.amber,  hint: "Send formal letter by recorded post" },
   { n: 3, label: "Final Demand",    short: "Demand",   days: "Day 28–56",  color: C.orange, hint: "Last chance before legal action" },
-  { n: 4, label: "Section 8 Notice",short: "S8 Notice",days: "2+ months",  color: C.red,    hint: "Serve Form 3 — 3+ months arrears required (Renters' Rights Act 2025)" },
-  { n: 5, label: "Court Claim",     short: "Court",    days: "Post-notice", color: C.purple, hint: "File N5B possession claim at county court" },
+  { n: 4, label: "Section 8 Notice",short: "S8 Notice",days: "3+ months",  color: C.red,    hint: "Serve Form 3A — 3+ months arrears required (Renters' Rights Act 2025)" },
+  { n: 5, label: "Court Claim",     short: "Court",    days: "Post-notice", color: C.purple, hint: "Claim online, or file N5 and N119 at the county court" },
 ] as const;
 
 const EVENT_ICONS: Record<string, string> = {
@@ -202,7 +202,7 @@ function letter4(d: LetterData) {
   const noticeExpiry = new Date(new Date(d.todayDate).getTime() + 28*86400000).toISOString().split("T")[0];
   return `
 <p style="border:2px solid #c00;padding:10px;font-size:11pt;"><strong>IMPORTANT — READ BEFORE PRINTING</strong><br>
-This document is a guide for completing the official <strong>Section 8 Notice (Form 3)</strong>, available free from <strong>gov.uk/government/publications/form-3-notice-seeking-possession</strong>.<br>
+This document is a guide for completing the official <strong>Section 8 Notice (Form 3A)</strong>, available free from <strong>GOV.UK: search for “assured tenancy forms”</strong>.<br>
 Do NOT use this document as the notice itself. Always use the current official form. Consider taking legal advice before serving.</p>
 
 <h2 style="margin-top:20px;">Section 8 Notice — Pre-completion Guide</h2>
@@ -211,18 +211,18 @@ Tenant: <strong>${d.tenantFullName}</strong><br>
 Prepared: <strong>${fmtDate(d.todayDate)}</strong></p>
 
 <hr>
-<h2>1. Prerequisites checklist — must ALL be in place before serving</h2>
+<h2>1. Check these before serving</h2>
 <ul>
   <li>☐ Valid Gas Safety Certificate (annual — served to tenant within 28 days)</li>
   <li>☐ Valid EPC (minimum rating E)</li>
-  <li>☐ "How to Rent" guide served to current tenant</li>
+  <li>☐ Registered on the landlord database, if your region's deadline has passed</li>
   <li>☐ Deposit protected + Prescribed Information served within 30 days of receipt</li>
   <li>☐ No outstanding local authority improvement/prohibition notices</li>
 </ul>
-<p><strong>Warning:</strong> If any prerequisite is missing, the court may refuse to grant a possession order.</p>
+<p><strong>Warning:</strong> The court will not normally grant possession if the deposit is not properly protected, or if you should have registered on the landlord database and have not. The other items are records a landlord should hold.</p>
 
 <hr>
-<h2>2. Grounds to cite on Form 3</h2>
+<h2>2. Grounds to cite on Form 3A</h2>
 <div class="box">
   <p><strong>Arrears summary:</strong> ${fmt(d.totalOwed)} owed / ${fmt(d.monthlyRent)} monthly rent = approximately <strong>${months} months in arrears</strong></p>
   ${g8eligible
@@ -234,7 +234,7 @@ Prepared: <strong>${fmtDate(d.todayDate)}</strong></p>
 </div>
 
 <hr>
-<h2>3. Key dates for Form 3</h2>
+<h2>3. Key dates for Form 3A</h2>
 <ul>
   <li>Date of notice: <strong>${fmtDate(d.todayDate)}</strong></li>
   <li>Notice period: <strong>4 weeks minimum</strong> (Ground 8/10 under the Renters' Rights Act 2025)</li>
@@ -253,9 +253,9 @@ Prepared: <strong>${fmtDate(d.todayDate)}</strong></p>
 
 <hr>
 <h2>5. After the notice period expires</h2>
-<p>If the tenant remains in arrears and does not vacate, you may begin court proceedings by filing a <strong>N5B claim form</strong> at your local county court money claims centre. The court fee is currently £325 (check gov.uk for current fee). Attach:</p>
+<p>If the tenant remains in arrears and does not vacate, you may begin court proceedings with <strong>Possession Claim Online</strong> if you are only claiming for rent arrears, or by sending <strong>forms N5 and N119</strong> to the county court that deals with your area. Check GOV.UK for the current fee. Have ready:</p>
 <ul>
-  <li>Completed N5B form</li>
+  <li>Completed N5 and N119 forms, if you are not claiming online</li>
   <li>Copy of the tenancy agreement</li>
   <li>Copy of the Section 8 notice and proof of service</li>
   <li>Schedule of arrears (amount owed, when each payment was missed)</li>
@@ -274,7 +274,7 @@ Prepared: <strong>${fmtDate(d.todayDate)}</strong></p>
 </div>
 
 <hr>
-<p style="font-size:10pt;color:#555">This document is for guidance only and does not constitute legal advice. Always consult a solicitor or licensed housing legal professional before commencing possession proceedings. Download the current Form 3 from gov.uk.</p>`;
+<p style="font-size:10pt;color:#555">This document is for guidance only and does not constitute legal advice. Always consult a solicitor or licensed housing legal professional before commencing possession proceedings. Download the current Form 3A from gov.uk.</p>`;
 }
 
 // ── Letter launcher ────────────────────────────────────────────────────────────
@@ -792,7 +792,7 @@ export default function ArrearsPage() {
                       { stage: 1, title: "Stage 1 — Friendly Payment Reminder", desc: "Informal, warm tone. Assumes an oversight. No legal threats.", color: C.blue, fn: () => letter1(ld) },
                       { stage: 2, title: "Stage 2 — Formal Arrears Notice", desc: "Formal written warning. States total owed, 7-day deadline, signposts housing advice.", color: C.amber, fn: () => letter2(ld) },
                       { stage: 3, title: "Stage 3 — Final Demand", desc: "Clear and firm. States Section 8 will be served if not resolved within 7 days.", color: C.orange, fn: () => letter3(ld) },
-                      { stage: 4, title: "Stage 4 — Section 8 Notice Guide", desc: `Pre-fills your details for completing Form 3. Includes prerequisite checklist and grounds reference. ${g8Met ? "Ground 8 available (3+ months owed)." : "⚠ Ground 8 not yet available — below 3 months."}`, color: C.red, fn: () => letter4(ld) },
+                      { stage: 4, title: "Stage 4 — Section 8 Notice Guide", desc: `Pre-fills your details for completing Form 3A. Includes prerequisite checklist and grounds reference. ${g8Met ? "Ground 8 available (3+ months owed)." : "⚠ Ground 8 not yet available — below 3 months."}`, color: C.red, fn: () => letter4(ld) },
                     ].map(l => (
                       <div key={l.stage} style={{ background: C.card, border: `1px solid ${C.border}`, borderRadius: 12, padding: "16px 18px" }}>
                         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 12 }}>
@@ -818,7 +818,7 @@ export default function ArrearsPage() {
                     ))}
                     <div style={{ padding: "12px 16px", background: "rgba(255,255,255,0.02)", border: `1px solid ${C.border}`, borderRadius: 10, marginTop: 4 }}>
                       <p style={{ fontSize: 11, color: C.ink3, lineHeight: 1.6, fontStyle: "italic" }}>
-                        These templates are for guidance. Stage 4 is a guide for completing the official Form 3 — always download the current form from gov.uk. Consider seeking legal advice before serving a Section 8 notice.
+                        These templates are for guidance. Stage 4 is a guide for completing the official Form 3A — always download the current form from gov.uk. Consider seeking legal advice before serving a Section 8 notice.
                       </p>
                     </div>
                   </div>

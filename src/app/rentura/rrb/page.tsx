@@ -121,7 +121,7 @@ const PROPERTY_CHECKS: Check[] = [
     key: "rent_increase_method",
     label: "Using Section 13 for rent increases (not contract clauses)",
     detail: "Contractual rent review clauses (e.g., 'rent increases annually by CPI') are unenforceable under the Renters' Rights Act 2025. Rent can only rise once per year via Section 13 with 2 months' notice.",
-    action: "Stop relying on contractual rent clauses. Use Section 13 Form 4 for all future increases.",
+    action: "Stop relying on contractual rent clauses. Use Section 13 Form 4A for all future increases.",
     severity: "high",
   },
   {
@@ -143,8 +143,8 @@ const PROPERTY_CHECKS: Check[] = [
 const PORTFOLIO_CHECKS: Check[] = [
   {
     key: "ombudsman",
-    label: "Ready for the PRS Database (opens 15 December 2026)",
-    detail: "The Ombudsman every landlord will have to join is not open yet — no administrator has been appointed and there is nothing to join today; mandatory membership is currently expected in 2028. The PRS Database is the register with a date: it opens 15 December 2026, West Midlands first.",
+    label: "Registered on the PRS Database, or ready to (opened 15 December 2026)",
+    detail: "The Ombudsman every landlord will have to join is not open yet — no administrator has been appointed and there is nothing to join today; mandatory membership is currently expected in 2028. The PRS Database is the register with a date: it opened 15 December 2026, West Midlands first.",
     action: "Have the property and certificate details ready for the database. Ignore anyone offering to register you with the Ombudsman today.",
     severity: "medium",
   },

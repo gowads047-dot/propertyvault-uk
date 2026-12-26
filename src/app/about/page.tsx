@@ -5,11 +5,11 @@ import { siteMetrics } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About PropertyVault UK — Our Story, Mission & Ecosystem",
   description:
-    "Free property calculators, templates and guides, plus guaranteed rent for landlords. Built because good property information was locked behind paid courses.",
+    "Free property calculators, templates and guides for UK landlords and investors. Built because good property information was locked behind paid courses.",
   alternates: { canonical: "https://www.propertyvaultuk.co.uk/about/" },
   openGraph: {
     title: "About PropertyVault UK — Our Story, Mission & Ecosystem",
-    description: "Free property calculators, templates and guides, plus guaranteed rent for landlords. Built because good property information was locked behind paid courses.",
+    description: "Free property calculators, templates and guides for UK landlords and investors. Built because good property information was locked behind paid courses.",
     type: "website",
     url: "https://www.propertyvaultuk.co.uk/about/",
     siteName: "PropertyVault UK",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "About PropertyVault UK — Our Story, Mission & Ecosystem",
-    description: "Free property calculators, templates and guides, plus guaranteed rent for landlords. Built because good property information was locked behind paid courses.",
+    description: "Free property calculators, templates and guides for UK landlords and investors. Built because good property information was locked behind paid courses.",
   },
 };
 

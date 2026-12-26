@@ -49,7 +49,7 @@ const faqs = [
   },
   {
     q: "What is the PRS Ombudsman and do I need to register?",
-    a: "The Act creates a Private Rented Sector (PRS) Ombudsman that all private landlords in England will have to join, offering tenants a free, impartial route for complaints. It is not live yet: no scheme administrator has been appointed and there is nothing to register for today. Mandatory membership is currently expected in 2028 — treat that as a planning assumption, not a date. The thing with a date is the PRS Database, which opens for registration on 15 December 2026.",
+    a: "The Act creates a Private Rented Sector (PRS) Ombudsman that all private landlords in England will have to join, offering tenants a free, impartial route for complaints. It is not live yet: no scheme administrator has been appointed and there is nothing to register for today. Mandatory membership is currently expected in 2028 — treat that as a planning assumption, not a date. The thing with a date is the PRS Database, which opened for registration on 15 December 2026.",
   },
   {
     q: "What is the new Decent Homes Standard for rentals?",
@@ -139,11 +139,11 @@ Landlords may require the tenant to obtain pet damage insurance as a condition o
 
 It is not live. No scheme administrator has been appointed, there is no register to join, and nothing is owed. Mandatory membership is currently expected in 2028; until a date is published, treat that as a planning assumption.
 
-**What has a date:** the PRS Database — a separate register of landlords and properties — opens for registration on 15 December 2026, West Midlands first. That is the one to prepare for now.
+**What has a date:** the PRS Database — a separate register of landlords and properties — opened for registration on 15 December 2026, West Midlands first. That is the one to prepare for now.
 
 **Action required:**
 - Nothing for the Ombudsman today. Do not pay anyone offering to "register" you.
-- Get the PRS Database registration ready for 15 December 2026
+- Register on the PRS Database before your region’s deadline
 - When the Ombudsman opens, give tenants its details at the start of any tenancy`,
   },
   {
@@ -312,7 +312,7 @@ export default function RentersRightsActPage() {
           </p>
           <div className="space-y-3">
             {[
-              { priority: "High", item: "Prepare for the PRS Database, which opens 15 December 2026 — the Ombudsman is not open yet" },
+              { priority: "High", item: "Prepare for the PRS Database, which opened 15 December 2026 — the Ombudsman is not open yet" },
               { priority: "Urgent", item: "Remove all Section 21 notices from AST templates immediately" },
               { priority: "Urgent", item: "Ensure all tenancies are converted to periodic — no new fixed-terms" },
               { priority: "High", item: "Update Section 8 notice templates with all new mandatory grounds" },

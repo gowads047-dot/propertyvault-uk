@@ -66,7 +66,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     title: "PRS Ombudsman & Landlord Database — Timeline and How to Prepare",
-    excerpt: "The Ombudsman is not open yet and cannot be joined; the landlord database opens 15 December 2026. What each one is, when it applies, and what to have ready.",
+    excerpt: "The Ombudsman is not open yet and cannot be joined; the landlord database opened 15 December 2026. What each one is, when it applies, and what to have ready.",
     href: "/blog/prs-ombudsman-landlord-registration",
     category: "Landlords",
     readTime: "7 min",

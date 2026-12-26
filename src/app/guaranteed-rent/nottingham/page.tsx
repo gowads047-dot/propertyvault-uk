@@ -4,11 +4,11 @@ import { FAQList } from "@/components/seo/FAQList";
 
 export const metadata: Metadata = {
   title: "Guaranteed Rent Nottingham — How It Works for Landlords",
-  description: "Guaranteed rent for landlords in Nottingham. We lease your property for 3-5 years and pay a fixed monthly rent. How the planned service works and its limits. NG postcodes.",
+  description: "Guaranteed rent for landlords in Nottingham. Coming soon: a 3-5 year lease at a fixed monthly rent. How the planned service would work and its limits. NG postcodes.",
   keywords: "guaranteed rent Nottingham, guaranteed rent scheme Nottingham, landlord guaranteed rent NG postcode, lease my property Nottingham",
   openGraph: {
     title: "Guaranteed Rent Nottingham | PropertyVault UK",
-    description: "Lease your Nottingham property for 3-5 years — guaranteed rent every month, no voids, no management.",
+    description: "Coming soon in Nottingham: a 3-5 year lease at a fixed monthly rent. How it would work and its limits.",
     type: "website",
     url: "https://www.propertyvaultuk.co.uk/guaranteed-rent/nottingham/",
     siteName: "PropertyVault UK",
@@ -21,7 +21,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Service",
   name: "Guaranteed Rent Nottingham",
-  description: "Guaranteed rent for landlords in Nottingham. We lease your property for 3-5 years with guaranteed monthly income. How the planned service works and its limits.",
+  description: "Guaranteed rent for landlords in Nottingham. Coming soon: a 3-5 year lease at a fixed monthly rent. How the planned service would work and its limits.",
   url: "https://www.propertyvaultuk.co.uk/guaranteed-rent/nottingham/",
   provider: {
     "@type": "Organization",

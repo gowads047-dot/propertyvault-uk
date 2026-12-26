@@ -48,7 +48,7 @@ const items = [
   {
     date: "15 December 2026",
     title: "The landlord database opens for registration",
-    excerpt: "England's private rented sector database opens on 15 December 2026, West Midlands first, with a registration deadline of 14 March 2027. What it asks for, what it costs, and the penalties.",
+    excerpt: "England's private rented sector database opened on 15 December 2026, West Midlands first, with a registration deadline of 14 March 2027. What it asks for, what it costs, and the penalties.",
     href: "/landlords/prs-database",
     cta: "What to have ready",
   },

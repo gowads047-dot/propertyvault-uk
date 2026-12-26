@@ -28,10 +28,10 @@ export const metadata: Metadata = {
 };
 
 const faqs = [
-  { q: "How do I legally increase rent in the UK?", a: "You must use a Section 13 notice (Form 4) to propose a rent increase. Under the Renters' Rights Act 2025, you must give at least 2 months' written notice, you can only increase rent once per 12 months, and the tenant can challenge the increase at the First-tier Tribunal if they believe it is above market rate." },
+  { q: "How do I legally increase rent in the UK?", a: "You must use a Section 13 notice (Form 4A) to propose a rent increase. Under the Renters' Rights Act 2025, you must give at least 2 months' written notice, you can only increase rent once per 12 months, and the tenant can challenge the increase at the First-tier Tribunal if they believe it is above market rate." },
   { q: "How much can I increase rent in the UK?", a: "There is no statutory cap on how much you can increase rent, but it must be in line with 'the open market rent' or the tenant can challenge it at tribunal. In practice, most landlords limit increases to CPI or 5% to avoid disputes. The Renters' Rights Act 2025 strengthened tenant rights to challenge above-market increases — any contractual rent review clause in the tenancy agreement is now void." },
-  { q: "What notice do I need to give for a rent increase?", a: "You must use the official Section 13 notice (Form 4) available from GOV.UK. Under the Renters' Rights Act 2025, you must give at least 2 months' written notice. The increase cannot take effect less than a year after the tenancy started or less than a year after the last increase." },
-  { q: "Can a tenant refuse a rent increase?", a: "Yes — a tenant can refer a Section 13 notice to the First-tier Tribunal (Property Chamber) within the notice period. The tribunal will determine the market rent, which could be the same as, higher than, or lower than the proposed increase. Until the tribunal decides, the old rent continues to be payable." },
+  { q: "What notice do I need to give for a rent increase?", a: "You must use the official Section 13 notice (Form 4A) available from GOV.UK. Under the Renters' Rights Act 2025, you must give at least 2 months' written notice. The increase cannot take effect less than a year after the tenancy started or less than a year after the last increase." },
+  { q: "Can a tenant refuse a rent increase?", a: "Yes — a tenant can refer a Section 13 notice to the First-tier Tribunal (Property Chamber) within the notice period. The tribunal will determine the market rent, which cannot be more than you proposed. Until the tribunal decides, the old rent continues to be payable." },
   { q: "Can I include a rent review clause in an AST?", a: "No — under the Renters' Rights Act 2025 (in force), any contractual rent review clause in a tenancy agreement is void. The Section 13 notice process is the only lawful way to increase rent on a periodic tenancy. Informal agreements or contractual clauses have no legal force." },
 ];
 
@@ -58,8 +58,8 @@ export default function RentIncreasePage() {
 
           <div className="mt-10 pt-8 border-t border-navy-200 space-y-4 max-w-3xl text-sm text-navy-600">
             <h2 className="text-xl font-bold text-navy-800">How to Increase Rent Legally in the UK</h2>
-            <p>Under the Renters' Rights Act 2025 (in force), a rent increase must be proposed using a Section 13 notice (Form 4). This form is available free from GOV.UK. You must give at least 2 months' written notice, you can only raise rent once per 12 months, and any contractual rent review clause in the tenancy is void — the Section 13 process is mandatory.</p>
-            <p>Keeping increases in line with CPI or local market evidence is the safest approach — it minimises the risk of a tribunal challenge. If a tenant refers your notice to the First-tier Tribunal, the tribunal will set a market rent that applies from the date of your original notice.</p>
+            <p>Under the Renters' Rights Act 2025 (in force), a rent increase must be proposed using a Section 13 notice (Form 4A). This form is available free from GOV.UK. You must give at least 2 months' written notice, you can only raise rent once per 12 months, and any contractual rent review clause in the tenancy is void — the Section 13 process is mandatory.</p>
+            <p>Keeping increases in line with CPI or local market evidence is the safest approach — it minimises the risk of a tribunal challenge. If a tenant refers your notice to the First-tier Tribunal, any new rent applies from the date of its decision, not from your notice.</p>
             <p>The Renters' Rights Act 2025 strengthened tenant rights to challenge above-market increases. A well-evidenced, market-rate increase is essential for landlords looking to avoid disputes.</p>
           </div>
 

@@ -45,26 +45,26 @@ const breadcrumbSchema = {
 };
 
 const guaranteedRentFaqs = [
-  { q: "How much rent will I receive with guaranteed rent?", a: "Typically 80-90% of market rent. You pay no agent fee, carry no void risk and we cover day-to-day repairs and the compliance certificates, so the gap narrows once those are counted. Against a letting agent that usually leaves you ahead; against managing it yourself the two land close together, and what you gain is certainty rather than income. The worked example above shows both, with every assumption listed." },
-  { q: "Is this the same as rent-to-rent?", a: "Structurally, yes — and you should hear that from us rather than find it out. We take a lease on your property for three to five years, pay you a fixed rent whether it is occupied or not, and place the occupier ourselves. The Property Redress Scheme describes guaranteed rent and rent-to-rent as the same arrangement, and this site's own guide to rent-to-rent defines the model in the same terms we use here: a three-to-five-year lease at 10-20% below market rent. What differs between operators is not the structure, it is who is doing it and what the lease says. That is why our lease terms are on the table before you commit to anything, why we tell you to get your mortgage lender's answer in writing first, and why we say plainly that we are a private company rather than a council or a housing association." },
-  { q: "Do I still own my property with guaranteed rent?", a: "Yes — you retain 100% ownership. We lease the property from you under a formal agreement, similar to a commercial tenant. You can sell at any time, subject to the lease terms." },
+  { q: "How much rent would I receive with guaranteed rent?", a: "We expect 80-90% of market rent. You would pay no agent fee and carry no void risk while the lease is paid, and we would cover day-to-day repairs and the compliance certificates, so the gap narrows once those are counted. Against a letting agent that usually leaves you ahead; against managing it yourself the two land close together, and what you gain is certainty rather than income. The worked example above shows both, with every assumption listed." },
+  { q: "Is this the same as rent-to-rent?", a: "Structurally, yes — and you should hear that from us rather than find it out. We would take a lease on your property for three to five years, pay you a fixed rent whether it is occupied or not, and place the occupier ourselves. The Property Redress Scheme describes guaranteed rent and rent-to-rent as the same arrangement, and this site's own guide to rent-to-rent defines the model in the same terms we use here: a three-to-five-year lease at 10-20% below market rent. What differs between operators is not the structure, it is who is doing it and what the lease says. That is why our lease terms are on the table before you commit to anything, why we tell you to get your mortgage lender's answer in writing first, and why we say plainly that we are a private company rather than a council or a housing association." },
+  { q: "Do I still own my property with guaranteed rent?", a: "Yes — you retain 100% ownership. We would lease the property from you under a formal agreement, similar to a commercial tenant. Selling during the lease would be subject to its terms." },
   { q: "What types of property qualify for guaranteed rent?", a: "Most residential properties qualify — houses, flats, bungalows, and HMOs from 1 bedroom upwards. The property must meet basic habitability and safety standards." },
-  { q: "Who are the tenants in a guaranteed rent scheme?", a: "We would find, reference and manage the tenants. You have no direct contact with them — we handle referencing, day-to-day management, maintenance and any issues that arise for the length of the lease." },
-  { q: "What about repairs and maintenance with guaranteed rent?", a: "We handle the day-to-day at our cost for the length of the lease — tenant-reported repairs, general wear and tear and routine maintenance. As the owner you remain responsible for the building structure, buildings insurance, the boiler and any major electrical work. We arrange and coordinate that work and notify you in advance, but the cost sits with you." },
+  { q: "Who are the tenants in a guaranteed rent scheme?", a: "We would find, reference and manage the tenants. You would have no direct contact with them — we would handle referencing, day-to-day management, maintenance and any issues that arise for the length of the lease." },
+  { q: "What about repairs and maintenance with guaranteed rent?", a: "We would handle the day-to-day at our cost for the length of the lease — tenant-reported repairs, general wear and tear and routine maintenance. As the owner you would remain responsible for the building structure, buildings insurance, the boiler and any major electrical work. We would arrange that work and tell you in advance, but the cost would be yours." },
   { q: "How long is a guaranteed rent lease?", a: "Typically 3-5 years. Longer leases provide greater income security and may attract a higher guaranteed rent amount." },
   { q: "How quickly can guaranteed rent start?", a: "We are not taking on properties yet, so we cannot give a date. Register your interest and we will tell you when we start." },
-  { q: "What areas do you cover for guaranteed rent?", a: "We plan to start in Birmingham, Nottingham, Derby, Leicester, Coventry, and Sheffield — and the surrounding areas within approximately 30 minutes of each city centre." },
+  { q: "What areas will you cover for guaranteed rent?", a: "We plan to start in Birmingham, Nottingham, Derby, Leicester, Coventry, and Sheffield — and the surrounding areas within approximately 30 minutes of each city centre." },
   { q: "Is guaranteed rent better than using a letting agent?", a: "On the worked example above it is about £1,326 a year better, because you are not paying the 8-12% management fee on top of the voids, maintenance and compliance every landlord carries. Whether that holds for your property depends on your own numbers — a property that never sits empty and rarely needs work narrows the gap considerably." },
-  { q: "What happens at the end of a guaranteed rent lease?", a: "Your property is returned in the condition it was at the start of the lease (fair wear and tear excepted). You can then renew the lease with us, let privately, or sell." },
+  { q: "What happens at the end of a guaranteed rent lease?", a: "Your property would be returned in the condition it was at the start of the lease (fair wear and tear excepted). You could then renew the lease with us, let privately, or sell." },
 ];
 
 export const metadata: Metadata = {
   title: "Guaranteed Rent for Landlords | PropertyVault UK",
-  description: "Guaranteed rent for Midlands landlords: a how a 3-5 year lease at a fixed rent works, and its limits. Planned for Birmingham, Nottingham, Derby, Leicester, Coventry, Sheffield.",
+  description: "Guaranteed rent for Midlands landlords: how a 3-5 year lease at a fixed rent works, and its limits. Planned for Birmingham, Nottingham, Derby, Leicester, Coventry, Sheffield.",
   alternates: { canonical: "https://www.propertyvaultuk.co.uk/guaranteed-rent/" },
   openGraph: {
     title: "Guaranteed Rent for Landlords | PropertyVault UK",
-    description: "No voids, no management, guaranteed income for 3–5 years. We pay you every month whether the property is occupied or not.",
+    description: "Coming soon: a 3–5 year lease at a fixed monthly rent. How it would work, and its limits.",
     type: "website",
     url: "https://www.propertyvaultuk.co.uk/guaranteed-rent/",
     siteName: "PropertyVault UK",
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Guaranteed Rent for Landlords | PropertyVault UK",
-    description: "No voids, no management, guaranteed income for 3–5 years across Birmingham, Nottingham, Derby, Leicester, Coventry and Sheffield.",
+    description: "Coming soon: a 3–5 year lease at a fixed monthly rent in Birmingham, Nottingham, Derby, Leicester, Coventry and Sheffield.",
   },
 };
 
@@ -99,7 +99,7 @@ export default function GuaranteedRentPage() {
               <span className="block text-gradient-gold">Guaranteed.</span>
             </h1>
             <p className="text-xl text-navy-200 mb-4 max-w-2xl mx-auto">
-              How it will work: we lease your property for 3-5 years, pay you a fixed rent each month and manage the tenants.
+              How it will work: we would lease your property for 3-5 years, pay you a fixed rent each month and manage the tenants.
             </p>
             <p className="text-gold-400 font-bold text-lg mb-8">
               The rent is due to you even if the property is empty.
@@ -145,8 +145,8 @@ export default function GuaranteedRentPage() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {[
               { title: "Guaranteed Monthly Rent", desc: "A fixed amount, due on the same date each month, whether the property is occupied or not." },
-              { title: "No Void Periods For You", desc: "Your rent is paid on the same date each month for the length of the lease, whether or not the property is occupied." },
-              { title: "Day-to-day Management", desc: "We find and manage tenants, do routine repairs and arrange safety checks. Structure, boiler and major electrics stay with you." },
+              { title: "No Void Periods For You", desc: "Your rent would be due on the same date each month for the length of the lease, whether or not the property is occupied." },
+              { title: "Day-to-day Management", desc: "We would find and manage tenants, do routine repairs and arrange safety checks. Structure, boiler and major electrics stay with you." },
               { title: "No Agent Fees", desc: "No tenant-find fees. No management percentage. No renewal charges. You keep the owner costs listed at the top of this page." },
               { title: "3-5 Year Lease", desc: "Long-term security. One agreement. Guaranteed income for years, not months." },
               { title: "Regular Inspections", desc: "We inspect during the lease and return the property in the condition it started in, except for fair wear and tear." },

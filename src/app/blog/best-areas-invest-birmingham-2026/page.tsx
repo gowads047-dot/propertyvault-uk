@@ -125,8 +125,8 @@ export default function BestAreasBirmingham2026Article() {
           <p>Here is our 2026 breakdown of where to buy, what to expect, and which strategy fits each area.</p>
 
           <div className="not-prose bg-gold-50 border border-gold-200 rounded-xl p-4 text-sm text-gold-900">
-            <p className="font-bold mb-1">PropertyVault covers Birmingham with guaranteed rent</p>
-            <p>We manage properties across the areas below on 3–5 year guaranteed rent agreements. If you are considering investing in Birmingham, <Link href="/guaranteed-rent/birmingham" className="underline font-semibold">see what we offer Birmingham landlords →</Link></p>
+            <p className="font-bold mb-1">Guaranteed rent in Birmingham: coming soon</p>
+            <p>We are planning a guaranteed rent service here. It has not started and we are not taking on properties yet. <Link href="/guaranteed-rent/birmingham" className="underline font-semibold">How it would work in Birmingham →</Link></p>
           </div>
 
           <h2 className="text-xl font-bold text-navy-800 mt-8" style={{ fontFamily: "var(--font-family-heading)" }}>Birmingham Property Investment Overview</h2>

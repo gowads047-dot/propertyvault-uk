@@ -4,11 +4,11 @@ import { FAQList } from "@/components/seo/FAQList";
 
 export const metadata: Metadata = {
   title: "Guaranteed Rent Coventry — How It Works for Landlords",
-  description: "Guaranteed rent for landlords in Coventry. We lease your property for 3-5 years and pay a fixed monthly rent. How the planned service works and its limits. CV postcodes.",
+  description: "Guaranteed rent for landlords in Coventry. Coming soon: a 3-5 year lease at a fixed monthly rent. How the planned service would work and its limits. CV postcodes.",
   keywords: "guaranteed rent Coventry, guaranteed rent scheme Coventry, landlord guaranteed rent CV postcode, lease my property Coventry",
   openGraph: {
     title: "Guaranteed Rent Coventry | PropertyVault UK",
-    description: "Lease your Coventry property for 3-5 years — guaranteed rent every month, no voids, no management.",
+    description: "Coming soon in Coventry: a 3-5 year lease at a fixed monthly rent. How it would work and its limits.",
     type: "website",
     url: "https://www.propertyvaultuk.co.uk/guaranteed-rent/coventry/",
     siteName: "PropertyVault UK",
@@ -21,7 +21,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Service",
   name: "Guaranteed Rent Coventry",
-  description: "Guaranteed rent for landlords in Coventry. We lease your property for 3-5 years with guaranteed monthly income. How the planned service works and its limits.",
+  description: "Guaranteed rent for landlords in Coventry. Coming soon: a 3-5 year lease at a fixed monthly rent. How the planned service would work and its limits.",
   url: "https://www.propertyvaultuk.co.uk/guaranteed-rent/coventry/",
   provider: {
     "@type": "Organization",

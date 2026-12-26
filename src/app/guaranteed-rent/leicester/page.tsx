@@ -4,11 +4,11 @@ import { FAQList } from "@/components/seo/FAQList";
 
 export const metadata: Metadata = {
   title: "Guaranteed Rent Leicester — How It Works for Landlords",
-  description: "Guaranteed rent for landlords in Leicester. We lease your property for 3-5 years and pay a fixed monthly rent. How the planned service works and its limits. LE postcodes.",
+  description: "Guaranteed rent for landlords in Leicester. Coming soon: a 3-5 year lease at a fixed monthly rent. How the planned service would work and its limits. LE postcodes.",
   keywords: "guaranteed rent Leicester, guaranteed rent scheme Leicester, landlord guaranteed rent LE postcode, lease my property Leicester",
   openGraph: {
     title: "Guaranteed Rent Leicester | PropertyVault UK",
-    description: "Lease your Leicester property for 3-5 years — guaranteed rent every month, no voids, no management.",
+    description: "Coming soon in Leicester: a 3-5 year lease at a fixed monthly rent. How it would work and its limits.",
     type: "website",
     url: "https://www.propertyvaultuk.co.uk/guaranteed-rent/leicester/",
     siteName: "PropertyVault UK",
@@ -21,7 +21,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Service",
   name: "Guaranteed Rent Leicester",
-  description: "Guaranteed rent for landlords in Leicester. We lease your property for 3-5 years with guaranteed monthly income. How the planned service works and its limits.",
+  description: "Guaranteed rent for landlords in Leicester. Coming soon: a 3-5 year lease at a fixed monthly rent. How the planned service would work and its limits.",
   url: "https://www.propertyvaultuk.co.uk/guaranteed-rent/leicester/",
   provider: {
     "@type": "Organization",

@@ -10,7 +10,7 @@ export function RentIncreaseCalculator() {
   const [increasePercent, setIncreasePercent] = useState(5);
   const [increaseFixed, setIncreaseFixed] = useState(50);
   const [monthsUntilIncrease, setMonthsUntilIncrease] = useState(0);
-  const [noticeWeeks, setNoticeWeeks] = useState(2);
+  const [noticeMonths, setNoticeMonths] = useState(2);
 
   const results = useMemo(() => {
     const newRent = increaseType === "percent"
@@ -19,12 +19,11 @@ export function RentIncreaseCalculator() {
     const increase = newRent - currentRent;
     const annualExtra = increase * 12;
     const yieldIncrease5yr = annualExtra * 5;
-    const noticeDays = noticeWeeks * 7;
-    const validS13 = noticeWeeks >= 2;
+    const validS13 = noticeMonths >= 2;
     const cpiBased = currentRent * 0.039; // approx CPI reference 3.9%
     const marketBased = currentRent * 0.05;
-    return { newRent, increase, annualExtra, yieldIncrease5yr, validS13, noticeDays, cpiBased, marketBased };
-  }, [currentRent, increaseType, increasePercent, increaseFixed, noticeWeeks]);
+    return { newRent, increase, annualExtra, yieldIncrease5yr, validS13, cpiBased, marketBased };
+  }, [currentRent, increaseType, increasePercent, increaseFixed, noticeMonths]);
 
   const fmt = (n: number) => new Intl.NumberFormat("en-GB", { style: "currency", currency: "GBP", maximumFractionDigits: 0 }).format(n);
 
@@ -66,13 +65,13 @@ export function RentIncreaseCalculator() {
         <h2 className="font-bold text-navy-800 border-b border-navy-100 pb-2 pt-2">Section 13 Notice</h2>
         <div>
           <label className="block text-sm font-semibold text-navy-700 mb-1">Notice period you plan to give</label>
-          <input aria-label="Notice period you plan to give" type="range" min={1} max={8} step={1} value={noticeWeeks} onChange={e => setNoticeWeeks(nonNegative(e.target.value))} className="w-full accent-gold-500" />
-          <p className="text-center font-bold text-navy-800">{noticeWeeks} week{noticeWeeks !== 1 ? "s" : ""} ({results.noticeDays} days)</p>
+          <input aria-label="Notice period you plan to give" type="range" min={1} max={6} step={1} value={noticeMonths} onChange={e => setNoticeMonths(nonNegative(e.target.value))} className="w-full accent-gold-500" />
+          <p className="text-center font-bold text-navy-800">{noticeMonths} month{noticeMonths !== 1 ? "s" : ""}</p>
         </div>
         <div className={`rounded-xl px-4 py-3 text-sm font-semibold ${results.validS13 ? "bg-green-50 text-green-700 border border-green-200" : "bg-red-50 text-red-700 border border-red-200"}`}>
           {results.validS13
-            ? "✓ Meets minimum 2-week Section 13 notice requirement"
-            : "✗ Section 13 requires at least 2 weeks' notice — increase your notice period"}
+            ? "✓ Meets the 2-month minimum for a Section 13 notice in England"
+            : "✗ Section 13 needs at least 2 months' notice in England"}
         </div>
       </div>
 
@@ -106,10 +105,10 @@ export function RentIncreaseCalculator() {
 
         <div className="bg-white rounded-xl border border-navy-100 p-5 space-y-2 text-sm">
           <p className="font-bold text-navy-800 mb-3">Section 13 rent increase process</p>
-          <div className="flex gap-3 items-start"><span className="w-5 h-5 rounded-full bg-navy-800 text-white text-xs flex items-center justify-center flex-shrink-0 mt-0.5">1</span><p className="text-navy-600">Use official Form 4 (Section 13) to propose the increase in writing</p></div>
-          <div className="flex gap-3 items-start"><span className="w-5 h-5 rounded-full bg-navy-800 text-white text-xs flex items-center justify-center flex-shrink-0 mt-0.5">2</span><p className="text-navy-600">Give at least 2 weeks' notice (not mid-tenancy — only once per year)</p></div>
+          <div className="flex gap-3 items-start"><span className="w-5 h-5 rounded-full bg-navy-800 text-white text-xs flex items-center justify-center flex-shrink-0 mt-0.5">1</span><p className="text-navy-600">Use official Form 4A (Section 13) to propose the increase in writing</p></div>
+          <div className="flex gap-3 items-start"><span className="w-5 h-5 rounded-full bg-navy-800 text-white text-xs flex items-center justify-center flex-shrink-0 mt-0.5">2</span><p className="text-navy-600">Give at least 2 months' notice, and raise the rent no more than once a year</p></div>
           <div className="flex gap-3 items-start"><span className="w-5 h-5 rounded-full bg-navy-800 text-white text-xs flex items-center justify-center flex-shrink-0 mt-0.5">3</span><p className="text-navy-600">Tenant can challenge by applying to First-tier Tribunal within the notice period</p></div>
-          <div className="flex gap-3 items-start"><span className="w-5 h-5 rounded-full bg-navy-800 text-white text-xs flex items-center justify-center flex-shrink-0 mt-0.5">4</span><p className="text-navy-600">Tribunal will set market rate — keep your increase reasonable to avoid challenge</p></div>
+          <div className="flex gap-3 items-start"><span className="w-5 h-5 rounded-full bg-navy-800 text-white text-xs flex items-center justify-center flex-shrink-0 mt-0.5">4</span><p className="text-navy-600">The tribunal can set a lower rent, but not more than you asked for. It applies from the decision, not your notice date</p></div>
         </div>
 
         <div className="flex flex-wrap gap-3">

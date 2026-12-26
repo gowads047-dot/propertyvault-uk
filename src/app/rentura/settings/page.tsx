@@ -236,7 +236,7 @@ export default function RenturaSettings() {
                 </div>
               </div>
               <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
-                {(!sub || sub.status !== "active") ? (
+                {(!sub || !["active", "trialing", "past_due"].includes(sub.status)) ? (
                   <button onClick={openCheckout} style={{ background: C.gold, color: "#0f1b36", fontWeight: 800, fontSize: 13, padding: "10px 22px", borderRadius: 8, border: "none", cursor: "pointer" }}>
                     Subscribe now — £9.99/mo →
                   </button>
@@ -251,7 +251,7 @@ export default function RenturaSettings() {
               </div>
               <div style={{ background: "rgba(239,68,68,0.06)", border: "1px solid rgba(239,68,68,0.2)", borderRadius: 12, padding: "16px 20px" }}>
                 <p style={{ fontSize: 13, fontWeight: 700, color: C.red, marginBottom: 4 }}>Cancel subscription</p>
-                <p style={{ fontSize: 12, color: C.ink2, marginBottom: 12 }}>You'll keep access until the end of your billing period. Your data will be retained for 30 days.</p>
+                <p style={{ fontSize: 12, color: C.ink2, marginBottom: 12 }}>You'll keep access until the end of your billing period. You can view your records for 30 days after that. To have them deleted, use the delete account option or email us.</p>
                 <button onClick={openPortal} style={{ background: "transparent", color: C.red, fontWeight: 700, fontSize: 12, padding: "7px 14px", borderRadius: 7, border: `1px solid rgba(239,68,68,0.3)`, cursor: "pointer" }}>
                   Cancel via billing portal
                 </button>

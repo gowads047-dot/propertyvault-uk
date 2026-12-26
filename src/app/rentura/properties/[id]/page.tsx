@@ -335,9 +335,9 @@ export default function PropertyPassport() {
     }
   }
 
-  // ── Section 21 readiness ──────────────────────────────────────────────────────
+  // ── Certificates and deposit check ───────────────────────────────────────────
 
-  function getSection21Checks() {
+  function getRecordChecks() {
     const currentTenantLocal = tenants.find(t => t.is_current);
     const gasCert = compliance.find(c => c.certificate_type === "gas_safety");
     const epc = compliance.find(c => c.certificate_type === "epc");
@@ -349,12 +349,11 @@ export default function PropertyPassport() {
     const depositProtected = !!currentTenantLocal?.deposit_scheme;
 
     return [
-      { label: "Gas Safety Certificate", pass: !!gasValid, detail: gasValid ? `Valid · expires ${epc?.expiry_date ?? "?"}` : (gasCert ? "Certificate expired" : "Not recorded"), required: true, fixTab: "compliance" as Tab },
+      { label: "Gas Safety Certificate", pass: !!gasValid, detail: gasValid ? `Valid · expires ${gasCert?.expiry_date ?? "?"}` : (gasCert ? "Certificate expired" : "Not recorded"), required: true, fixTab: "compliance" as Tab },
       { label: "EPC (min E rating)", pass: !!epcValid, detail: epcValid ? "Recorded and valid" : (epc ? "Certificate expired" : "Not recorded"), required: true, fixTab: "compliance" as Tab },
       { label: "EICR", pass: !!eicrValid, detail: eicrValid ? "Recorded and valid" : (eicr ? "Certificate expired" : "Not recorded"), required: true, fixTab: "compliance" as Tab },
       { label: "Deposit protected", pass: depositProtected, detail: depositProtected ? `Scheme: ${currentTenantLocal?.deposit_scheme}` : "No deposit scheme recorded", required: true, fixTab: "tenants" as Tab },
-      { label: "Prescribed Information served", pass: null, detail: "Confirm manually — must be served same day deposit received", required: true, fixTab: null },
-      { label: "How to Rent guide served", pass: null, detail: "Confirm manually — must be current version at start of tenancy", required: true, fixTab: null },
+      { label: "Prescribed Information served", pass: null, detail: "Confirm manually — must be given within 30 days of receiving the deposit", required: true, fixTab: null },
       { label: "No improvement notice", pass: null, detail: "Confirm no outstanding improvement notices from council", required: true, fixTab: null },
     ];
   }
@@ -838,17 +837,17 @@ export default function PropertyPassport() {
         {/* ── COMPLIANCE ── */}
         {tab === "compliance" && (
           <div>
-            {/* Section 21 readiness check */}
+            {/* Certificates and deposit check */}
             <div style={{ background: "white", borderRadius: 14, padding: "20px 22px", border: `1px solid ${BORDER}`, marginBottom: 20 }}>
               <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 16 }}>
                 <div style={{ width: 32, height: 32, background: "#0f1728", borderRadius: 8, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 14 }}>⚖️</div>
                 <div>
-                  <p style={{ fontSize: 14, fontWeight: 900, letterSpacing: "-0.01em" }}>Section 21 Readiness Check</p>
-                  <p style={{ fontSize: 12, color: INK2 }}>Can you legally serve a Section 21 notice right now?</p>
+                  <p style={{ fontSize: 14, fontWeight: 900, letterSpacing: "-0.01em" }}>Certificates and deposit check</p>
+                  <p style={{ fontSize: 12, color: INK2 }}>Records to have in order. Section 21 notices ended on 1 May 2026.</p>
                 </div>
               </div>
               {(() => {
-                const checks = getSection21Checks();
+                const checks = getRecordChecks();
                 const failCount = checks.filter(c => c.pass === false).length;
                 const unknownCount = checks.filter(c => c.pass === null).length;
                 const allPass = failCount === 0 && unknownCount === 0;
@@ -856,7 +855,7 @@ export default function PropertyPassport() {
                   <>
                     <div style={{ marginBottom: 14, padding: "10px 14px", borderRadius: 8, background: failCount > 0 ? "rgba(220,38,38,0.06)" : allPass ? "rgba(22,163,74,0.06)" : "rgba(217,119,6,0.06)", border: `1px solid ${failCount > 0 ? "rgba(220,38,38,0.2)" : allPass ? "rgba(22,163,74,0.2)" : "rgba(217,119,6,0.2)"}` }}>
                       <p style={{ fontSize: 13, fontWeight: 800, color: failCount > 0 ? "#dc2626" : allPass ? "#15803d" : "#d97706" }}>
-                        {failCount > 0 ? `${failCount} issue${failCount > 1 ? "s" : ""} must be resolved before serving` : allPass ? "Ready to serve Section 21" : `${unknownCount} item${unknownCount > 1 ? "s" : ""} need manual confirmation`}
+                        {failCount > 0 ? `${failCount} issue${failCount > 1 ? "s" : ""} to fix` : allPass ? "All recorded" : `${unknownCount} item${unknownCount > 1 ? "s" : ""} need manual confirmation`}
                       </p>
                     </div>
                     <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
