@@ -53,7 +53,7 @@ export function CookiePreferences() {
 
   return (
     <div className="rounded-xl border border-navy-200 bg-navy-50 p-5 not-prose">
-      <h3 className="text-lg font-bold text-navy-800 mb-1">Cookie settings</h3>
+      <p className="text-lg font-bold text-navy-800 mb-1">Cookie settings</p>
       <p role="status" className="text-sm text-navy-600 mb-4">
         {current}
         {saved && <span className="text-gold-700 font-semibold"> Saved.</span>}

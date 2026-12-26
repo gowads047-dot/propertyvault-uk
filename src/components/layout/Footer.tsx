@@ -1,5 +1,6 @@
 import Link from "@/components/ui/Link";
 import { AREA_CITIES, areaSlug } from "@/lib/areas";
+import { BUSINESS, OWNER_ADDRESS, OWNER_NAME } from "@/lib/business";
 
 /**
  * The footer sits on all 225 pages, so what it omits is omitted site-wide.
@@ -55,6 +56,8 @@ const sections = [
     { href: "/complaints", label: "Complaints" },
     { href: "/accessibility", label: "Accessibility" },
     { href: "/privacy", label: "Privacy" },
+    { href: "/cookies", label: "Cookies" },
+    { href: "/refunds", label: "Cancellation & Refunds" },
     { href: "/terms", label: "Terms" },
     { href: "/disclaimer", label: "Disclaimer" },
   ]},
@@ -110,7 +113,10 @@ export function Footer() {
 
       <div className="border-t border-navy-100/50">
         <div className="container-max px-4 py-4 flex flex-col md:flex-row justify-between items-center gap-2 text-xs text-navy-400">
-          <span>&copy; {new Date().getFullYear()} PropertyVault UK</span>
+          <span>
+            &copy; {new Date().getFullYear()} PropertyVault UK, a trading name of {OWNER_NAME}, {OWNER_ADDRESS}.
+            {BUSINESS.companyDetails && ` ${BUSINESS.companyDetails}.`}
+          </span>
           <span>Educational content only. Not financial, legal, or tax advice.</span>
         </div>
       </div>

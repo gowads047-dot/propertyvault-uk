@@ -21,7 +21,7 @@ export default function ComplaintsPage() {
       <section className="gradient-navy py-12 md:py-16">
         <div className="container-max px-4">
           <h1 className="text-3xl md:text-4xl font-bold text-white mb-2">Complaints Policy</h1>
-          <p className="text-navy-200 text-sm">Last updated: June 2026</p>
+          <p className="text-navy-200 text-sm">Last updated: 26 December 2026</p>
         </div>
       </section>
 
@@ -58,9 +58,9 @@ export default function ComplaintsPage() {
 
           <div>
             <h2 className="text-xl font-bold text-navy-800 mb-3">If You Are Not Satisfied</h2>
-            <p>If you are not satisfied with our response, you can escalate your complaint by writing to our senior management at info@propertyvaultuk.co.uk. We will review the complaint again independently and respond within 10 working days.</p>
-            <p className="mt-2">For complaints about data protection, you can contact the Information Commissioner&apos;s Office (ICO) at ico.org.uk.</p>
-            <p className="mt-2">For complaints about content accuracy, you may also contact the Advertising Standards Authority (ASA) at asa.org.uk if you believe any content constitutes misleading advertising.</p>
+            <p>If you are not satisfied with our response, reply and tell us why. We will look at it again and answer within 10 working days. We are a small business, so the same person may look at it twice. You can also get free advice from Citizens Advice (citizensadvice.org.uk) or take the matter to court.</p>
+            <p className="mt-2"><strong>How we use your personal data:</strong> email us with &ldquo;Data complaint&rdquo; in the subject line. We will acknowledge it within 30 days, look into it without undue delay and tell you the outcome. You can also complain to the Information Commissioner&apos;s Office (ICO) at ico.org.uk.</p>
+            <p className="mt-2">For complaints about our advertising, you can contact the Advertising Standards Authority (ASA) at asa.org.uk if you believe any content constitutes misleading advertising.</p>
           </div>
 
           <div>

@@ -1,4 +1,10 @@
 import type { NextConfig } from "next";
+import { missingBusinessDetails } from "./src/lib/business";
+
+// The live site must name who runs it. Previews still build.
+if (process.env.VERCEL_ENV === "production" && missingBusinessDetails().length) {
+  throw new Error(`Fill in src/lib/business.ts before going live: ${missingBusinessDetails().join(", ")}`);
+}
 
 const nextConfig: NextConfig = {
   trailingSlash: true,
