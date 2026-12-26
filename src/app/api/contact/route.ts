@@ -28,9 +28,9 @@ const SOURCES = ["contact", "guaranteed-rent", "list-property", "makan-wanted"] 
 type Source = (typeof SOURCES)[number];
 
 /** Fields that are handled explicitly; everything else becomes `details`. */
-// marketing_consent is the visitor's cookie choice at the moment they
-// pressed Send, carried so the server can tell Meta only about a visitor
-// who accepted; it is a signal about the request, not a detail of the enquiry.
+// marketing_consent is a signal about the request, not a detail of the enquiry.
+// No form sends it: the banner asks about analytics, not advertising, so the
+// Meta call below stays off until a visitor can be asked that separately.
 const KNOWN = new Set(["name", "email", "subject", "message", "source", "_honey", "marketing_consent", TURNSTILE_FIELD]);
 
 const SOURCE_LABEL: Record<Source, string> = {

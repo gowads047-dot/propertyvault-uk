@@ -5,8 +5,7 @@ import { SiteHeader, SiteFooter } from "@/components/layout/SiteChrome";
 import { CookieConsent } from "@/components/legal/CookieConsent";
 import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { NewsletterPopup } from "@/components/layout/NewsletterPopup";
-import { Analytics } from "@vercel/analytics/next";
-import { SpeedInsights } from "@vercel/speed-insights/next";
+import { VisitCounts } from "@/components/layout/VisitCounts";
 import { AnalyticsLoader } from "@/components/layout/AnalyticsLoader";
 import { AttributionCapture } from "@/components/layout/AttributionCapture";
 import { ErrorBeacon } from "@/components/layout/ErrorBeacon";
@@ -280,7 +279,7 @@ export default function RootLayout({
             __html:
               "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}" +
               "gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});" +
-              "try{if(localStorage.getItem('cookie_consent')==='all'){gtag('consent','update',{analytics_storage:'granted',ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted'});}}catch(e){}",
+              "try{if(localStorage.getItem('cookie_consent')==='all'){gtag('consent','update',{analytics_storage:'granted'});}}catch(e){}",
           }}
         />
       </head>
@@ -297,7 +296,7 @@ export default function RootLayout({
 
         So everything starts denied. A returning visitor who accepted is
         re-granted here from their stored choice; a new one is granted only
-        when they press Accept All, via CookieConsent. wait_for_update gives
+        when they press Allow analytics, via CookieConsent. wait_for_update gives
         that click a moment to land before gtag gives up on it.
 
         A plain inline <script> in <head>, not next/script with
@@ -321,11 +320,7 @@ export default function RootLayout({
         <CookieConsent />
         <WhatsAppButton />
         <NewsletterPopup />
-        <Analytics />
-        {/* Field Core Web Vitals — INP above all, which no lab run can give.
-            Same-origin script, reports to vitals.vercel-insights.com (in the
-            CSP), no cookies, no identifiers. */}
-        <SpeedInsights />
+        <VisitCounts />
         <AnalyticsLoader />
         <AttributionCapture />
         <ErrorBeacon />

@@ -1,3 +1,5 @@
+import { storedConsent } from "./consent";
+
 /**
  * Where a visitor came from, attached to every form they later submit.
  *
@@ -9,8 +11,9 @@
  * files every unknown key under `details`, so each one lands in the
  * database and in the notification email as its own line.
  *
- * None of it identifies a person. It is not a cookie, and it is never sent
- * anywhere until the visitor themselves presses Send on a form.
+ * Kept only for a visitor who allowed analytics: PECR reg 6 covers local
+ * storage as well as cookies, and a click id is a unique identifier. It is
+ * not sent anywhere until the visitor themselves presses Send on a form.
  */
 
 export const ATTRIBUTION_PARAMS = [
@@ -69,10 +72,14 @@ export function hasCampaign(a: Attribution): boolean {
   return ATTRIBUTION_PARAMS.some(p => p in a);
 }
 
-/** Run once per page load, from a client component in the root layout. */
+/** Run on page load and when analytics is allowed. Without that consent it clears what an older version stored. */
 export function captureAttribution(): void {
   if (typeof window === "undefined") return;
   try {
+    if (storedConsent() !== "all") {
+      localStorage.removeItem(KEY);
+      return;
+    }
     const fresh = attributionFrom(window.location.search, window.location.pathname, document.referrer);
     // New campaign parameters always win. A plain external referral only
     // fills in when nothing is stored — the first one is the one that
@@ -86,7 +93,7 @@ export function captureAttribution(): void {
 /** Flat string fields for a form body; empty when nothing is known. */
 export function attributionFields(): Record<string, string> {
   if (typeof window === "undefined") return {};
-  const stored = read();
+  const stored = storedConsent() === "all" ? read() : null;
   if (!stored) return {};
   const out: Record<string, string> = {};
   for (const [k, v] of Object.entries(stored)) {

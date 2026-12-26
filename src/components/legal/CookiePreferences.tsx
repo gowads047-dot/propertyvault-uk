@@ -1,8 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { consentSignals } from "@/lib/consent";
+import { applyConsent } from "@/lib/consent";
 import { loadGtag } from "@/lib/analytics";
+import { captureAttribution } from "@/lib/attribution";
 
 /**
  * Change your mind about analytics cookies.
@@ -13,8 +14,7 @@ import { loadGtag } from "@/lib/analytics";
  * art 7(3) requires withdrawing to be as easy as giving, so this is the
  * control that sentence was describing.
  *
- * It writes the same localStorage key the banner uses and calls the same
- * Consent Mode update, so the two cannot disagree.
+ * It calls the same applyConsent as the banner, so the two cannot disagree.
  */
 
 type Choice = "all" | "essential" | null;
@@ -35,14 +35,11 @@ export function CookiePreferences() {
   }, []);
 
   function set(next: Exclude<Choice, null>) {
-    try {
-      localStorage.setItem("cookie_consent", next);
-    } catch {
-      // If it cannot be stored the consent update below still applies for
-      // this page view, and the banner will ask again next time.
+    applyConsent(next);
+    if (next === "all") {
+      loadGtag();
+      captureAttribution();
     }
-    window.gtag?.("consent", "update", consentSignals(next === "all"));
-    if (next === "all") loadGtag();
     setChoice(next);
     setSaved(true);
   }
@@ -51,7 +48,7 @@ export function CookiePreferences() {
     choice === "all"
       ? "Analytics cookies are on."
       : choice === "essential"
-        ? "Analytics cookies are off. Only essential cookies are in use."
+        ? "Analytics cookies are off."
         : "You have not chosen yet. Until you do, analytics cookies stay off.";
 
   return (
@@ -72,7 +69,7 @@ export function CookiePreferences() {
               : "border-navy-300 text-navy-700 hover:bg-white"
           }`}
         >
-          Essential only
+          Reject analytics
         </button>
         <button
           type="button"
@@ -80,7 +77,7 @@ export function CookiePreferences() {
           aria-pressed={choice === "all"}
           className={`px-5 py-2.5 text-sm font-semibold rounded-lg border transition-colors ${
             choice === "all"
-              ? "bg-gold-400 text-navy-900 border-gold-400"
+              ? "bg-navy-800 text-white border-navy-800"
               : "border-navy-300 text-navy-700 hover:bg-white"
           }`}
         >

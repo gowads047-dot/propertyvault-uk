@@ -2,8 +2,6 @@
 
 import { useState } from "react";
 import { attributionFields } from "@/lib/attribution";
-import { storedConsent } from "@/lib/consent";
-import { conversion } from "@/lib/analytics";
 import { Turnstile, turnstileToken } from "@/components/forms/Turnstile";
 
 const WA_NUMBER = "447415721628";
@@ -54,10 +52,9 @@ export function EnquiryForm() {
       const res = await fetch("/api/contact/", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...attributionFields(), source: "guaranteed-rent", ...fields, consent: consentAt, marketing_consent: storedConsent(), "cf-turnstile-response": humanToken }),
+        body: JSON.stringify({ ...attributionFields(), source: "guaranteed-rent", ...fields, consent: consentAt, "cf-turnstile-response": humanToken }),
       });
       setStatus(res.ok ? "success" : "error");
-      if (res.ok) conversion("lead", { email: fields.email, phone: fields.phone });
     } catch {
       setStatus("error");
     }

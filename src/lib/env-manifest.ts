@@ -74,16 +74,6 @@ export const ENV_MANIFEST: Record<string, EnvVar> = {
     enables: "The token the Conversions API call carries. Set with META_PIXEL_ID or not at all.",
     withoutIt: "Nothing is sent to Meta.",
   },
-  NEXT_PUBLIC_GADS_CONVERSION_ID: {
-    required: false,
-    enables: "Google Ads conversion tracking with enhanced conversions, on the same gtag.js. Looks like AW-123456789.",
-    withoutIt: "No Ads conversion is sent; GA4 is unaffected.",
-  },
-  NEXT_PUBLIC_GADS_LEAD_LABEL: {
-    required: false,
-    enables: "The conversion label for a lead, from the Ads conversion action. Set with the id or not at all.",
-    withoutIt: "No Ads conversion is sent.",
-  },
   NEXT_PUBLIC_TURNSTILE_SITE_KEY: {
     required: false,
     enables: "The Cloudflare Turnstile widget on every public form.",
